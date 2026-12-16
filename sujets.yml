@@ -1,0 +1,25 @@
+# ---------------------------------------------------------------------------
+# SUJETS SUIVIS
+# Un sujet = des règles de mots-clés. Le programme cherche dans les titres (et
+# les chapeaux) des flux, et rattache automatiquement les articles qui correspondent.
+#
+# - "mots"   : liste de GROUPES. Il faut au moins UN mot de CHAQUE groupe
+#              (OU à l'intérieur d'un groupe, ET entre les groupes).
+#              Accents et majuscules n'ont pas d'importance.
+#              Écrivez les variantes (singulier / pluriel) : "carburant", "carburants".
+# - "sauf"   : si l'un de ces mots ou expressions est présent, l'article est écarté.
+# - "depuis" : date de début (AAAA-MM-JJ), facultatif.
+# - "rejets" : adresses (URL) d'articles écartés à la main.
+#
+# ATTENTION : respectez les espaces en début de ligne (indentation), ils comptent.
+# ---------------------------------------------------------------------------
+sujets:
+  - id: total-prix-carburants
+    titre: "Total et le prix des carburants"
+    description: "Sujet de test."
+    depuis: 2026-12-10
+    mots:
+      - [total, totalenergies]
+      - [essence, carburant, carburants, pompe, pompes, "prix à la pompe"]
+    sauf: ["au total", "en total", "total de"]
+    rejets: []

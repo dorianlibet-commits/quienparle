@@ -1,0 +1,23 @@
+id,nom,type,groupe,proprietaire,source,verifie_le
+# RIEN des colonnes groupe/proprietaire ne s'affiche sur le site tant que "verifie_le" est vide.
+# Les valeurs déjà saisies sont un brouillon fait de mémoire : à vérifier une par une, puis renseigner source (lien) et verifie_le (AAAA-MM-JJ).
+lemonde,Le Monde,presse,,,,
+lefigaro,Le Figaro,presse,Groupe Figaro,Famille Dassault,,
+liberation,Libération,presse,,,,
+francetvinfo,Franceinfo,audiovisuel public,France Télévisions / Radio France,État (audiovisuel public),,
+bfmtv,BFMTV,télévision,,,,
+20minutes,20 Minutes,presse,Groupe Rossel,,,
+ouestfrance,Ouest-France,presse,,,,
+mediapart,Mediapart,pure player,,,,
+leparisien,Le Parisien,presse,Groupe Les Echos-Le Parisien,LVMH (Bernard Arnault),,
+lesechos,Les Echos,presse,Groupe Les Echos-Le Parisien,LVMH (Bernard Arnault),,
+humanite,L'Humanité,presse,,,,
+lexpress,L'Express,presse,,,,
+lepoint,Le Point,presse,,,,
+rfi,RFI,audiovisuel public,France Médias Monde,État (audiovisuel public),,
+france24,France 24,audiovisuel public,France Médias Monde,État (audiovisuel public),,
+lacroix,La Croix,presse,Groupe Bayard,,,
+marianne,Marianne,presse,,,,
+cnews,CNews,télévision,Groupe Canal+,,,
+latribune,La Tribune,presse,,,,
+franceinter,France Inter,audiovisuel public,Radio France,État (audiovisuel public),,

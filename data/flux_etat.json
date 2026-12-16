@@ -1,0 +1,142 @@
+{
+ "20minutes|une": {
+  "articles": 30,
+  "dernier_succes": "2026-12-16T10:55:03+00:00",
+  "erreur": "",
+  "ok": true,
+  "url": "https://www.20minutes.fr/feeds/rss-une.xml"
+ },
+ "bfmtv|direct": {
+  "articles": 30,
+  "dernier_succes": "2026-12-16T10:55:03+00:00",
+  "erreur": "",
+  "ok": true,
+  "url": "https://www.bfmtv.com/rss/news-24-7/"
+ },
+ "cnews|tout": {
+  "articles": 96,
+  "dernier_succes": "2026-12-16T10:55:03+00:00",
+  "erreur": "",
+  "ok": true,
+  "url": "https://www.cnews.fr/rss.xml"
+ },
+ "france24|tout": {
+  "articles": 24,
+  "dernier_succes": "2026-12-16T10:55:03+00:00",
+  "erreur": "",
+  "ok": true,
+  "url": "https://www.france24.com/fr/rss"
+ },
+ "franceinter|tout": {
+  "articles": 20,
+  "dernier_succes": "2026-12-16T10:55:03+00:00",
+  "erreur": "",
+  "ok": true,
+  "url": "https://www.radiofrance.fr/franceinter/rss"
+ },
+ "francetvinfo|titres": {
+  "articles": 30,
+  "dernier_succes": "2026-12-16T10:55:03+00:00",
+  "erreur": "",
+  "ok": true,
+  "url": "https://www.francetvinfo.fr/titres.rss"
+ },
+ "humanite|tout": {
+  "articles": 20,
+  "dernier_succes": "2026-12-16T10:55:03+00:00",
+  "erreur": "",
+  "ok": true,
+  "url": "https://www.humanite.fr/feed"
+ },
+ "lacroix|tout": {
+  "articles": 50,
+  "dernier_succes": "2026-12-16T10:55:03+00:00",
+  "erreur": "",
+  "ok": true,
+  "url": "https://www.la-croix.com/RSS"
+ },
+ "latribune|une": {
+  "articles": 0,
+  "dernier_succes": "",
+  "erreur": "HTTPError: 404 Client Error: Not Found for url: https://www.latribune.fr/rss/a-la-une.html",
+  "ok": false,
+  "url": "https://www.latribune.fr/rss/a-la-une.html"
+ },
+ "lefigaro|actualites": {
+  "articles": 20,
+  "dernier_succes": "2026-12-16T10:55:03+00:00",
+  "erreur": "",
+  "ok": true,
+  "url": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+ },
+ "lemonde|une": {
+  "articles": 16,
+  "dernier_succes": "2026-12-16T10:55:03+00:00",
+  "erreur": "",
+  "ok": true,
+  "url": "https://www.lemonde.fr/rss/une.xml"
+ },
+ "leparisien|une": {
+  "articles": 100,
+  "dernier_succes": "2026-12-16T10:55:03+00:00",
+  "erreur": "",
+  "ok": true,
+  "url": "https://feeds.leparisien.fr/leparisien/rss"
+ },
+ "lepoint|24h": {
+  "articles": 0,
+  "dernier_succes": "",
+  "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://www.lepoint.fr/24h-infos/rss.xml",
+  "ok": false,
+  "url": "https://www.lepoint.fr/24h-infos/rss.xml"
+ },
+ "lesechos|une": {
+  "articles": 0,
+  "dernier_succes": "",
+  "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://www.lesechos.fr/rss/rss_une.xml",
+  "ok": false,
+  "url": "https://www.lesechos.fr/rss/rss_une.xml"
+ },
+ "lexpress|une": {
+  "articles": 100,
+  "dernier_succes": "2026-12-16T10:55:03+00:00",
+  "erreur": "",
+  "ok": true,
+  "url": "https://www.lexpress.fr/rss/alaune.xml"
+ },
+ "liberation|accueil": {
+  "articles": 0,
+  "dernier_succes": "",
+  "erreur": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.liberation.fr/arc/outboundfeeds/rss-all/collection/accueil-702/?outputType=xml",
+  "ok": false,
+  "url": "https://www.liberation.fr/arc/outboundfeeds/rss-all/collection/accueil-702/?outputType=xml"
+ },
+ "marianne|tout": {
+  "articles": 0,
+  "dernier_succes": "",
+  "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://www.marianne.net/rss_marianne.xml",
+  "ok": false,
+  "url": "https://www.marianne.net/rss_marianne.xml"
+ },
+ "mediapart|articles": {
+  "articles": 10,
+  "dernier_succes": "2026-12-16T10:55:03+00:00",
+  "erreur": "",
+  "ok": true,
+  "url": "https://www.mediapart.fr/articles/feed"
+ },
+ "ouestfrance|une": {
+  "articles": 10,
+  "dernier_succes": "2026-12-16T10:55:03+00:00",
+  "erreur": "",
+  "ok": true,
+  "url": "https://www.ouest-france.fr/rss/une"
+ },
+ "rfi|tout": {
+  "articles": 24,
+  "dernier_succes": "2026-12-16T10:55:03+00:00",
+  "erreur": "",
+  "ok": true,
+  "url": "https://www.rfi.fr/fr/rss"
+ }
+}

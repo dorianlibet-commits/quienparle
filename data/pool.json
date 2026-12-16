@@ -399,6 +399,14 @@
   "url": "https://www.bfmtv.com/grand-littoral/replay-emissions/bonjour-littoral/video-prime-de-fin-d-annee-les-salaries-de-goudale-recompenses_VN-202612160360.html",
   "vu": "2026-12-16T10:55:03+00:00"
  },
+ "https://www.bfmtv.com/immobilier/construction/le-secteur-du-batiment-s-attend-a-perdre-30-000-emplois-en-2027-a-cause-de-la-chute-des-permis-de-construire-et-des-clients-qui-mettent-300-jours-a-payer_AN-202612160396.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-16T11:02:52+00:00",
+  "titre": "Le secteur du bâtiment s'attend à perdre 30.000 emplois en 2027 à cause de la chute des permis de construire et des clients qui mettent 300 jours à payer",
+  "url": "https://www.bfmtv.com/immobilier/construction/le-secteur-du-batiment-s-attend-a-perdre-30-000-emplois-en-2027-a-cause-de-la-chute-des-permis-de-construire-et-des-clients-qui-mettent-300-jours-a-payer_AN-202612160396.html",
+  "vu": "2026-12-16T11:07:12+00:00"
+ },
  "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-le-groenland-est-a-nous-pour-toujours-declare-donald-trump-depuis-le-sommet-du-g20-a-miami_VN-202612160387.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -1400,10 +1408,12 @@
   "vu": "2026-12-16T10:55:03+00:00"
  },
  "https://www.france24.com/fr/asie-pacifique/20261216-australie-apr%C3%A8s-une-cyberattaque-les-services-en-ligne-de-woolworths": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Australie : après une cyberattaque, les services en ligne de Woolworths"
+  ],
   "media": "france24",
   "publie": "2026-12-16T08:27:42+00:00",
-  "titre": "Australie : après une cyberattaque, les services en ligne de Woolworths",
+  "titre": "Australie : piraté, Woolworths ne pourra pas rétablir ses services en ligne avant le Nouvel An",
   "url": "https://www.france24.com/fr/asie-pacifique/20261216-australie-apr%C3%A8s-une-cyberattaque-les-services-en-ligne-de-woolworths",
   "vu": "2026-12-16T10:55:03+00:00"
  },
@@ -1502,6 +1512,14 @@
   "titre": "En Saxe-Anhalt, l’AfD met ses premières mesures à l’épreuve du Parlement",
   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-en-saxe-anhalt-l-afd-met-ses-premi%C3%A8res-mesures-%C3%A0-l-%C3%A9preuve-du-parlement",
   "vu": "2026-12-16T10:55:03+00:00"
+ },
+ "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-hybride-quels-enjeux-pour-l-europe": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-16T10:56:49+00:00",
+  "titre": "Guerre hybride : quels enjeux pour l'Europe ?",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-hybride-quels-enjeux-pour-l-europe",
+  "vu": "2026-12-16T11:07:12+00:00"
  },
  "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence": {
   "anciens_titres": [],
@@ -2769,6 +2787,14 @@
   "url": "https://www.lemonde.fr/societe/article/2026/12/16/un-narcotraficant-de-premier-plan-relache-a-la-suite-d-une-erreur-de-delai-judiciaire_6822160_3224.html",
   "vu": "2026-12-16T10:55:03+00:00"
  },
+ "https://www.leparisien.fr/animaux/une-jeune-fille-de-12-ans-et-4-autres-personnes-meurent-de-lanthrax-au-kenya-apres-avoir-mange-de-la-viande-dhippopotame-1500-personnes-exposees-16-12-2026-DMYC4AY76VFPXDBCVAVLYWB5IU.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Une jeune fille de 12 ans et 4 autres personnes meurent de l’anthrax au Kenya après avoir mangé de la viande d’hippopotame, 1500 personnes exposées",
+  "url": "https://www.leparisien.fr/animaux/une-jeune-fille-de-12-ans-et-4-autres-personnes-meurent-de-lanthrax-au-kenya-apres-avoir-mange-de-la-viande-dhippopotame-1500-personnes-exposees-16-12-2026-DMYC4AY76VFPXDBCVAVLYWB5IU.php",
+  "vu": "2026-12-16T11:07:12+00:00"
+ },
  "https://www.leparisien.fr/aube-10/de-troyes-a-brest-sandy-met-ses-sacs-cadeaux-au-service-des-commercants-locaux-16-12-2026-INPU34WLOBEX7CB464PRQNNR7E.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -2800,6 +2826,14 @@
   "titre": "Chaque fois que le club de foot de Caen encaisse un but, il court 10 km !",
   "url": "https://www.leparisien.fr/calvados-14/chaque-fois-que-le-club-de-foot-de-caen-encaisse-un-but-il-court-10-km-16-12-2026-YHTKTNXNTNGTHOCGTDXMOK5334.php",
   "vu": "2026-12-16T10:55:03+00:00"
+ },
+ "https://www.leparisien.fr/charente-maritime-17/peche-climat-predateurs-pourquoi-la-coquille-saint-jacques-est-en-voie-de-disparition-en-charente-maritime-16-12-2026-ZKFDCXAV7ZHA5GVCPA2NTA3BYY.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Pêche, climat, prédateurs : pourquoi la coquille Saint-Jacques est en voie de disparition en Charente-Maritime",
+  "url": "https://www.leparisien.fr/charente-maritime-17/peche-climat-predateurs-pourquoi-la-coquille-saint-jacques-est-en-voie-de-disparition-en-charente-maritime-16-12-2026-ZKFDCXAV7ZHA5GVCPA2NTA3BYY.php",
+  "vu": "2026-12-16T11:07:12+00:00"
  },
  "https://www.leparisien.fr/culture-loisirs/audiences-tv-tom-et-lola-dominent-la-soiree-devant-le-retour-de-prodiges-16-12-2026-7SKRNCYFGNBP5PY4Z23UJJUNJE.php": {
   "anciens_titres": [],
@@ -3080,6 +3114,14 @@
   "titre": "Corse : un médecin octogénaire mis en examen pour 34 agressions sexuelles sur des patientes",
   "url": "https://www.leparisien.fr/faits-divers/corse-un-medecin-octogenaire-mis-en-examen-pour-34-agressions-sexuelles-sur-des-patientes-16-12-2026-WZY5SMJM7BEKLNPV5EBGY7BAOE.php",
   "vu": "2026-12-16T10:55:03+00:00"
+ },
+ "https://www.leparisien.fr/faits-divers/fraude-a-lassurance-maladie-des-responsables-des-centres-dentaires-nobel-sante-soupconnes-descroquerie-bientot-juges-a-paris-16-12-2026-WC6EJLFLPNFBBC6TRB6C5XYW6U.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Fraude à l’Assurance maladie : des responsables des centres dentaires Nobel Santé, soupçonnés d’escroquerie, bientôt jugés à Paris",
+  "url": "https://www.leparisien.fr/faits-divers/fraude-a-lassurance-maladie-des-responsables-des-centres-dentaires-nobel-sante-soupconnes-descroquerie-bientot-juges-a-paris-16-12-2026-WC6EJLFLPNFBBC6TRB6C5XYW6U.php",
+  "vu": "2026-12-16T11:07:12+00:00"
  },
  "https://www.leparisien.fr/faits-divers/jessica-lancini-a-t-elle-quitte-la-belgique-apres-son-evasion-la-psychiatre-pourrait-setre-enfuie-en-thailande-16-12-2026-WW2YH6LNDZDL5GQY3R4KQA3QVY.php": {
   "anciens_titres": [],
@@ -3696,6 +3738,14 @@
   "titre": "Budget 2027 : un cocktail indigeste de mauvais augure, par Nicolas Bouzou",
   "url": "https://www.lexpress.fr/economie/politique-economique/budget-2027-un-cocktail-indigeste-de-mauvais-augure-par-nicolas-bouzou-KRD6HVLUPVFGJKM33WM4NNV3GE/",
   "vu": "2026-12-16T10:55:03+00:00"
+ },
+ "https://www.lexpress.fr/economie/pourquoi-lia-donne-de-lespoir-pour-la-croissance-francaise-par-leconomiste-antoine-levy-GT7ICU4K7FD3DCOO4OOKJPHV4I/": {
+  "anciens_titres": [],
+  "media": "lexpress",
+  "publie": "2026-12-16T11:00:00+00:00",
+  "titre": "Pourquoi l’IA donne de l’espoir pour la croissance française, par l’économiste Antoine Levy",
+  "url": "https://www.lexpress.fr/economie/pourquoi-lia-donne-de-lespoir-pour-la-croissance-francaise-par-leconomiste-antoine-levy-GT7ICU4K7FD3DCOO4OOKJPHV4I/",
+  "vu": "2026-12-16T11:07:12+00:00"
  },
  "https://www.lexpress.fr/environnement/lindustrie-allemande-est-en-train-detre-aneantie-le-sombre-diagnostic-de-lexperte-kathryn-porter-J3HTRXLN35BVNL23TMLKY5GKKA/": {
   "anciens_titres": [],
@@ -4889,6 +4939,14 @@
   "url": "https://www.ouest-france.fr/monde/liban/liban-un-general-italien-a-la-tete-de-la-nouvelle-mission-de-soutien-de-lunion-europeenne-au-liban-153aa934-f92c-11f1-8d3c-6c4c1e8f88a2",
   "vu": "2026-12-16T10:55:03+00:00"
  },
+ "https://www.ouest-france.fr/politique/laurent-nunez/mobilisation-sociale-deux-plaintes-contre-laurent-nunez-de-la-part-de-manifestants-blesses-cet-automne-classees-sans-suite-ea3b3cd6-f939-11f1-bc35-f5b0b2963f67": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-16T11:04:07+00:00",
+  "titre": "Mobilisation sociale : deux plaintes contre Laurent Nuñez, de la part de manifestants blessés cet automne, classées sans suite",
+  "url": "https://www.ouest-france.fr/politique/laurent-nunez/mobilisation-sociale-deux-plaintes-contre-laurent-nunez-de-la-part-de-manifestants-blesses-cet-automne-classees-sans-suite-ea3b3cd6-f939-11f1-bc35-f5b0b2963f67",
+  "vu": "2026-12-16T11:07:12+00:00"
+ },
  "https://www.ouest-france.fr/societe/faits-divers/il-se-presente-a-la-secu-avec-une-fausse-ceinture-explosive-en-briques-de-lait-et-menace-de-commettre-un-attentat-a-salon-de-provence-8938a762-f938-11f1-bbd0-6bb8f0abefa4": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -5098,10 +5156,12 @@
   "vu": "2026-12-16T10:55:03+00:00"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/nouvelles-tetes/nouvelles-tetes-du-mercredi-16-decembre-2026-1256673": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Nouvelles têtes du mercredi 16 décembre 2026"
+  ],
   "media": "franceinter",
   "publie": "2026-12-16T08:50:20+00:00",
-  "titre": "Nouvelles têtes du mercredi 16 décembre 2026",
+  "titre": "Cumulus",
   "url": "https://www.radiofrance.fr/franceinter/podcasts/nouvelles-tetes/nouvelles-tetes-du-mercredi-16-decembre-2026-1256673",
   "vu": "2026-12-16T10:55:03+00:00"
  },
@@ -5216,6 +5276,14 @@
   "titre": "Hommage national à Ginette Kolinka: le RN défend sa participation, Macron en appelle à la «décence»",
   "url": "https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille",
   "vu": "2026-12-16T10:55:03+00:00"
+ },
+ "https://www.rfi.fr/fr/france/20261216-on-est-une-terre-de-mixit%C3%A9-marine-le-pen-chahut%C3%A9e-pour-son-dernier-jour-%C3%A0-la-r%C3%A9union": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-16T11:04:31+00:00",
+  "titre": "«On est une terre de mixité»: Marine Le Pen chahutée pour son dernier jour à La Réunion",
+  "url": "https://www.rfi.fr/fr/france/20261216-on-est-une-terre-de-mixit%C3%A9-marine-le-pen-chahut%C3%A9e-pour-son-dernier-jour-%C3%A0-la-r%C3%A9union",
+  "vu": "2026-12-16T11:07:12+00:00"
  },
  "https://www.rfi.fr/fr/monde/20261216-au-g20-de-miami-donald-trump-%C3%A9pargne-poutine-et-accentue-la-pression-sur-zelensky": {
   "anciens_titres": [],

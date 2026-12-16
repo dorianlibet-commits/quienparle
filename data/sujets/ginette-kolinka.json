@@ -55,6 +55,14 @@
   "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence",
   "vu": "2026-12-16T10:55:03+00:00"
  },
+ "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-16T11:20:27+00:00",
+  "titre": "Hommage à Ginette Kolinka : malgré l'appel \"à la décence\" de Macron, le RN confirme sa présence",
+  "url": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
+  "vu": "2026-12-16T11:41:42+00:00"
+ },
  "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence": {
   "anciens_titres": [],
   "media": "france24",
@@ -184,10 +192,12 @@
   "vu": "2026-12-16T11:01:49+00:00"
  },
  "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "EN DIRECT – Hommage à Ginette Kolinka : le RN s’entête, Macron appelle à «l’esprit de décence»"
+  ],
   "media": "liberation",
   "publie": "2026-12-16T10:36:15+00:00",
-  "titre": "EN DIRECT – Hommage à Ginette Kolinka : le RN s’entête, Macron appelle à «l’esprit de décence»",
+  "titre": "EN DIRECT – Budget 2027 : le gouvernement Lecornu échappe à deux nouvelles motions de censure ce mercredi",
   "url": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
   "vu": "2026-12-16T11:01:49+00:00"
  },

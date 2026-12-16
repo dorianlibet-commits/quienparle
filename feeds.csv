@@ -1,22 +1,27 @@
 media,rubrique,url
+# Les lignes commençant par # sont désactivées (Le Point et Marianne refusent les connexions automatiques : erreur 403).
 # Adresses candidates : la page "État des flux" du site indique celles qui ne fonctionnent pas.
 lemonde,une,https://www.lemonde.fr/rss/une.xml
 lefigaro,actualites,https://www.lefigaro.fr/rss/figaro_actualites.xml
-liberation,accueil,https://www.liberation.fr/arc/outboundfeeds/rss-all/collection/accueil-702/?outputType=xml
+liberation,une,https://rss.liberation.fr/rss/9/
+liberation,tout,https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml
 francetvinfo,titres,https://www.francetvinfo.fr/titres.rss
 bfmtv,direct,https://www.bfmtv.com/rss/news-24-7/
 20minutes,une,https://www.20minutes.fr/feeds/rss-une.xml
 ouestfrance,une,https://www.ouest-france.fr/rss/une
 mediapart,articles,https://www.mediapart.fr/articles/feed
 leparisien,une,https://feeds.leparisien.fr/leparisien/rss
-lesechos,une,https://www.lesechos.fr/rss/rss_une.xml
+lesechos,economie,https://services.lesechos.fr/rss/les-echos-economie.xml
+lesechos,entreprises,https://services.lesechos.fr/rss/les-echos-entreprises.xml
+lesechos,politique,https://services.lesechos.fr/rss/les-echos-politique.xml
+lesechos,monde,https://services.lesechos.fr/rss/les-echos-monde.xml
 humanite,tout,https://www.humanite.fr/feed
 lexpress,une,https://www.lexpress.fr/rss/alaune.xml
-lepoint,24h,https://www.lepoint.fr/24h-infos/rss.xml
+# lepoint,24h,https://www.lepoint.fr/24h-infos/rss.xml
 rfi,tout,https://www.rfi.fr/fr/rss
 france24,tout,https://www.france24.com/fr/rss
 lacroix,tout,https://www.la-croix.com/RSS
-marianne,tout,https://www.marianne.net/rss_marianne.xml
+# marianne,tout,https://www.marianne.net/rss_marianne.xml
 cnews,tout,https://www.cnews.fr/rss.xml
-latribune,une,https://www.latribune.fr/rss/a-la-une.html
+latribune,une,https://www.latribune.fr/feed.xml
 franceinter,tout,https://www.radiofrance.fr/franceinter/rss

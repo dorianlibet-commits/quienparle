@@ -14,12 +14,12 @@
 # ATTENTION : respectez les espaces en début de ligne (indentation), ils comptent.
 # ---------------------------------------------------------------------------
 sujets:
-  - id: total-prix-carburants
-    titre: "Total et le prix des carburants"
+  - id: ginette-kolinka
+    titre: "Hommage à Ginette Kolinka"
     description: "Sujet de test."
     depuis: 2026-12-10
     mots:
-      - [total, totalenergies]
-      - [essence, carburant, carburants, pompe, pompes, "prix à la pompe"]
-    sauf: ["au total", "en total", "total de"]
+      - [kolinka]
+      - [hommage, rescapée, "ginette kolinka"]
+    sauf: ["pomme"]
     rejets: []

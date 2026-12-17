@@ -159,6 +159,14 @@
   "url": "https://programmetv.ouest-france.fr/divers/telerealite/l-amour-est-dans-le-pre-m96227566/lamour-est-dans-le-pre-la-date-de-la-diffusion-des-portraits-de-la-saison-22-devoilee-par-m6-voici-les-14-candidats-047ee410-f93c-11f1-8d3c-6c4c1e8f88a2",
   "vu": "2026-12-16T13:52:13+00:00"
  },
+ "https://programmetv.ouest-france.fr/feuilleton/realiste/plus-belle-la-vie-encore-plus-belle-m294219938/plus-belle-la-vie-encore-plus-belle-pourquoi-cet-episode-est-il-deconseille-aux-moins-de-10-ans-78612828-f9fc-11f1-8d3c-6c4c1e8f88a2": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-17T11:01:59+00:00",
+  "titre": "« Plus belle la vie, encore plus belle » : pourquoi cet épisode est-il déconseillé aux moins de 10 ans ?",
+  "url": "https://programmetv.ouest-france.fr/feuilleton/realiste/plus-belle-la-vie-encore-plus-belle-m294219938/plus-belle-la-vie-encore-plus-belle-pourquoi-cet-episode-est-il-deconseille-aux-moins-de-10-ans-78612828-f9fc-11f1-8d3c-6c4c1e8f88a2",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://programmetv.ouest-france.fr/personnalites/cyril-hanouna/avec-cyril-hanouna-il-peut-toujours-se-passer-quelque-chose-voici-ce-que-reserve-son-emission-en-direct-ce-soir-sur-m6-905a679e-f92c-11f1-8d3c-6c4c1e8f88a2": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -214,6 +222,22 @@
   "titre": "Le bonus RMC : Un documentaire sur les coulisses de Céline Dion à Paris - 17/12",
   "url": "https://rmc.bfmtv.com/replay-emissions/5-7-le-morning-rmc/video-le-bonus-rmc-un-documentaire-sur-les-coulisses-de-celine-dion-a-paris-17-12_VN-202612170092.html",
   "vu": "2026-12-17T06:50:53+00:00"
+ },
+ "https://rmcsport.bfmtv.com/cyclisme/tour-de-france/tour-de-france-femmes-l-edition-2028-partira-d-arras-avec-un-passage-sur-les-paves-de-paris-roubaix_AV-202612170401.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T10:41:56+00:00",
+  "titre": "Tour de France Femmes: l'édition 2028 partira d'Arras, avec un passage sur les pavés de Paris-Roubaix",
+  "url": "https://rmcsport.bfmtv.com/cyclisme/tour-de-france/tour-de-france-femmes-l-edition-2028-partira-d-arras-avec-un-passage-sur-les-paves-de-paris-roubaix_AV-202612170401.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/je-suis-serein-le-president-de-l-om-affiche-sa-confiance-apres-un-double-examen-a-risques-devant-la-dncg_AV-202612170444.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T11:26:09+00:00",
+  "titre": "\"Je suis serein\": le président de l'OM affiche sa confiance après un double examen à risques devant la DNCG",
+  "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/je-suis-serein-le-president-de-l-om-affiche-sa-confiance-apres-un-double-examen-a-risques-devant-la-dncg_AV-202612170444.html",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/om-tu-crois-que-le-club-est-a-ton-pere-le-gros-coup-de-pression-de-benatia-a-greenwood-sur-son-investissement-personnel_AV-202612160559.html": {
   "anciens_titres": [],
@@ -639,11 +663,12 @@
  },
  "https://www.20minutes.fr/monde/ukraine/4270586-20261217-direct-guerre-ukraine-ursula-von-der-leyen-espere-treve-noel-debouche-paix-durable": {
   "anciens_titres": [
-   "EN DIRECT Guerre en Ukraine : Ursula von der Leyen espère que la trêve de Noël débouche sur une « paix durable »…"
+   "EN DIRECT Guerre en Ukraine : Ursula von der Leyen espère que la trêve de Noël débouche sur une « paix durable »…",
+   "EN DIRECT Guerre en Ukraine : Zelensky critique la « médiation » des Etats-Unis, qui « prend le parti de la Russie »..."
   ],
   "media": "20minutes",
   "publie": "2026-12-17T05:10:33+00:00",
-  "titre": "EN DIRECT Guerre en Ukraine : Zelensky critique la « médiation » des Etats-Unis, qui « prend le parti de la Russie »...",
+  "titre": "EN DIRECT Guerre en Ukraine : Le Kremlin accuse les Européens de mener une « guerre hybride »...",
   "url": "https://www.20minutes.fr/monde/ukraine/4270586-20261217-direct-guerre-ukraine-ursula-von-der-leyen-espere-treve-noel-debouche-paix-durable",
   "vu": "2026-12-17T05:39:51+00:00"
  },
@@ -768,11 +793,12 @@
  "https://www.20minutes.fr/politique/4270585-20261217-direct-presidentielle-2027-incertitude-candidature-pen-va-planer-moins-jusqu-4-mars": {
   "anciens_titres": [
    "EN DIRECT Présidentielle 2027 : L’incertitude sur la candidature de Le Pen va planer au moins jusqu’au 4 mars…",
-   "EN DIRECT Présidentielle 2027 : Hollande laisse sa chance à Glucksmann... Un ticket Lisnard-Knafo ?..."
+   "EN DIRECT Présidentielle 2027 : Hollande laisse sa chance à Glucksmann... Un ticket Lisnard-Knafo ?...",
+   "EN DIRECT Présidentielle 2027 : La cérémonie d'hommage national à Ginette Kolinka débute aux Invalides, en présence du RN..."
   ],
   "media": "20minutes",
   "publie": "2026-12-17T04:31:36+00:00",
-  "titre": "EN DIRECT Présidentielle 2027 : La cérémonie d'hommage national à Ginette Kolinka débute aux Invalides, en présence du RN...",
+  "titre": "EN DIRECT Présidentielle 2027 : Macron dénonce ceux qui ont voulu « réduire les chambres à gaz » à « un point de détail de l'histoire »...",
   "url": "https://www.20minutes.fr/politique/4270585-20261217-direct-presidentielle-2027-incertitude-candidature-pen-va-planer-moins-jusqu-4-mars",
   "vu": "2026-12-17T05:39:51+00:00"
  },
@@ -865,6 +891,14 @@
   "titre": "Mort de Ginette Kolinka : « Le RN lui vole cet adieu »… Son petit-fils Roman ne se rendra pas à l’hommage national",
   "url": "https://www.20minutes.fr/societe/4270597-20261217-mort-ginette-kolinka-rn-vole-adieu-petit-fils-roman-rendra-hommage-national",
   "vu": "2026-12-17T07:54:55+00:00"
+ },
+ "https://www.20minutes.fr/societe/4270678-20261217-parlement-enterine-imprescriptibilite-crimes-sexuels-commis-mineurs": {
+  "anciens_titres": [],
+  "media": "20minutes",
+  "publie": "2026-12-17T10:53:49+00:00",
+  "titre": "Le Parlement entérine l’imprescriptibilité des crimes sexuels commis sur des mineurs",
+  "url": "https://www.20minutes.fr/societe/4270678-20261217-parlement-enterine-imprescriptibilite-crimes-sexuels-commis-mineurs",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.20minutes.fr/sport/4270456-20261216-faut-changer-culture-viol-noms-voie-escalade-drome-font-honte-pratiquants": {
   "anciens_titres": [],
@@ -1077,6 +1111,14 @@
   "titre": "Plus politique, la 5e édition des Flammes se tiendra en avril 2027, quelques jours avant le 1er tour de la présidentielle",
   "url": "https://www.bfmtv.com/culture/musique/plus-politique-la-5e-edition-des-flammes-se-tiendra-en-avril-2027-quelques-jours-avant-le-1er-tour-de-la-presidentielle_AN-202612170335.html",
   "vu": "2026-12-17T09:44:28+00:00"
+ },
+ "https://www.bfmtv.com/culture/pardon-pour-le-bruit-jean-louis-aubert-rend-hommage-a-ginette-kolinka_AN-202612170404.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T10:45:07+00:00",
+  "titre": "\"Pardon pour le bruit\": Jean-Louis Aubert rend hommage à Ginette Kolinka",
+  "url": "https://www.bfmtv.com/culture/pardon-pour-le-bruit-jean-louis-aubert-rend-hommage-a-ginette-kolinka_AN-202612170404.html",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.bfmtv.com/culture/video-cinema-avengers-doomsday-face-a-dune-troisieme-partie-qui-fera-le-plus-d-entrees_VN-202612160506.html": {
   "anciens_titres": [],
@@ -1390,6 +1432,14 @@
   "url": "https://www.bfmtv.com/economie/entreprises/transports/un-passager-de-plus-a-l-arrivee-qu-au-decollage-un-bebe-nait-en-plein-vol-entre-la-guadeloupe-et-paris-et-se-voit-offrir-un-billet-d-avion-par-an-jusqu-a-ses-18-ans_AN-202612160437.html",
   "vu": "2026-12-16T12:47:39+00:00"
  },
+ "https://www.bfmtv.com/economie/entreprises/une-amende-de-1-9-milliard-d-euros-l-union-europeenne-sanctionne-tres-lourdement-tik-tok-pour-atteinte-au-bien-etre-de-ses-utilisateurs_AD-202612170432.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T11:14:13+00:00",
+  "titre": "Une amende de 1,9 milliard d'euros: l'Union européenne sanctionne très lourdement TikTok pour atteinte au \"bien-être\" de ses utilisateurs",
+  "url": "https://www.bfmtv.com/economie/entreprises/une-amende-de-1-9-milliard-d-euros-l-union-europeenne-sanctionne-tres-lourdement-tik-tok-pour-atteinte-au-bien-etre-de-ses-utilisateurs_AD-202612170432.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.bfmtv.com/economie/international/50-de-plus-que-l-allemagne-22-fois-la-france-la-coree-du-sud-est-accro-au-charbon-mais-veut-fermer-ses-60-centrales-d-ici-a-2040-au-risque-de-fragiliser-son-industrie-des-puces_AN-202612170357.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -1486,6 +1536,14 @@
   "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-le-coffre-fort-eric-levy-art-l-existence-du-troisieme-marche-16-12_VN-202612160389.html",
   "vu": "2026-12-16T10:55:03+00:00"
  },
+ "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-le-coffre-fort-pascal-paul-montres-de-luxe-une-fiscalite-specifique-17-12_VN-202612170413.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T10:47:23+00:00",
+  "titre": "Le coffre-fort : Pascal Paul - Montres de luxe, une fiscalité spécifique - 17/12",
+  "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-le-coffre-fort-pascal-paul-montres-de-luxe-une-fiscalite-specifique-17-12_VN-202612170413.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-le-placement-a-suivre-julien-nebenzahl-bitcoin-suit-il-vraiment-un-cycle-de-4-ans-16-12_VN-202612160373.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -1493,6 +1551,14 @@
   "titre": "Le placement à suivre : Julien Nebenzahl - Bitcoin suit-il vraiment un cycle de 4 ans ? - 16/12",
   "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-le-placement-a-suivre-julien-nebenzahl-bitcoin-suit-il-vraiment-un-cycle-de-4-ans-16-12_VN-202612160373.html",
   "vu": "2026-12-16T10:55:03+00:00"
+ },
+ "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-le-placement-a-suivre-olfa-maalej-femmes-de-l-epargne-vers-l-investissement-17-12_VN-202612170412.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T10:44:32+00:00",
+  "titre": "Le placement à suivre : Olfa Maalej - Femmes, de l'épargne vers l'investissement - 17/12",
+  "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-le-placement-a-suivre-olfa-maalej-femmes-de-l-epargne-vers-l-investissement-17-12_VN-202612170412.html",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-mettre-son-argent-a-l-abri-avant-la-presidentielle_VN-202612170394.html": {
   "anciens_titres": [],
@@ -2190,6 +2256,14 @@
   "url": "https://www.bfmtv.com/international/europe/allemagne/video-allemagne-en-saxe-anhalt-le-nouveau-dirigeant-d-extreme-droite-interrompu-au-cri-de-1933_VN-202612160646.html",
   "vu": "2026-12-16T17:30:02+00:00"
  },
+ "https://www.bfmtv.com/international/europe/le-president-du-comite-du-prix-nobel-officiellement-destitue-par-le-parlement-norvegien_AV-202612170424.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T11:02:50+00:00",
+  "titre": "Le président du comité du prix Nobel officiellement destitué par le parlement norvégien",
+  "url": "https://www.bfmtv.com/international/europe/le-president-du-comite-du-prix-nobel-officiellement-destitue-par-le-parlement-norvegien_AV-202612170424.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.bfmtv.com/international/europe/ukraine/c-est-impossible-volodymyr-zelensky-rejette-l-invitation-de-vladimir-poutine-a-venir-a-moscou-pour-negocier_AN-202612160668.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -2333,6 +2407,14 @@
   "titre": "Nouveau gouvernement en Israël: le chef de l'ONU voit des \"signaux positifs\", mais reste prudent",
   "url": "https://www.bfmtv.com/international/moyen-orient/israel/video-nouveau-gouvernement-en-israel-le-chef-de-l-onu-voit-des-signaux-positifs-mais-reste-prudent_VN-202612160632.html",
   "vu": "2026-12-16T16:34:27+00:00"
+ },
+ "https://www.bfmtv.com/international/moyen-orient/israel/video-quatre-casques-bleus-tues-en-syrie-par-un-tir-israelien_VN-202612170408.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T10:45:31+00:00",
+  "titre": "Quatre casques bleus tués en Syrie par un tir israélien",
+  "url": "https://www.bfmtv.com/international/moyen-orient/israel/video-quatre-casques-bleus-tues-en-syrie-par-un-tir-israelien_VN-202612170408.html",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.bfmtv.com/international/moyen-orient/l-armee-israelienne-dit-avoir-frappe-par-erreur-un-poste-de-l-onu-en-syrie-des-membres-nepalais-tues_AD-202612160587.html": {
   "anciens_titres": [],
@@ -2527,6 +2609,14 @@
   "titre": "\"Aujourd’hui, il a besoin de faire son mea culpa\": pourquoi Pierre Palmade a décidé de sortir du silence",
   "url": "https://www.bfmtv.com/people/aujourd-hui-il-a-besoin-de-faire-son-mea-culpa-pourquoi-pierre-palmade-a-decide-de-sortir-du-silence_AV-202612170330.html",
   "vu": "2026-12-17T09:44:28+00:00"
+ },
+ "https://www.bfmtv.com/people/medias-tv/danse-avec-les-stars-casting-jury-date-de-diffusion-la-nouvelle-saison-de-l-emission-se-devoile_AN-202612170437.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T11:18:13+00:00",
+  "titre": "\"Danse avec les stars\": casting, jury, date de diffusion... La nouvelle saison de l'émission se dévoile",
+  "url": "https://www.bfmtv.com/people/medias-tv/danse-avec-les-stars-casting-jury-date-de-diffusion-la-nouvelle-saison-de-l-emission-se-devoile_AN-202612170437.html",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.bfmtv.com/people/moi-meme-je-ne-me-pardonne-pas-pierre-palmade-sort-du-silence-apres-l-accident-de-2023_AD-202612160649.html": {
   "anciens_titres": [],
@@ -2789,11 +2879,12 @@
  "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html": {
   "anciens_titres": [
    "DIRECT. Jean-Luc Mélenchon se dit \"très surpris\" par le rejet de la QPC soulevée par Marine Le Pen",
-   "DIRECT. Budget 2027: le président du Medef juge le texte du gouvernement \"particulièrement mauvais\" et \"récessif\""
+   "DIRECT. Budget 2027: le président du Medef juge le texte du gouvernement \"particulièrement mauvais\" et \"récessif\"",
+   "DIRECT. Présidentielle 2027: Aurore Bergé estime qu'\"on\" peut encore échapper à la \"fatalité\" d'un duel LFI-RN"
   ],
   "media": "bfmtv",
   "publie": "2026-12-17T06:04:21+00:00",
-  "titre": "DIRECT. Présidentielle 2027: Aurore Bergé estime qu'\"on\" peut encore échapper à la \"fatalité\" d'un duel LFI-RN",
+  "titre": "DIRECT. Présidentielle 2027: les anciens Insoumis de l'Après décident de soutenir Jean-Luc Mélenchon \"sans taire leurs critiques\"",
   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
   "vu": "2026-12-17T06:50:53+00:00"
  },
@@ -3721,11 +3812,12 @@
   "anciens_titres": [
    "DIRECT. Hommage à Ginette Kolinka: un de ses petits-fils annonce qu'il n'y assistera pas en raison de la présence du RN",
    "DIRECT. Hommage à Ginette Kolinka: Aurore Bergé \"regrette\" la décision du RN de maintenir sa venue à la cérémonie",
-   "DIRECT. Hommage à Ginette Kolinka: les représentants du RN Sébastien Chenu et Edwige Diaz sont arrivés aux Invalides"
+   "DIRECT. Hommage à Ginette Kolinka: les représentants du RN Sébastien Chenu et Edwige Diaz sont arrivés aux Invalides",
+   "DIRECT. Hommage à Ginette Kolinka: Emmanuel Macron arrive aux Invalides où il va présider la cérémonie"
   ],
   "media": "bfmtv",
   "publie": "2026-12-17T07:10:42+00:00",
-  "titre": "DIRECT. Hommage à Ginette Kolinka: Emmanuel Macron arrive aux Invalides où il va présider la cérémonie",
+  "titre": "DIRECT. Hommage à Ginette Kolinka: le cercueil de la rescapée des camps quitte les Invalides au son de la chanson \"Un autre monde\"",
   "url": "https://www.bfmtv.com/societe/direct-emmanuel-macron-preside-ce-jeudi-l-hommage-national-a-ginette-kolina-en-presence-du-rn_LN-202612170182.html",
   "vu": "2026-12-17T07:54:55+00:00"
  },
@@ -3801,6 +3893,70 @@
   "url": "https://www.bfmtv.com/societe/religions/ramadan-2027-les-dates-devoilees-par-le-conseil-francais-du-culte-musulman_AN-202612160478.html",
   "vu": "2026-12-16T13:52:13+00:00"
  },
+ "https://www.bfmtv.com/societe/une-voix-contre-l-oubli-et-le-silence-emmanuel-macron-rend-hommage-a-ginette-kolinka-aux-invalides_AN-202612170431.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T11:12:44+00:00",
+  "titre": "\"Une voix contre l'oubli et le silence\": Emmanuel Macron rend hommage à Ginette Kolinka aux Invalides",
+  "url": "https://www.bfmtv.com/societe/une-voix-contre-l-oubli-et-le-silence-emmanuel-macron-rend-hommage-a-ginette-kolinka-aux-invalides_AN-202612170431.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.bfmtv.com/societe/video-avec-vous-ginette-l-histoire-s-est-incarnee-declare-un-lyceen-lors-de-l-hommage-national-a-ginette-kolinka_VN-202612170421.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T10:57:37+00:00",
+  "titre": "\"Avec vous Ginette, l'histoire s'est incarnée\", déclare un lycéen lors de l'hommage national à Ginette Kolinka",
+  "url": "https://www.bfmtv.com/societe/video-avec-vous-ginette-l-histoire-s-est-incarnee-declare-un-lyceen-lors-de-l-hommage-national-a-ginette-kolinka_VN-202612170421.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.bfmtv.com/societe/video-emmanuel-macron-salue-la-famille-de-ginette-kolinka-a-son-entree-dans-la-cour-d-honneur-des-invalides_VN-202612170406.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T10:43:58+00:00",
+  "titre": "Emmanuel Macron salue la famille de Ginette Kolinka à son entrée dans la cour d'honneur des Invalides",
+  "url": "https://www.bfmtv.com/societe/video-emmanuel-macron-salue-la-famille-de-ginette-kolinka-a-son-entree-dans-la-cour-d-honneur-des-invalides_VN-202612170406.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.bfmtv.com/societe/video-ginette-kolinka-fit-l-experience-d-une-violence-dont-elle-garda-a-jamais-la-blessure-intime-declare-emmanuel-macron_VN-202612170430.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T11:10:11+00:00",
+  "titre": "\"Ginette Kolinka fit l'expérience d'une violence dont elle garda à jamais la blessure intime\", déclare Emmanuel Macron",
+  "url": "https://www.bfmtv.com/societe/video-ginette-kolinka-fit-l-experience-d-une-violence-dont-elle-garda-a-jamais-la-blessure-intime-declare-emmanuel-macron_VN-202612170430.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.bfmtv.com/societe/video-hommage-a-ginette-kolinka-alors-que-s-annonce-la-fin-de-l-ere-du-temoin-plus-ardente-encore-doit-etre-notre-determination-a-transmettre-la-memoire-de-la-shoah-declare-emmanuel-macron_VN-202612170439.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T11:16:38+00:00",
+  "titre": "Hommage à Ginette Kolinka: \"Alors que s'annonce la fin de l'ère du témoin, plus ardente encore doit être notre détermination à transmettre la mémoire de la Shoah\", déclare Emmanuel Macron",
+  "url": "https://www.bfmtv.com/societe/video-hommage-a-ginette-kolinka-alors-que-s-annonce-la-fin-de-l-ere-du-temoin-plus-ardente-encore-doit-etre-notre-determination-a-transmettre-la-memoire-de-la-shoah-declare-emmanuel-macron_VN-202612170439.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.bfmtv.com/societe/video-hommage-a-ginette-kolinka-le-ch-ur-de-l-armee-francaise-interprete-le-chant-des-marais_VN-202612170445.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T11:23:13+00:00",
+  "titre": "Hommage à Ginette Kolinka: le chœur de l'armée française interprète le chant des marais",
+  "url": "https://www.bfmtv.com/societe/video-hommage-a-ginette-kolinka-le-ch-ur-de-l-armee-francaise-interprete-le-chant-des-marais_VN-202612170445.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.bfmtv.com/societe/video-hommage-national-a-ginette-kolinka-durant-toutes-ces-decennies-nous-ne-voulions-pas-entendre-mais-ce-passe-ne-passait-pas-en-verite-il-ne-passe-toujours-pas-declare-emmanuel-macron_VN-202612170434.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T11:12:40+00:00",
+  "titre": "Hommage national à Ginette Kolinka: \"Durant toutes ces décennies, nous ne voulions pas entendre, mais ce passé ne passait pas. En vérité, il ne passe toujours pas\", déclare Emmanuel Macron",
+  "url": "https://www.bfmtv.com/societe/video-hommage-national-a-ginette-kolinka-durant-toutes-ces-decennies-nous-ne-voulions-pas-entendre-mais-ce-passe-ne-passait-pas-en-verite-il-ne-passe-toujours-pas-declare-emmanuel-macron_VN-202612170434.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.bfmtv.com/societe/video-hommage-national-a-ginette-kolinka-elle-est-un-heritage-dont-nous-sommes-a-notre-tour-depositaires-declare-une-collegienne_VN-202612170417.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T10:54:58+00:00",
+  "titre": "Hommage national à Ginette Kolinka: \"Elle est un héritage, dont nous sommes à notre tour dépositaires\", déclare une collégienne",
+  "url": "https://www.bfmtv.com/societe/video-hommage-national-a-ginette-kolinka-elle-est-un-heritage-dont-nous-sommes-a-notre-tour-depositaires-declare-une-collegienne_VN-202612170417.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.bfmtv.com/societe/video-hommage-national-a-ginette-kolinka-etre-capable-d-essayer-en-tout-cas-d-etre-a-la-hauteur-de-cette-parole-et-de-la-transmettre-a-notre-tour-declare-delphine-horvilleur_VN-202612170390.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -3816,6 +3972,38 @@
   "titre": "Hommage national à Ginette Kolinka: \"Une façon de lui rendre ce qu'elle a donné en termes de connaissances, de bienveillance et d'amour\", pour Jacques Fredj, directeur du Mémorial de la Shoah",
   "url": "https://www.bfmtv.com/societe/video-hommage-national-a-ginette-kolinka-une-facon-de-lui-rendre-ce-qu-elle-a-donne-en-termes-de-connaissances-de-bienveillance-et-d-amour-pour-jacques-fredj-directeur-du-memorial-de-la-shoah_VN-202612170387.html",
   "vu": "2026-12-17T10:39:31+00:00"
+ },
+ "https://www.bfmtv.com/societe/video-la-marseillaise-est-entonnee-lors-de-l-hommage-a-ginette-kolinka_VN-202612170441.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T11:18:32+00:00",
+  "titre": "La Marseillaise est entonnée lors de l'hommage à Ginette Kolinka",
+  "url": "https://www.bfmtv.com/societe/video-la-marseillaise-est-entonnee-lors-de-l-hommage-a-ginette-kolinka_VN-202612170441.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.bfmtv.com/societe/video-le-cercueil-de-ginette-kolinka-arrive-dans-la-cour-des-invalides_VN-202612170407.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T10:44:31+00:00",
+  "titre": "Le cercueil de Ginette Kolinka arrive dans la cour des Invalides",
+  "url": "https://www.bfmtv.com/societe/video-le-cercueil-de-ginette-kolinka-arrive-dans-la-cour-des-invalides_VN-202612170407.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.bfmtv.com/societe/video-le-cercueil-de-ginette-kolinka-arrive-dans-la-cour-des-invalides_VN-202612170420.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T10:58:41+00:00",
+  "titre": "Le cercueil de Ginette Kolinka arrive dans la cour des Invalides",
+  "url": "https://www.bfmtv.com/societe/video-le-cercueil-de-ginette-kolinka-arrive-dans-la-cour-des-invalides_VN-202612170420.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.bfmtv.com/societe/video-lors-de-l-hommage-a-ginette-kolinka-emmanuel-macron-pointe-des-mots-prononces-voulant-reduire-les-chambres-a-gaz-des-camps-d-extermination-nazis-a-un-point-de-detail-de-l-histoire_VN-202612170435.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T11:14:11+00:00",
+  "titre": "Lors de l'hommage à Ginette Kolinka, Emmanuel Macron pointe \"des mots prononcés voulant réduire les chambres à gaz des camps d'extermination nazis à un point de détail de l'histoire\"",
+  "url": "https://www.bfmtv.com/societe/video-lors-de-l-hommage-a-ginette-kolinka-emmanuel-macron-pointe-des-mots-prononces-voulant-reduire-les-chambres-a-gaz-des-camps-d-extermination-nazis-a-un-point-de-detail-de-l-histoire_VN-202612170435.html",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.bfmtv.com/societe/video-patrick-martin-president-du-medef-david-lisnard-a-plutot-le-vent-en-poupe-donc-ca-nous-interesse_VN-202612170347.html": {
   "anciens_titres": [],
@@ -3833,6 +4021,30 @@
   "url": "https://www.bfmtv.com/societe/video-richard-kolinka-fils-de-ginette-kolinka-est-present-aux-invalides-pour-l-hommage-national-a-sa-mere_VN-202612170382.html",
   "vu": "2026-12-17T10:39:31+00:00"
  },
+ "https://www.bfmtv.com/societe/video-toi-qui-venais-de-raconter-l-indicible-tu-aimais-tellement-la-vie-pascale-morel-professeure-d-histoire-au-lycee-berthelot-de-saint-maur-des-fosses-rend-hommage-a-ginette-kolinka_VN-202612170416.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T10:52:00+00:00",
+  "titre": "\"Toi qui venais de raconter l'indicible, tu aimais tellement la vie\": Pascale Morel, professeure d'Histoire au lycée Berthelot de Saint-Maur-des-Fossés, rend hommage à Ginette Kolinka",
+  "url": "https://www.bfmtv.com/societe/video-toi-qui-venais-de-raconter-l-indicible-tu-aimais-tellement-la-vie-pascale-morel-professeure-d-histoire-au-lycee-berthelot-de-saint-maur-des-fosses-rend-hommage-a-ginette-kolinka_VN-202612170416.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.bfmtv.com/societe/video-une-voix-contre-l-oubli-et-le-silence-emmanuel-macron-rend-hommage-a-ginette-kolinka_VN-202612170429.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T11:08:38+00:00",
+  "titre": "\"Une voix contre l'oubli et le silence\": Emmanuel Macron rend hommage à Ginette Kolinka",
+  "url": "https://www.bfmtv.com/societe/video-une-voix-contre-l-oubli-et-le-silence-emmanuel-macron-rend-hommage-a-ginette-kolinka_VN-202612170429.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.bfmtv.com/societe/video-vous-pouvez-compter-sur-nous-lors-de-l-hommage-a-ginette-kolinka-emmanuel-macron-promet-ni-silence-ni-oubli_VN-202612170443.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T11:22:58+00:00",
+  "titre": "\"Vous pouvez compter sur nous\": lors de l'hommage à Ginette Kolinka, Emmanuel Macron promet \"ni silence, ni oubli\"",
+  "url": "https://www.bfmtv.com/societe/video-vous-pouvez-compter-sur-nous-lors-de-l-hommage-a-ginette-kolinka-emmanuel-macron-promet-ni-silence-ni-oubli_VN-202612170443.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.bfmtv.com/tech/actualites/reseaux-sociaux/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-emmanuel-macron-aura-une-deuxieme-chance-de-mener-a-bien-son-projet-la-proposition-de-loi-sera-presentee-a-l-assemblee-en-janvier_AD-202612150542.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -3840,6 +4052,14 @@
   "titre": "Interdiction des réseaux sociaux aux moins de 15 ans: Emmanuel Macron aura une deuxième chance de mener à bien son projet, le gouvernement vise une application au 1er avril",
   "url": "https://www.bfmtv.com/tech/actualites/reseaux-sociaux/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-emmanuel-macron-aura-une-deuxieme-chance-de-mener-a-bien-son-projet-la-proposition-de-loi-sera-presentee-a-l-assemblee-en-janvier_AD-202612150542.html",
   "vu": "2026-12-16T19:14:36+00:00"
+ },
+ "https://www.bfmtv.com/tech/actualites/reseaux-sociaux/tiktok-fonctionne-comme-une-machine-a-sous-l-ue-lui-inflige-une-amende-record-de-1-9-milliard-d-euros-pour-atteinte-au-bien-etre-des-utilisateurs_AD-202612170442.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-17T11:25:17+00:00",
+  "titre": "Tiktok \"fonctionne comme une machine à sous\": l'UE lui inflige une amende record de 1,9 milliard d'euros pour atteinte au bien-être des utilisateurs",
+  "url": "https://www.bfmtv.com/tech/actualites/reseaux-sociaux/tiktok-fonctionne-comme-une-machine-a-sous-l-ue-lui-inflige-une-amende-record-de-1-9-milliard-d-euros-pour-atteinte-au-bien-etre-des-utilisateurs_AD-202612170442.html",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.bfmtv.com/tech/apple/john-tu-aimes-apple-genial-allons-y-quand-les-grands-patrons-demandent-conseil-a-leur-epouse-que-ce-soit-pour-devenir-pdg-d-apple-ou-se-lancer-dans-l-aventure-amazon_AV-202612160498.html": {
   "anciens_titres": [],
@@ -4731,6 +4951,14 @@
   "url": "https://www.cnews.fr/france/2026-12-17/orientation-plus-de-800-formations-decouvrir-lors-du-salon-studyrama-nantes-les",
   "vu": "2026-12-17T06:50:53+00:00"
  },
+ "https://www.cnews.fr/france/2026-12-17/presidentielle-2027-toulouse-teddy-riner-mise-sur-le-made-france-pour-relancer-sa": {
+  "anciens_titres": [],
+  "media": "cnews",
+  "publie": "2026-12-17T10:26:02+00:00",
+  "titre": "Présidentielle 2027 : à Toulouse, Teddy Riner mise sur le Made in France pour relancer sa campagne",
+  "url": "https://www.cnews.fr/france/2026-12-17/presidentielle-2027-toulouse-teddy-riner-mise-sur-le-made-france-pour-relancer-sa",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.cnews.fr/france/2026-12-17/sondage-82-des-francais-favorables-la-decheance-de-nationalite-pour-les": {
   "anciens_titres": [],
   "media": "cnews",
@@ -4738,6 +4966,14 @@
   "titre": "Sondage : 82% des Français favorables à la déchéance de nationalité pour les binationaux récemment naturalisés et condamnés pour des faits graves",
   "url": "https://www.cnews.fr/france/2026-12-17/sondage-82-des-francais-favorables-la-decheance-de-nationalite-pour-les",
   "vu": "2026-12-17T05:39:51+00:00"
+ },
+ "https://www.cnews.fr/france/2026-12-17/suivez-lhommage-national-ginette-kolinka-lune-des-dernieres-rescapees-du-camp": {
+  "anciens_titres": [],
+  "media": "cnews",
+  "publie": "2026-12-17T05:04:00+00:00",
+  "titre": "Suivez l'hommage national à Ginette Kolinka, l'une des dernières rescapées du camp d'extermination d'Auschwitz",
+  "url": "https://www.cnews.fr/france/2026-12-17/suivez-lhommage-national-ginette-kolinka-lune-des-dernieres-rescapees-du-camp",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.cnews.fr/france/2026-12-17/vers-un-taux-dinteret-275-la-bce-rend-sa-decision-ce-jeudi-1973538": {
   "anciens_titres": [],
@@ -5798,11 +6034,12 @@
  "https://www.france24.com/fr/france/20261217-en-direct-suivez-hommage-national-ginette-kolinka-invalides-shoah-survivante-rn-polemique": {
   "anciens_titres": [
    "En direct : suivez l'hommage national pour Ginette Kolinka aux Invalides",
-   "🔴 En direct : suivez la cérémonie d'hommage à Ginette Kolinka aux Invalides"
+   "🔴 En direct : suivez la cérémonie d'hommage à Ginette Kolinka aux Invalides",
+   "En direct : deux représentants du RN à l'hommage à Ginette Kolinka, malgré la polémique"
   ],
   "media": "france24",
   "publie": "2026-12-17T09:03:19+00:00",
-  "titre": "En direct : deux représentants du RN à l'hommage à Ginette Kolinka, malgré la polémique",
+  "titre": "En direct : Emmanuel Macron rend hommage à Ginette Kolinka, \"une voix contre l'oubli et le silence\"",
   "url": "https://www.france24.com/fr/france/20261217-en-direct-suivez-hommage-national-ginette-kolinka-invalides-shoah-survivante-rn-polemique",
   "vu": "2026-12-17T09:44:28+00:00"
  },
@@ -6219,6 +6456,22 @@
   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-ukraine-russie-le-plus-grand-%C3%A9change-de-prisonniers-depuis-le-d%C3%A9but-de-la-guerre",
   "vu": "2026-12-16T10:55:03+00:00"
  },
+ "https://www.france24.com/fr/vid%C3%A9o/20261217-joj-dakar-2026-des-centaines-de-collaborateurs-du-cojoj-r%C3%A9clament-leurs-salaires": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-17T11:14:27+00:00",
+  "titre": "JOJ Dakar 2026 : des centaines de collaborateurs du COJOJ réclament leurs salaires",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-joj-dakar-2026-des-centaines-de-collaborateurs-du-cojoj-r%C3%A9clament-leurs-salaires",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.france24.com/fr/vid%C3%A9o/20261217-le-rn-pr%C3%A9sent-%C3%A0-l-hommage-%C3%A0-ginette-kolinka-ils-seront-l%C3%A0-je-n-y-serai-pas-roman-kolinka": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-17T10:40:00+00:00",
+  "titre": "Le RN présent à l'hommage à Ginette Kolinka : \"Ils seront là, je n'y serai pas\" (Roman Kolinka)",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-le-rn-pr%C3%A9sent-%C3%A0-l-hommage-%C3%A0-ginette-kolinka-ils-seront-l%C3%A0-je-n-y-serai-pas-roman-kolinka",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.france24.com/fr/vid%C3%A9o/20261217-mauritanie-pourquoi-le-pain-devient-rare-dans-le-pays": {
   "anciens_titres": [],
   "media": "france24",
@@ -6268,10 +6521,12 @@
   "vu": "2026-12-17T10:39:31+00:00"
  },
  "https://www.franceinfo.fr/culture/arts-expos/record-historique-pour-la-maison-de-ventes-aux-encheres-sotheby-s-france-en-2026-avec-plus-de-551-millions-d-euros-engranges_8333163.html": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Record historique pour la maison de ventes aux enchères Sotheby's France en 2026 avec plus de 551 millions d'euros engrangés"
+  ],
   "media": "francetvinfo",
   "publie": "2026-12-17T10:08:47+00:00",
-  "titre": "Record historique pour la maison de ventes aux enchères Sotheby's France en 2026 avec plus de 551 millions d'euros engrangés",
+  "titre": "Record historique pour la maison de ventes aux enchères Sotheby's France en 2026, avec plus de 551 millions d'euros engrangés",
   "url": "https://www.franceinfo.fr/culture/arts-expos/record-historique-pour-la-maison-de-ventes-aux-encheres-sotheby-s-france-en-2026-avec-plus-de-551-millions-d-euros-engranges_8333163.html",
   "vu": "2026-12-17T10:39:31+00:00"
  },
@@ -6374,10 +6629,12 @@
   "vu": "2026-12-17T05:39:51+00:00"
  },
  "https://www.franceinfo.fr/culture/series/avant-premiere-mondiale-d-harry-potter-a-londres-en-grande-pompe-mais-sans-les-fans_8333154.html": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Avant-première mondiale de \"Harry Potter\" à Londres : en grande pompe, mais sans les fans"
+  ],
   "media": "francetvinfo",
   "publie": "2026-12-17T10:23:13+00:00",
-  "titre": "Avant-première mondiale de \"Harry Potter\" à Londres : en grande pompe, mais sans les fans",
+  "titre": "Avant-première de la série \"Harry Potter\" à Londres : en grande pompe, mais sans les fans",
   "url": "https://www.franceinfo.fr/culture/series/avant-premiere-mondiale-d-harry-potter-a-londres-en-grande-pompe-mais-sans-les-fans_8333154.html",
   "vu": "2026-12-17T10:39:31+00:00"
  },
@@ -6605,6 +6862,14 @@
   "url": "https://www.franceinfo.fr/faits-divers/affaire-pierre-palmade-la-famille-reste-brisee-par-l-accident_8332548.html",
   "vu": "2026-12-17T05:39:51+00:00"
  },
+ "https://www.franceinfo.fr/faits-divers/disparition-de-lyhanna-dans-le-gers/la-commission-d-enquete-du-senat-conclut-a-des-failles-structurelles-dans-l-affaire-lyhanna_8333451.html": {
+  "anciens_titres": [],
+  "media": "francetvinfo",
+  "publie": "2026-12-17T11:09:01+00:00",
+  "titre": "La commission d’enquête du Sénat conclut à des \"failles structurelles\" dans l'affaire Lyhanna",
+  "url": "https://www.franceinfo.fr/faits-divers/disparition-de-lyhanna-dans-le-gers/la-commission-d-enquete-du-senat-conclut-a-des-failles-structurelles-dans-l-affaire-lyhanna_8333451.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.franceinfo.fr/faits-divers/justice-proces/le-meurtrier-de-nessim-ramdane-chauffeur-vtc-tue-a-marseille-condamne-en-appel-a-12-ans-de-prison_8332194.html": {
   "anciens_titres": [],
   "media": "francetvinfo",
@@ -6612,6 +6877,14 @@
   "titre": "Le meurtrier de Nessim Ramdane, chauffeur VTC tué à Marseille, condamné en appel à 12 ans de prison",
   "url": "https://www.franceinfo.fr/faits-divers/justice-proces/le-meurtrier-de-nessim-ramdane-chauffeur-vtc-tue-a-marseille-condamne-en-appel-a-12-ans-de-prison_8332194.html",
   "vu": "2026-12-16T17:30:02+00:00"
+ },
+ "https://www.franceinfo.fr/faits-divers/le-plongeur-de-la-marine-nationale-recherche-apres-un-accident-lors-d-un-entrainement-retrouve-mort-au-large-de-bonifacio_8333394.html": {
+  "anciens_titres": [],
+  "media": "francetvinfo",
+  "publie": "2026-12-17T10:39:27+00:00",
+  "titre": "Le plongeur de la Marine nationale recherché après un accident lors d'un entraînement a été retrouvé mort au large de Bonifacio",
+  "url": "https://www.franceinfo.fr/faits-divers/le-plongeur-de-la-marine-nationale-recherche-apres-un-accident-lors-d-un-entrainement-retrouve-mort-au-large-de-bonifacio_8333394.html",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.franceinfo.fr/faits-divers/pierre-palmade/j-ai-un-enorme-besoin-de-demander-pardon-aux-victimes-pierre-palmade-sort-du-silence-deux-ans-apres-sa-condamnation-pour-un-accident-de-la-route_8332302.html": {
   "anciens_titres": [
@@ -6662,6 +6935,14 @@
   "titre": "Soupçonné d'avoir émis sur les fréquences radio réservées aux pilotes d'aéronefs, un jeune homme interpellé dans les Hautes-Pyrénées",
   "url": "https://www.franceinfo.fr/faits-divers/soupconne-d-avoir-emis-sur-les-frequences-radio-reservees-aux-pilotes-d-aeronefs-un-jeune-homme-interpelle-dans-les-hautes-pyrenees_8331972.html",
   "vu": "2026-12-16T15:38:00+00:00"
+ },
+ "https://www.franceinfo.fr/france/toulouse-depasse-lyon-et-devient-officiellement-la-troisieme-ville-de-france-selon-l-insee_8333484.html": {
+  "anciens_titres": [],
+  "media": "francetvinfo",
+  "publie": "2026-12-17T11:27:03+00:00",
+  "titre": "Toulouse dépasse Lyon et devient officiellement la troisième ville de France, selon l'Insee",
+  "url": "https://www.franceinfo.fr/france/toulouse-depasse-lyon-et-devient-officiellement-la-troisieme-ville-de-france-selon-l-insee_8333484.html",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.franceinfo.fr/internet/intelligence-artificielle/au-g20-donald-trump-rejette-categoriquement-toute-forme-de-regulation-mondiale-de-l-ia_8331312.html": {
   "anciens_titres": [],
@@ -6771,6 +7052,14 @@
   "url": "https://www.franceinfo.fr/monde/argentine/l-argentine-suspend-les-primaires-pour-la-presidentielle-de-2027-comme-voulu-par-javier-milei_8332914.html",
   "vu": "2026-12-17T10:39:31+00:00"
  },
+ "https://www.franceinfo.fr/monde/espagne/le-parquet-europeen-ordonne-une-perquisition-au-siege-du-parti-d-extreme-droite-vox-en-pleines-negociations-pour-entrer-au-gouvernement-espagnol_8332881.html": {
+  "anciens_titres": [],
+  "media": "francetvinfo",
+  "publie": "2026-12-17T11:00:27+00:00",
+  "titre": "Le parquet européen ordonne une perquisition au siège du parti d'extrême droite Vox, en pleines négociations pour entrer au gouvernement espagnol",
+  "url": "https://www.franceinfo.fr/monde/espagne/le-parquet-europeen-ordonne-une-perquisition-au-siege-du-parti-d-extreme-droite-vox-en-pleines-negociations-pour-entrer-au-gouvernement-espagnol_8332881.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html": {
   "anciens_titres": [
    "Guerre en Ukraine : des frappes russes font sept morts à Kiev, quelques heures avant une visite de Volodymyr Zelensky à Paris",
@@ -6798,6 +7087,14 @@
   "titre": "Guerre en Ukraine : comment l'armée russe piège des ressortissants étrangers pour les envoyer au front",
   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-comment-l-armee-russe-piege-des-ressortissants-etrangers-pour-les-envoyer-au-front_8333115.html",
   "vu": "2026-12-17T08:47:33+00:00"
+ },
+ "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html": {
+  "anciens_titres": [],
+  "media": "francetvinfo",
+  "publie": "2026-12-17T10:26:59+00:00",
+  "titre": "Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
+  "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-jeunes-generations-doivent-savoir-a-moscou-la-guerre-en-ukraine-s-affiche_7968122.html": {
   "anciens_titres": [],
@@ -7039,6 +7336,14 @@
   "url": "https://www.franceinfo.fr/sante/drogue-addictions/trempe-tes-levres-dans-le-champagne-avant-les-fetes-une-etude-alerte-de-nouveau-sur-les-risques-de-laisser-les-enfants-gouter-de-l-alcool_8330064.html",
   "vu": "2026-12-16T10:55:03+00:00"
  },
+ "https://www.franceinfo.fr/sante/hopital/crise/reportage-on-ne-peut-qu-etre-inquiet-les-hopitaux-deja-sous-tension-s-appretent-a-faire-face-a-une-triple-epidemie_8333205.html": {
+  "anciens_titres": [],
+  "media": "francetvinfo",
+  "publie": "2026-12-17T10:49:44+00:00",
+  "titre": "\"On ne peut qu'être inquiet\" : les hôpitaux, déjà sous tension, s'apprêtent à faire face à une triple épidémie",
+  "url": "https://www.franceinfo.fr/sante/hopital/crise/reportage-on-ne-peut-qu-etre-inquiet-les-hopitaux-deja-sous-tension-s-appretent-a-faire-face-a-une-triple-epidemie_8333205.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.franceinfo.fr/sante/hopital/les-hopitaux-francais-se-preparent-a-l-arrivee-de-patients-en-cas-de-conflit-a-l-est-de-l-europe_8333085.html": {
   "anciens_titres": [],
   "media": "francetvinfo",
@@ -7267,11 +7572,12 @@
  },
  "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html": {
   "anciens_titres": [
-   "Hommage national à Ginette Kolinka : suivez la cérémonie consacrée à la survivante de la Shoah à partir de 11h30 aux Invalides"
+   "Hommage national à Ginette Kolinka : suivez la cérémonie consacrée à la survivante de la Shoah à partir de 11h30 aux Invalides",
+   "Hommage national à Ginette Kolinka : suivez la cérémonie consacrée à la survivante de la Shoah"
   ],
   "media": "francetvinfo",
   "publie": "2026-12-17T05:04:03+00:00",
-  "titre": "Hommage national à Ginette Kolinka : suivez la cérémonie consacrée à la survivante de la Shoah",
+  "titre": "Hommage national à Ginette Kolinka : Emmanuel Macron salue \"une voix contre l'oubli et le silence\"",
   "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html",
   "vu": "2026-12-17T05:39:51+00:00"
  },
@@ -7300,6 +7606,14 @@
   "titre": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
   "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html",
   "vu": "2026-12-16T13:52:13+00:00"
+ },
+ "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/indecent-indigne-a-l-hommage-national-a-ginette-kolinka-la-classe-politique-outree-par-la-presence-d-elus-du-rassemblement-national_8333436.html": {
+  "anciens_titres": [],
+  "media": "francetvinfo",
+  "publie": "2026-12-17T10:52:43+00:00",
+  "titre": "\"Indécent\", \"indigne\" : à l'hommage national à Ginette Kolinka, la classe politique outrée par la présence d'élus du Rassemblement national",
+  "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/indecent-indigne-a-l-hommage-national-a-ginette-kolinka-la-classe-politique-outree-par-la-presence-d-elus-du-rassemblement-national_8333436.html",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html": {
   "anciens_titres": [
@@ -7559,6 +7873,14 @@
   "url": "https://www.humanite.fr/feminisme/boxe-professionnelle/boxe-victime-de-racisme-et-de-transphobie-imane-khelif-remonte-sur-le-ring-pour-son-premier-combat-pro",
   "vu": "2026-12-16T10:55:03+00:00"
  },
+ "https://www.humanite.fr/feminisme/donald-trump/affaire-epstein-donald-trump-soppose-a-une-loi-pour-louverture-des-dossiers-les-deputes-veulent-contourner-ce-veto": {
+  "anciens_titres": [],
+  "media": "humanite",
+  "publie": "2026-12-17T10:04:00+00:00",
+  "titre": "Affaire Epstein : Donald Trump s’oppose à une loi pour l’ouverture des dossiers, les députés veulent contourner ce veto",
+  "url": "https://www.humanite.fr/feminisme/donald-trump/affaire-epstein-donald-trump-soppose-a-une-loi-pour-louverture-des-dossiers-les-deputes-veulent-contourner-ce-veto",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.humanite.fr/feminisme/extreme-droite/shana-mendes-miss-france-2027-jetee-en-pature-pour-ses-propos-anti-rn": {
   "anciens_titres": [],
   "media": "humanite",
@@ -7566,6 +7888,14 @@
   "titre": "Shana Mendes, Miss France 2027, jetée en pâture pour ses propos anti-RN",
   "url": "https://www.humanite.fr/feminisme/extreme-droite/shana-mendes-miss-france-2027-jetee-en-pature-pour-ses-propos-anti-rn",
   "vu": "2026-12-16T13:52:13+00:00"
+ },
+ "https://www.humanite.fr/medias/audiovisuel-public/notre-avenir-est-en-jeu-les-salaries-de-france-televisions-en-greve-jeudi-17-decembre-pour-protester-contre-les-baisses-budgetaires": {
+  "anciens_titres": [],
+  "media": "humanite",
+  "publie": "2026-12-17T08:30:00+00:00",
+  "titre": "« Notre avenir est en jeu » : les salariés de France Télévisions en grève jeudi 17 décembre pour protester contre les baisses budgétaires",
+  "url": "https://www.humanite.fr/medias/audiovisuel-public/notre-avenir-est-en-jeu-les-salaries-de-france-televisions-en-greve-jeudi-17-decembre-pour-protester-contre-les-baisses-budgetaires",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.humanite.fr/medias/chine/liberte-de-la-presse-341-journalistes-sont-encore-detenus-dans-le-monde": {
   "anciens_titres": [],
@@ -7794,6 +8124,14 @@
   "titre": "Vincent Bouget, maire de Nîmes : « J’ai décidé de ne pas baisser les yeux face à l’extrême droite »",
   "url": "https://www.humanite.fr/politique/extreme-droite/vincent-bouget-maire-de-nimes-jai-decide-de-ne-pas-baisser-les-yeux-face-a-lextreme-droite",
   "vu": "2026-12-16T12:47:39+00:00"
+ },
+ "https://www.humanite.fr/politique/georges-ibrahim-abdallah/noisy-le-sec-le-maire-pcf-en-garde-a-vue-pour-avoir-nomme-une-place-au-nom-de-georges-ibrahim-abdallah": {
+  "anciens_titres": [],
+  "media": "humanite",
+  "publie": "2026-12-17T11:00:00+00:00",
+  "titre": "Noisy-le-Sec : le maire PCF Olivier Sarrabeyrouse en garde à vue pour avoir nommé une place Georges Ibrahim Abdallah",
+  "url": "https://www.humanite.fr/politique/georges-ibrahim-abdallah/noisy-le-sec-le-maire-pcf-en-garde-a-vue-pour-avoir-nomme-une-place-au-nom-de-georges-ibrahim-abdallah",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.humanite.fr/politique/ile-de-france/budget-2027-en-ile-de-france-la-region-nest-plus-un-partenaire-pour-faire-du-logement-accessible-denonce-celine-malaise": {
   "anciens_titres": [],
@@ -8306,6 +8644,14 @@
   "url": "https://www.la-croix.com/international/alice-rufo-ministre-deleguee-aux-armees-l-urgence-est-de-proteger-les-civils-ukrainiens-cet-hiver-20261215",
   "vu": "2026-12-16T10:55:03+00:00"
  },
+ "https://www.la-croix.com/international/au-japon-un-nouveau-souffle-pour-les-ecoles-a-l-abandon-20261217": {
+  "anciens_titres": [],
+  "media": "lacroix",
+  "publie": "2026-12-17T10:49:39+00:00",
+  "titre": "Au Japon, un nouveau souffle pour les écoles à l’abandon",
+  "url": "https://www.la-croix.com/international/au-japon-un-nouveau-souffle-pour-les-ecoles-a-l-abandon-20261217",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.la-croix.com/international/au-senegal-les-reseaux-sociaux-faussent-l-image-des-migrations-ils-mettent-en-avant-les-arrivees-heroiques-20261215": {
   "anciens_titres": [],
   "media": "lacroix",
@@ -8527,6 +8873,14 @@
   "url": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
   "vu": "2026-12-16T10:55:03+00:00"
  },
+ "https://www.la-croix.com/politique/presidentielle-2027-teddy-riner-a-la-recherche-d-un-second-souffle-20261217": {
+  "anciens_titres": [],
+  "media": "lacroix",
+  "publie": "2026-12-17T11:09:29+00:00",
+  "titre": "Présidentielle 2027 : Teddy Riner à la recherche d’un second souffle",
+  "url": "https://www.la-croix.com/politique/presidentielle-2027-teddy-riner-a-la-recherche-d-un-second-souffle-20261217",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.la-croix.com/population-natalite-divorces-les-grandes-tendances-demographiques-en-france-20261215": {
   "anciens_titres": [],
   "media": "lacroix",
@@ -8640,10 +8994,12 @@
   "vu": "2026-12-16T10:55:03+00:00"
  },
  "https://www.la-croix.com/societe/direct-hommage-national-ginette-kolinka-invalides-shoah-macron-aujourdhui-20261217": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "DIRECT. Hommage national à Ginette Kolinka : suivez la cérémonie aux Invalides"
+  ],
   "media": "lacroix",
   "publie": "2026-12-17T09:34:17+00:00",
-  "titre": "DIRECT. Hommage national à Ginette Kolinka : suivez la cérémonie aux Invalides",
+  "titre": "DIRECT. Hommage national à Ginette Kolinka : Macron dénonce « l’odieux antisémitisme »",
   "url": "https://www.la-croix.com/societe/direct-hommage-national-ginette-kolinka-invalides-shoah-macron-aujourdhui-20261217",
   "vu": "2026-12-17T09:44:28+00:00"
  },
@@ -8718,6 +9074,14 @@
   "titre": "Parlement : le projet de loi sur la cybersécurité définitivement adopté",
   "url": "https://www.la-croix.com/societe/parlement-le-projet-de-loi-sur-la-cybersecurite-definitivement-adopte-20261215",
   "vu": "2026-12-16T10:55:03+00:00"
+ },
+ "https://www.la-croix.com/societe/peluches-ia-un-cadeau-de-noel-emballe-dans-un-vide-juridique-inquietant-20261217": {
+  "anciens_titres": [],
+  "media": "lacroix",
+  "publie": "2026-12-17T11:09:02+00:00",
+  "titre": "Peluches IA : un cadeau de Noël emballé dans un vide juridique inquiétant",
+  "url": "https://www.la-croix.com/societe/peluches-ia-un-cadeau-de-noel-emballe-dans-un-vide-juridique-inquietant-20261217",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.la-croix.com/societe/proces-de-vincent-bollore-quatre-ans-de-prison-avec-sursis-requis-pour-corruption-au-togo-20261216": {
   "anciens_titres": [],
@@ -8981,11 +9345,12 @@
   "anciens_titres": [
    "EN DIRECT - Hommage national à Ginette Kolinka : Emmanuel Macron va présider ce jeudi la cérémonie aux Invalides, en présence du RN",
    "EN DIRECT - Hommage national à Ginette Kolinka : «Le RN lui vole son adieu à la nation», déclare l’un de ses petits-fils, qui n’ira pas à la cérémonie",
-   "EN DIRECT - Hommage national à Ginette Kolinka : les représentants du RN Sébastien Chenu et Edwige Diaz sont arrivés aux Invalides pour la cérémonie"
+   "EN DIRECT - Hommage national à Ginette Kolinka : les représentants du RN Sébastien Chenu et Edwige Diaz sont arrivés aux Invalides pour la cérémonie",
+   "EN DIRECT - Hommage national à Ginette Kolinka : suivez la cérémonie présidée par Emmanuel Macron aux Invalides"
   ],
   "media": "lefigaro",
   "publie": "2026-12-17T06:47:03+00:00",
-  "titre": "EN DIRECT - Hommage national à Ginette Kolinka : suivez la cérémonie présidée par Emmanuel Macron aux Invalides",
+  "titre": "EN DIRECT - Hommage à Ginette Kolinka : Emmanuel Macron dénonce ceux qui ont voulu «réduire les chambres à gaz» à «un point de détail de l’histoire»",
   "url": "https://www.lefigaro.fr/actualite-france/en-direct-hommage-national-ginette-kolinka-famille-rn-emmanuel-macron-ceremonie-invalides-20261217",
   "vu": "2026-12-17T06:50:53+00:00"
  },
@@ -9110,6 +9475,14 @@
   "titre": "Les deux derniers pandas géants de France ont quitté le zoo de Beauval pour la Chine",
   "url": "https://www.lefigaro.fr/animaux/les-deux-derniers-pandas-geants-de-france-ont-quitte-le-zoo-de-beauval-pour-la-chine-20261217",
   "vu": "2026-12-17T05:39:51+00:00"
+ },
+ "https://www.lefigaro.fr/arts-expositions/mort-a-86-ans-du-peintre-et-scenographe-argentin-roberto-plate-20261217": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-17T11:32:05+00:00",
+  "titre": "Mort à 86 ans du peintre et scénographe argentin Roberto Plate",
+  "url": "https://www.lefigaro.fr/arts-expositions/mort-a-86-ans-du-peintre-et-scenographe-argentin-roberto-plate-20261217",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.lefigaro.fr/automobile/recharger-sa-voiture-electrique-le-figaro-passe-en-revue-les-solutions-les-moins-cheres-20261211": {
   "anciens_titres": [],
@@ -9238,6 +9611,14 @@
   "titre": "«Longtemps j’ai voulu oublier, afin de recommencer à vivre» : Simone Polak, l’autre passeuse de mémoire de la Shoah",
   "url": "https://www.lefigaro.fr/culture/longtemps-j-ai-voulu-oublier-afin-de-recommencer-a-vivre-simone-polak-l-autre-passeuse-de-memoire-de-la-shoah-20261217",
   "vu": "2026-12-17T07:54:55+00:00"
+ },
+ "https://www.lefigaro.fr/economie/l-ue-condamne-tiktok-a-2-milliards-d-euros-d-amende-pour-avoir-expose-ses-utilisateurs-a-des-fonctionnalites-addictives-20261217": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-17T11:19:14+00:00",
+  "titre": "L’UE condamne TikTok à 1,9 milliard d’euros d’amende pour avoir exposé ses utilisateurs à des fonctionnalités addictives",
+  "url": "https://www.lefigaro.fr/economie/l-ue-condamne-tiktok-a-2-milliards-d-euros-d-amende-pour-avoir-expose-ses-utilisateurs-a-des-fonctionnalites-addictives-20261217",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-marine-le-pen-pense-qu-eric-zemmour-et-sarah-knafo-finiront-par-rejoindre-david-lisnard-20261216": {
   "anciens_titres": [],
@@ -9545,6 +9926,14 @@
   "url": "https://www.lefigaro.fr/international/gaza-le-fils-d-un-responsable-politique-du-hamas-tue-dans-une-frappe-israelienne-20261216",
   "vu": "2026-12-16T13:52:13+00:00"
  },
+ "https://www.lefigaro.fr/international/irremplacables-une-frappe-russe-detruit-trois-navires-de-guerre-du-18e-siecle-tresors-du-musee-ukrainien-tchaika-20261217": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-17T11:15:59+00:00",
+  "titre": "«Irremplaçables» : une frappe russe détruit trois navires de guerre du 18e siècle, trésors du musée ukrainien Tchaïka",
+  "url": "https://www.lefigaro.fr/international/irremplacables-une-frappe-russe-detruit-trois-navires-de-guerre-du-18e-siecle-tresors-du-musee-ukrainien-tchaika-20261217",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.lefigaro.fr/international/israel-dit-avoir-frappe-par-erreur-un-batiment-de-l-onu-dans-le-sud-de-la-syrie-20261216": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -9576,6 +9965,14 @@
   "titre": "Japon : des militaires arrêtés après la mort d'un officier, frappé lors d'un «entraînement» à coups de fouet et de sabre en bambou",
   "url": "https://www.lefigaro.fr/international/japon-des-militaires-arretes-apres-la-mort-d-un-officier-frappe-lors-d-un-entrainement-a-coups-de-fouet-et-de-sabre-en-bambou-20261217",
   "vu": "2026-12-17T05:39:51+00:00"
+ },
+ "https://www.lefigaro.fr/international/l-ukraine-va-franchir-une-nouvelle-etape-dans-son-processus-d-adhesion-a-l-ue-volodymyr-zelensky-reclame-la-paix-pour-2027-20261217": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-17T10:53:57+00:00",
+  "titre": "L’Ukraine va franchir une nouvelle étape dans son processus d’adhésion à l’UE, Volodymyr Zelensky réclame «la paix» pour 2027",
+  "url": "https://www.lefigaro.fr/international/l-ukraine-va-franchir-une-nouvelle-etape-dans-son-processus-d-adhesion-a-l-ue-volodymyr-zelensky-reclame-la-paix-pour-2027-20261217",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.lefigaro.fr/international/lache-par-donald-trump-volodymyr-zelensky-s-appuie-sur-ses-allies-europeens-20261216": {
   "anciens_titres": [],
@@ -9691,6 +10088,14 @@
   "url": "https://www.lefigaro.fr/medias/si-elle-vise-vincent-bollore-la-hausse-de-la-tva-rate-sa-cible-le-patron-de-canal-s-insurge-contre-le-budget-2027-20261216",
   "vu": "2026-12-16T19:14:36+00:00"
  },
+ "https://www.lefigaro.fr/meteo/faut-il-craindre-une-tempete-en-france-pour-ce-dernier-week-end-avant-noel-20261217": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-17T11:21:52+00:00",
+  "titre": "Faut-il craindre une tempête en France pour ce dernier week-end avant Noël ?",
+  "url": "https://www.lefigaro.fr/meteo/faut-il-craindre-une-tempete-en-france-pour-ce-dernier-week-end-avant-noel-20261217",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.lefigaro.fr/nantes/a-nantes-le-meurtre-d-un-artiste-sans-abri-au-pied-de-la-tour-bretagne-aurait-ete-minutieusement-premedite-20261216": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -9706,6 +10111,14 @@
   "titre": "De l’occupation des campus à l’agression de sa présidente, l’inquiétante escalade des violences d’ultragauche à l’université de Nantes",
   "url": "https://www.lefigaro.fr/nantes/de-l-occupation-des-campus-a-l-agression-de-sa-presidente-l-inquietante-escalade-des-violences-d-ultragauche-a-l-universite-de-nantes-20261216",
   "vu": "2026-12-16T15:38:00+00:00"
+ },
+ "https://www.lefigaro.fr/nantes/la-vendee-tend-la-main-au-canon-francais-apres-l-annulation-d-un-banquet-a-la-roche-sur-yon-20261217": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-17T11:29:51+00:00",
+  "titre": "La Vendée tend la main au Canon français après l’annulation d’un banquet à La Roche-sur-Yon",
+  "url": "https://www.lefigaro.fr/nantes/la-vendee-tend-la-main-au-canon-francais-apres-l-annulation-d-un-banquet-a-la-roche-sur-yon-20261217",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.lefigaro.fr/politique/appels-a-manifester-du-19-decembre-laurent-nunez-pointe-un-samedi-a-haut-risque-20261216": {
   "anciens_titres": [],
@@ -9916,6 +10329,14 @@
   "titre": "Golf : le coup de génie de Rory McIlroy au putter en vidéo",
   "url": "https://www.lefigaro.fr/sports/autres-sports/golf-le-coup-de-genie-de-rory-mcilroy-en-video-20261217",
   "vu": "2026-12-17T09:44:28+00:00"
+ },
+ "https://www.lefigaro.fr/sports/autres-sports/je-me-sens-tres-proche-des-insoumis-l-ex-champion-du-monde-de-marche-yohann-diniz-s-investit-aupres-de-lfi-pour-la-presidentielle-20261217": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-17T11:33:07+00:00",
+  "titre": "«Je me sens très proche des Insoumis», l’ex-champion du monde de marche Yohann Diniz s’investit auprès de LFI pour la présidentielle",
+  "url": "https://www.lefigaro.fr/sports/autres-sports/je-me-sens-tres-proche-des-insoumis-l-ex-champion-du-monde-de-marche-yohann-diniz-s-investit-aupres-de-lfi-pour-la-presidentielle-20261217",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.lefigaro.fr/sports/cyclisme/cyclisme-oscar-freire-arrete-dans-le-cadre-d-une-enquete-pour-violences-presumees-envers-son-ex-compagne-20261217": {
   "anciens_titres": [],
@@ -10258,7 +10679,7 @@
  "https://www.lemonde.fr/economie/article/2026/12/17/la-banque-lcl-sanctionnee-par-une-amende-de-7-millions-d-euros-de-l-amf-pour-des-manquements-dans-la-gestion-sous-mandat_6822525_3234.html": {
   "anciens_titres": [],
   "media": "lemonde",
-  "publie": "2026-12-17T09:56:25+00:00",
+  "publie": "2026-12-17T09:56:23+00:00",
   "titre": "La banque LCL sanctionnée par une amende de 7 millions d’euros de l’AMF pour des manquements dans la gestion sous mandat",
   "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-banque-lcl-sanctionnee-par-une-amende-de-7-millions-d-euros-de-l-amf-pour-des-manquements-dans-la-gestion-sous-mandat_6822525_3234.html",
   "vu": "2026-12-17T10:39:31+00:00"
@@ -10304,6 +10725,14 @@
   "titre": "« Sur le sentiment de perte du futur, les années 1970 ont une leçon à nous transmettre »",
   "url": "https://www.lemonde.fr/idees/article/2026/12/16/sur-le-sentiment-de-perte-du-futur-les-annees-1970-ont-une-lecon-a-nous-transmettre_6822232_3232.html",
   "vu": "2026-12-16T17:30:02+00:00"
+ },
+ "https://www.lemonde.fr/idees/article/2026/12/17/autoroutes-le-prix-de-la-defiance-entre-l-etat-et-les-exploitants-prives_6822529_3232.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-17T11:00:03+00:00",
+  "titre": "Autoroutes : le prix de la défiance entre l’Etat et les exploitants privés",
+  "url": "https://www.lemonde.fr/idees/article/2026/12/17/autoroutes-le-prix-de-la-defiance-entre-l-etat-et-les-exploitants-prives_6822529_3232.html",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.lemonde.fr/idees/article/2026/12/17/comment-sheikh-hasina-ex-dirigeante-honnie-menace-de-destabiliser-le-bangladesh_6822519_3232.html": {
   "anciens_titres": [],
@@ -10483,6 +10912,14 @@
   "url": "https://www.lemonde.fr/international/article/2026/12/17/howard-lutnick-secretaire-au-commerce-de-l-administration-americaine-dans-le-cyclone-de-l-affaire-nvidia_6822495_3210.html",
   "vu": "2026-12-17T04:41:32+00:00"
  },
+ "https://www.lemonde.fr/international/article/2026/12/17/le-souvenir-douloureux-de-la-crise-economique-de-2001-hante-l-argentine-de-javier-milei_6822424_3210.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-17T02:30:02+00:00",
+  "titre": "« On l’évoque comme un fantôme » : la grave crise économique de 2001 hante l’Argentine de Javier Milei",
+  "url": "https://www.lemonde.fr/international/article/2026/12/17/le-souvenir-douloureux-de-la-crise-economique-de-2001-hante-l-argentine-de-javier-milei_6822424_3210.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.lemonde.fr/international/article/2026/12/17/turquie-la-famille-d-un-journaliste-assassine-en-2007-demande-la-reouverture-de-l-enquete_6822509_3210.html": {
   "anciens_titres": [
    "Turquie : la famille d’un journaliste assassiné en 2007 demande la réouverture de l’enquête"
@@ -10601,6 +11038,22 @@
   "url": "https://www.lemonde.fr/m-styles/article/2026/12/16/en-republique-tcheque-la-foret-de-boheme-ou-le-loup-est-roi_6822129_4497319.html",
   "vu": "2026-12-16T11:41:42+00:00"
  },
+ "https://www.lemonde.fr/m-styles/article/2026/12/17/notre-selection-de-trois-adresses-parisiennes-pour-un-reveillon-festif-et-vegetarien_6822534_4497319.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-17T11:23:59+00:00",
+  "titre": "Notre sélection de trois adresses parisiennes pour un réveillon festif et végétarien !",
+  "url": "https://www.lemonde.fr/m-styles/article/2026/12/17/notre-selection-de-trois-adresses-parisiennes-pour-un-reveillon-festif-et-vegetarien_6822534_4497319.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.lemonde.fr/outre-mer/article/2026/12/17/en-martinique-le-bout-du-monde-tourne-le-dos-a-l-election-presidentielle-rien-ne-marche-ici-et-vous-voulez-qu-on-vote_6822492_1840826.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-17T04:00:20+00:00",
+  "titre": "A la Martinique, le « bout du monde » tourne le dos à l’élection présidentielle : « Rien ne marche ici et vous voulez qu’on vote ? »",
+  "url": "https://www.lemonde.fr/outre-mer/article/2026/12/17/en-martinique-le-bout-du-monde-tourne-le-dos-a-l-election-presidentielle-rien-ne-marche-ici-et-vous-voulez-qu-on-vote_6822492_1840826.html",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.lemonde.fr/pixels/article/2026/12/16/cdiscount-victime-d-un-piratage-les-coordonnees-bancaires-des-clients-non-compromises_6822218_4408996.html": {
   "anciens_titres": [],
   "media": "lemonde",
@@ -10624,6 +11077,14 @@
   "titre": "L’influenceuse Lou Suco, placée en garde à vue pour « menaces de mort » contre Rodolphe Saadé, comparaîtra en mars 2027",
   "url": "https://www.lemonde.fr/pixels/article/2026/12/16/l-influenceuse-lou-suco-placee-en-garde-a-vue-pour-menaces-de-mort-contre-rodolphe-saade-comparaitra-en-mars-2027_6822206_4408996.html",
   "vu": "2026-12-16T14:46:35+00:00"
+ },
+ "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-17T11:00:03+00:00",
+  "titre": "TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »",
+  "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.lemonde.fr/planete/article/2026/12/16/conflits-d-interets-manque-d-efficacite-l-autorite-de-la-concurrence-alerte-sur-les-defaillances-du-modele-francais-de-gestion-des-dechets_6822179_3244.html": {
   "anciens_titres": [],
@@ -10886,11 +11347,12 @@
  },
  "https://www.lemonde.fr/societe/article/2026/12/17/a-lyon-le-maire-veut-augmenter-au-maximum-la-taxe-sur-les-logements-vacants_6822518_3224.html": {
   "anciens_titres": [
-   "Logement à Lyon : le maire de Lyon veut augmenter au maximum la taxe sur les logements vacants pour répondre à la crise"
+   "Logement à Lyon : le maire de Lyon veut augmenter au maximum la taxe sur les logements vacants pour répondre à la crise",
+   "Logement à Lyon : Grégory Doucet veut augmenter au maximum la taxe sur les logements vacants pour répondre à la crise"
   ],
   "media": "lemonde",
   "publie": "2026-12-17T09:00:02+00:00",
-  "titre": "Logement à Lyon : Grégory Doucet veut augmenter au maximum la taxe sur les logements vacants pour répondre à la crise",
+  "titre": "Logement à Lyon : Grégory Doucet veut augmenter au maximum la taxe sur les biens vacants pour répondre à la crise",
   "url": "https://www.lemonde.fr/societe/article/2026/12/17/a-lyon-le-maire-veut-augmenter-au-maximum-la-taxe-sur-les-logements-vacants_6822518_3224.html",
   "vu": "2026-12-17T09:44:28+00:00"
  },
@@ -10940,6 +11402,14 @@
   "titre": "EN DIRECT, hommage national à Ginette Kolinka, survivante de la Shoah : la cérémonie débute à 11 h 30 aux Invalides",
   "url": "https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-rescapee-de-la-shoah-les-dernieres-informations-sur-la-ceremonie-aux-invalides_6822513_3224.html",
   "vu": "2026-12-17T08:47:33+00:00"
+ },
+ "https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-survivante-de-la-shoah-il-est-des-voix-et-des-visages-qui-traversent-le-temps-guident-dans-les-tempetes-dechirent-le-silence-le-temoignage-d-une-enseignante-aux-invalides_6822513_3224.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-17T11:05:17+00:00",
+  "titre": "EN DIRECT, hommage national à Ginette Kolinka, survivante de la Shoah : Emmanuel Macron appelle à « combattre en bloc » le « fléau » de l’antisémitisme",
+  "url": "https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-survivante-de-la-shoah-il-est-des-voix-et-des-visages-qui-traversent-le-temps-guident-dans-les-tempetes-dechirent-le-silence-le-temoignage-d-une-enseignante-aux-invalides_6822513_3224.html",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.lemonde.fr/sport/article/2026/12/16/euro-de-handball-victorieuse-de-la-croatie-la-france-se-qualifie-pour-les-demi-finales_6822246_3243.html": {
   "anciens_titres": [],
@@ -11038,6 +11508,14 @@
   "titre": "Un bouchon nouvelle génération, un somptueux goûter d’hiver, un chocolat de palace… Notre sélection gourmande",
   "url": "https://www.leparisien.fr/bien-manger/un-bouchon-nouvelle-generation-un-somptueux-gouter-dhiver-un-chocolat-de-palace-notre-selection-gourmande-17-12-2026-MHB6LEMXVBAYBMI4DJZLRLQKME.php",
   "vu": "2026-12-17T10:39:31+00:00"
+ },
+ "https://www.leparisien.fr/bouches-du-rhone-13/stupeur-en-provence-le-petit-fils-de-marcel-pagnol-interdit-ses-pieces-aux-compagnies-de-theatre-amateur-17-12-2026-BXCCUULORJBJHHT53YPIS6OUCA.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Stupeur en Provence : le petit-fils de Marcel Pagnol interdit ses pièces aux compagnies de théâtre amateur",
+  "url": "https://www.leparisien.fr/bouches-du-rhone-13/stupeur-en-provence-le-petit-fils-de-marcel-pagnol-interdit-ses-pieces-aux-compagnies-de-theatre-amateur-17-12-2026-BXCCUULORJBJHHT53YPIS6OUCA.php",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.leparisien.fr/calvados-14/apres-les-derapages-racistes-le-retour-du-canon-francais-en-2027-a-caen-fait-reagir-16-12-2026-RBFFQUXICRA7JEMHLRUKQ6G44I.php": {
   "anciens_titres": [],
@@ -11257,6 +11735,14 @@
   "url": "https://www.leparisien.fr/culture-loisirs/sortir-region-parisienne/cest-inhabituel-on-va-le-recommander-au-paradis-latin-on-ose-le-cabaret-de-kamel-ouali-pour-les-enfants-16-12-2026-SOS6ZGSDGZFLLP37MA45YPX6GE.php",
   "vu": "2026-12-16T12:47:39+00:00"
  },
+ "https://www.leparisien.fr/culture-loisirs/sortir-region-parisienne/on-vient-ici-tous-les-ans-pour-rever-la-magie-de-noel-opere-toujours-a-vaux-le-vicomte-17-12-2026-TPGWM63MOJFH5OA5IVVVSOEZCI.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "« On vient ici tous les ans pour rêver » : la magie de Noël opère toujours à Vaux-le-Vicomte",
+  "url": "https://www.leparisien.fr/culture-loisirs/sortir-region-parisienne/on-vient-ici-tous-les-ans-pour-rever-la-magie-de-noel-opere-toujours-a-vaux-le-vicomte-17-12-2026-TPGWM63MOJFH5OA5IVVVSOEZCI.php",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.leparisien.fr/culture-loisirs/sortir-region-parisienne/patins-en-folie-au-parc-andre-citroen-on-a-teste-pour-vous-la-plus-grande-patinoire-en-exterieur-de-paris-16-12-2026-KUDJOMAVR5HINOFFNKQLKICVHA.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -11369,11 +11855,12 @@
  "https://www.leparisien.fr/economie/consommation/carburants-dans-loise-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-jeudi-17-decembre-17-12-2026-2PYY35VIN5BQFHL5IQY3DTIMZQ.php": {
   "anciens_titres": [
    "Carburants dans l'Oise : où faire le plein d'essence ou de gazole au meilleur prix ce jeudi 17 décembre ?",
-   "Prix des carburants dans l'Oise : où trouver les stations les moins chères ce jeudi 17 décembre ?"
+   "Prix des carburants dans l'Oise : où trouver les stations les moins chères ce jeudi 17 décembre ?",
+   "Prix des carburants dans l'Oise : voici les stations les moins chères ce jeudi 17 décembre"
   ],
   "media": "leparisien",
   "publie": null,
-  "titre": "Prix des carburants dans l'Oise : voici les stations les moins chères ce jeudi 17 décembre",
+  "titre": "Prix des carburants dans l'Oise : où trouver les stations les moins chères ce jeudi 17 décembre ?",
   "url": "https://www.leparisien.fr/economie/consommation/carburants-dans-loise-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-jeudi-17-decembre-17-12-2026-2PYY35VIN5BQFHL5IQY3DTIMZQ.php",
   "vu": "2026-12-17T04:41:32+00:00"
  },
@@ -11388,11 +11875,12 @@
  "https://www.leparisien.fr/economie/consommation/carburants-en-essonne-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-jeudi-17-decembre-17-12-2026-AQW6Q74HCZHBHF6YOOAK64AUSY.php": {
   "anciens_titres": [
    "Carburants en Essonne : où faire le plein d'essence ou de gazole au meilleur prix ce jeudi 17 décembre ?",
-   "Prix des carburants en Essonne : voici les stations les moins chères ce jeudi 17 décembre"
+   "Prix des carburants en Essonne : voici les stations les moins chères ce jeudi 17 décembre",
+   "Prix des carburants en Essonne : où trouver les stations les moins chères ce jeudi 17 décembre ?"
   ],
   "media": "leparisien",
   "publie": null,
-  "titre": "Prix des carburants en Essonne : où trouver les stations les moins chères ce jeudi 17 décembre ?",
+  "titre": "Carburants en Essonne : où faire le plein d'essence ou de gazole au meilleur prix ce jeudi 17 décembre ?",
   "url": "https://www.leparisien.fr/economie/consommation/carburants-en-essonne-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-jeudi-17-decembre-17-12-2026-AQW6Q74HCZHBHF6YOOAK64AUSY.php",
   "vu": "2026-12-17T04:41:32+00:00"
  },
@@ -11453,10 +11941,12 @@
   "vu": "2026-12-17T04:41:32+00:00"
  },
  "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-le-val-doise-ou-trouver-les-stations-les-moins-cheres-ce-jeudi-17-decembre-17-12-2026-LQPDO53EMNBCLL5VM3CN5GEF4E.php": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Prix des carburants dans le Val-d'Oise : voici les stations les moins chères ce jeudi 17 décembre"
+  ],
   "media": "leparisien",
   "publie": null,
-  "titre": "Prix des carburants dans le Val-d'Oise : voici les stations les moins chères ce jeudi 17 décembre",
+  "titre": "Prix des carburants dans le Val-d'Oise : où trouver les stations les moins chères ce jeudi 17 décembre ?",
   "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-le-val-doise-ou-trouver-les-stations-les-moins-cheres-ce-jeudi-17-decembre-17-12-2026-LQPDO53EMNBCLL5VM3CN5GEF4E.php",
   "vu": "2026-12-17T05:39:51+00:00"
  },
@@ -11487,7 +11977,7 @@
   ],
   "media": "leparisien",
   "publie": null,
-  "titre": "Prix des carburants dans Paris : voici les stations les moins chères ce jeudi 17 décembre",
+  "titre": "Carburants dans Paris : où faire le plein d'essence ou de gazole au meilleur prix ce jeudi 17 décembre ?",
   "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-paris-ou-trouver-les-stations-les-moins-cheres-ce-jeudi-17-decembre-17-12-2026-RTXQ3AYED5CK5FEJQB3LRMRHXU.php",
   "vu": "2026-12-17T04:41:32+00:00"
  },
@@ -12260,6 +12750,14 @@
   "url": "https://www.leparisien.fr/hauts-de-seine-92/si-ca-na-pas-eu-dinfluence-sur-les-resultats-a-clichy-les-soupcons-de-fraude-lors-des-municipales-divisent-17-12-2026-FIQEIE63QZFVBHK4IWOO4AU5FM.php",
   "vu": "2026-12-17T07:54:55+00:00"
  },
+ "https://www.leparisien.fr/hauts-de-seine-92/universite-de-nanterre-les-forces-de-lordre-font-evacuer-le-batiment-ricoeur-occupe-depuis-plus-dun-mois-17-12-2026-O3YRDFMW4NFZ7IRVRASE33ZCQU.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Université de Nanterre : les forces de l’ordre font évacuer le bâtiment Ricœur, occupé depuis plus d’un mois",
+  "url": "https://www.leparisien.fr/hauts-de-seine-92/universite-de-nanterre-les-forces-de-lordre-font-evacuer-le-batiment-ricoeur-occupe-depuis-plus-dun-mois-17-12-2026-O3YRDFMW4NFZ7IRVRASE33ZCQU.php",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.leparisien.fr/high-tech/argent-liquide-et-trousse-durgence-le-canada-appelle-ses-citoyens-a-se-preparer-face-aux-cyberattaques-16-12-2026-XZ7QRQFDIFEB5CD34OTB4ARHDE.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -12317,10 +12815,12 @@
   "vu": "2026-12-16T10:55:03+00:00"
  },
  "https://www.leparisien.fr/immobilier/une-vraie-passoire-a-paris-le-proprietaire-dune-studette-condamne-pour-une-douche-responsable-dinfiltrations-chez-sa-voisine-17-12-2026-5THMI3F7KZFYVI7V5LP37KQO2A.php": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "« Une vraie passoire » : à Paris, le propriétaire d’une studette condamné pour une douche responsable d’infiltrations chez sa voisine"
+  ],
   "media": "leparisien",
   "publie": null,
-  "titre": "« Une vraie passoire » : à Paris, le propriétaire d’une studette condamné pour une douche responsable d’infiltrations chez sa voisine",
+  "titre": "À Paris, le propriétaire d’une studette condamné à verser 17 700 euros à sa voisine après des infiltrations liées à sa douche",
   "url": "https://www.leparisien.fr/immobilier/une-vraie-passoire-a-paris-le-proprietaire-dune-studette-condamne-pour-une-douche-responsable-dinfiltrations-chez-sa-voisine-17-12-2026-5THMI3F7KZFYVI7V5LP37KQO2A.php",
   "vu": "2026-12-17T06:50:53+00:00"
  },
@@ -12500,6 +13000,22 @@
   "url": "https://www.leparisien.fr/international/il-cherche-a-manipuler-les-regles-en-argentine-javier-milei-fait-suspendre-les-primaires-pour-la-presidentielle-2027-17-12-2026-G5KOEVTSU5FBRP2IMNGDHD3EXM.php",
   "vu": "2026-12-16T23:59:45+00:00"
  },
+ "https://www.leparisien.fr/international/israel/israel-benyamin-netanyahou-appelle-a-larret-immediat-des-violences-lors-de-manifestations-de-son-camp-17-12-2026-KAL6K5LSRZHIJFPAE27Z4K6VLA.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Israël : Benyamin Netanyahou appelle à l’arrêt « immédiat » des violences lors de manifestations de son camp",
+  "url": "https://www.leparisien.fr/international/israel/israel-benyamin-netanyahou-appelle-a-larret-immediat-des-violences-lors-de-manifestations-de-son-camp-17-12-2026-KAL6K5LSRZHIJFPAE27Z4K6VLA.php",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.leparisien.fr/international/la-finlande-accuse-la-russie-davoir-tente-de-pirater-les-comptes-signal-de-membres-du-gouvernement-17-12-2026-YRG43OAVWFE3DGXBLXGDCZVDS4.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "La Finlande accuse la Russie d’avoir tenté de pirater les comptes Signal de membres du gouvernement",
+  "url": "https://www.leparisien.fr/international/la-finlande-accuse-la-russie-davoir-tente-de-pirater-les-comptes-signal-de-membres-du-gouvernement-17-12-2026-YRG43OAVWFE3DGXBLXGDCZVDS4.php",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.leparisien.fr/international/la-france-doit-payer-quelle-le-veuille-ou-non-le-president-algerien-relance-paris-sur-les-indemnisations-des-essais-nucleaires-17-12-2026-IGTPYRPSZRGCJNAXEGAUIUNNI4.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -12650,6 +13166,14 @@
   "url": "https://www.leparisien.fr/international/un-festin-en-temps-de-peste-le-noel-fastueux-de-moscou-compare-a-hunger-games-les-deux-visages-de-la-russie-en-guerre-16-12-2026-LRCHZD4WAVHUHICAKSHDNJ7QNI.php",
   "vu": "2026-12-16T10:55:03+00:00"
  },
+ "https://www.leparisien.fr/international/xenia-fedorova-quest-ce-que-le-repertoire-de-linfluence-etrangere-sur-lequel-lex-chroniqueuse-pro-kremlin-de-cnews-netait-pas-inscrite-17-12-2026-OS3LBZHJHNAB5GUW3JLVDWMJBY.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Xenia Fedorova : qu’est-ce que le répertoire de l’influence étrangère, sur lequel l’ex-chroniqueuse pro-Kremlin de CNews n’était pas inscrite ?",
+  "url": "https://www.leparisien.fr/international/xenia-fedorova-quest-ce-que-le-repertoire-de-linfluence-etrangere-sur-lequel-lex-chroniqueuse-pro-kremlin-de-cnews-netait-pas-inscrite-17-12-2026-OS3LBZHJHNAB5GUW3JLVDWMJBY.php",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.leparisien.fr/loire-atlantique-44/la-presidente-de-luniversite-de-nantes-agressee-par-un-individu-masque-une-plainte-deposee-JFBHK52IY5FZDC6YVAGKWM2D3Y.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -12673,6 +13197,14 @@
   "titre": "Cette sucrerie de la Marne grimpe dans le classement des plus gros pollueurs industriels français",
   "url": "https://www.leparisien.fr/marne-51/cette-sucrerie-de-la-marne-grimpe-dans-le-classement-des-plus-gros-pollueurs-industriels-francais-16-12-2026-TCUNYXURNVBITNBY7RKQHGW6MQ.php",
   "vu": "2026-12-16T12:47:39+00:00"
+ },
+ "https://www.leparisien.fr/marne-51/quel-avenir-pour-ces-enfants-de-la-marne-prives-de-leur-ecole-depuis-les-intemperies-de-novembre-17-12-2026-SKMBJQNFFBEAVLHKTESCKPJ3YA.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Quel avenir pour ces enfants de la Marne, privés de leur école depuis les intempéries de novembre ?",
+  "url": "https://www.leparisien.fr/marne-51/quel-avenir-pour-ces-enfants-de-la-marne-prives-de-leur-ecole-depuis-les-intemperies-de-novembre-17-12-2026-SKMBJQNFFBEAVLHKTESCKPJ3YA.php",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.leparisien.fr/mayenne-53/des-medecins-une-pharmacie-un-restaurant-gastronomique-a-saint-denis-danjou-les-secrets-de-la-renaissance-dun-village-rural-16-12-2026-SJ4QAH7AUBDEDDYVCIRTJMYJUA.php": {
   "anciens_titres": [],
@@ -12846,6 +13378,14 @@
   "url": "https://www.leparisien.fr/paris-75/matraquage-ou-transformation-de-la-ville-pourquoi-paris-augmente-ses-tarifs-de-stationnement-16-12-2026-ACN725V5KJBBZCEBTN3KST6BAM.php",
   "vu": "2026-12-16T10:55:03+00:00"
  },
+ "https://www.leparisien.fr/paris-75/mort-de-ginette-kolinka-le-rassemblement-national-portera-plainte-contre-luejf-apres-leur-action-de-collage-sur-le-siege-du-parti-17-12-2026-4RS2JHXCKZERVDNN77XK7GGIGE.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Mort de Ginette Kolinka : le Rassemblement national va porter plainte contre l’UEJF après leur action de collage sur le siège du parti",
+  "url": "https://www.leparisien.fr/paris-75/mort-de-ginette-kolinka-le-rassemblement-national-portera-plainte-contre-luejf-apres-leur-action-de-collage-sur-le-siege-du-parti-17-12-2026-4RS2JHXCKZERVDNN77XK7GGIGE.php",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.leparisien.fr/paris-75/nous-nous-etions-plantes-sur-lampleur-du-phenomene-en-un-an-la-ligne-decoute-dediee-aux-victimes-du-periscolaire-a-paris-a-enregistre-2-800-appels-16-12-2026-QOVOSUECFFH5RK2OR4VWKZPIFQ.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -12909,6 +13449,14 @@
   "titre": "Budget européen 2028-2034 : ce dossier explosif qui lie Emmanuel Macron à son successeur",
   "url": "https://www.leparisien.fr/politique/budget-europeen-2028-2034-ce-dossier-explosif-qui-lie-emmanuel-macron-a-son-successeur-16-12-2026-W666KV2AZJDXDNJKX3PE4JIGTM.php",
   "vu": "2026-12-16T10:55:03+00:00"
+ },
+ "https://www.leparisien.fr/politique/critiques-de-miss-france-2027-contre-le-rn-oh-mince-elle-est-belle-mais-en-plus-elle-reflechit-segolene-royal-defend-shana-mendes-17-12-2026-JT7VOXBM3VGGDB252PF7EQBFRQ.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Critiques de Miss France 2027 contre le RN : « Oh mince, elle est belle mais en plus elle réfléchit », Ségolène Royal défend Shana Mendes",
+  "url": "https://www.leparisien.fr/politique/critiques-de-miss-france-2027-contre-le-rn-oh-mince-elle-est-belle-mais-en-plus-elle-reflechit-segolene-royal-defend-shana-mendes-17-12-2026-JT7VOXBM3VGGDB252PF7EQBFRQ.php",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.leparisien.fr/politique/derogations-date-effective-ce-que-contient-le-nouveau-texte-dinterdiction-des-reseaux-sociaux-aux-moins-de-15-ans-16-12-2026-5SWONZJ4B5B7RPAKOWB6Q2QWME.php": {
   "anciens_titres": [],
@@ -13105,11 +13653,12 @@
  "https://www.leparisien.fr/societe/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-aux-invalides-presidee-par-emmanuel-macron-avec-la-presence-du-rn-17-12-2026-BVWJOAHFUFEPJINI7ZPRAOVCVU.php": {
   "anciens_titres": [
    "DIRECT. Hommage à Ginette Kolinka : jusque dans les années 1990, «elle avait peur de déranger, et de choquer», affirme son petit-fils Roman",
-   "DIRECT. Hommage à Ginette Kolinka : « Les dernières volontés d'un mort, ça se respecte », estime Éric Dupond-Moretti à propos de la présence du RN"
+   "DIRECT. Hommage à Ginette Kolinka : « Les dernières volontés d'un mort, ça se respecte », estime Éric Dupond-Moretti à propos de la présence du RN",
+   "DIRECT. Hommage à Ginette Kolinka : les invités arrivent dans la cour des Invalides, la cérémonie va démarrer"
   ],
   "media": "leparisien",
   "publie": null,
-  "titre": "DIRECT. Hommage à Ginette Kolinka : les invités arrivent dans la cour des Invalides, la cérémonie va démarrer",
+  "titre": "DIRECT. Hommage à Ginette Kolinka : Emmanuel Macron dénonce ceux qui ont voulu «réduire les chambres à gaz» à «un point de détail de l'histoire »",
   "url": "https://www.leparisien.fr/societe/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-aux-invalides-presidee-par-emmanuel-macron-avec-la-presence-du-rn-17-12-2026-BVWJOAHFUFEPJINI7ZPRAOVCVU.php",
   "vu": "2026-12-17T07:54:55+00:00"
  },
@@ -13120,6 +13669,14 @@
   "titre": "Hommage à Ginette Kolinka aux Invalides : « Je n’y serai pas », annonce son petit-fils Roman qui dénonce la présence du RN",
   "url": "https://www.leparisien.fr/societe/hommage-a-ginette-kolinka-aux-invalides-je-ny-serai-pas-annonce-son-petit-fils-roman-qui-denonce-la-presence-du-rn-17-12-2026-RDVR4TXPAFFSRE6OY6QR5Y3H7U.php",
   "vu": "2026-12-17T08:47:33+00:00"
+ },
+ "https://www.leparisien.fr/societe/hommage-a-ginette-kolinka-fin-du-devoir-conjugal-parcoursup-2027-les-infos-a-retenir-ce-midi-17-12-2026-7TSOIXIXWZHHTF644AZYCSSL6Y.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Hommage à Ginette Kolinka, fin du « devoir conjugal », Parcoursup 2027 : les infos à retenir ce midi",
+  "url": "https://www.leparisien.fr/societe/hommage-a-ginette-kolinka-fin-du-devoir-conjugal-parcoursup-2027-les-infos-a-retenir-ce-midi-17-12-2026-7TSOIXIXWZHHTF644AZYCSSL6Y.php",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.leparisien.fr/societe/hommage-a-ginette-kolinka-heure-par-heure-le-programme-detaille-de-la-ceremonie-aux-invalides-presidee-ce-jeudi-par-emmanuel-macron-17-12-2026-P4NIOIEGIREZDMFHCJKONL5EJU.php": {
   "anciens_titres": [],
@@ -13895,6 +14452,14 @@
   "url": "https://www.lexpress.fr/economie/emploi/management/management-les-sept-livres-de-2026-a-lire-absolument-selon-les-experts-224DKCQFRRDJTMCMKGYA6MMJFI/",
   "vu": "2026-12-16T10:55:03+00:00"
  },
+ "https://www.lexpress.fr/economie/emploi/management/passer-du-col-blanc-au-col-bleu-pourquoi-les-cadres-francais-y-sont-si-mal-prepares-face-a-lia-LEWXVU64TNBINHIRV4UUWNXQZM/": {
+  "anciens_titres": [],
+  "media": "lexpress",
+  "publie": "2026-12-17T11:30:00+00:00",
+  "titre": "Passer du col blanc au col bleu : pourquoi les cadres français y sont si mal préparés face à l’IA",
+  "url": "https://www.lexpress.fr/economie/emploi/management/passer-du-col-blanc-au-col-bleu-pourquoi-les-cadres-francais-y-sont-si-mal-prepares-face-a-lia-LEWXVU64TNBINHIRV4UUWNXQZM/",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.lexpress.fr/economie/entreprises/bernard-arnault-xavier-niel-la-bataille-secrete-des-milliardaires-pour-lhotel-pozzo-di-borgo-le-6D5BFKJOJJCFTJHLUANQU6SWUY/": {
   "anciens_titres": [],
   "media": "lexpress",
@@ -13910,6 +14475,14 @@
   "titre": "Bitcoin : faut-il sacrifier le trésor de son prophète Satoshi Nakamoto ?",
   "url": "https://www.lexpress.fr/economie/high-tech/bitcoin-faut-il-sacrifier-le-tresor-de-son-prophete-satoshi-nakamoto-ANDWOZSZGNAWJMSRDPX7LY3TFQ/",
   "vu": "2026-12-16T10:55:03+00:00"
+ },
+ "https://www.lexpress.fr/economie/high-tech/face-aux-cyberattaques-leurope-doit-passer-a-loffensive-par-eric-chol-CVJWHFY7QJHXZHU4GQ4AGBT6QE/": {
+  "anciens_titres": [],
+  "media": "lexpress",
+  "publie": "2026-12-17T11:00:00+00:00",
+  "titre": "Face aux cyberattaques, l’Europe doit passer à l’offensive, par Eric Chol",
+  "url": "https://www.lexpress.fr/economie/high-tech/face-aux-cyberattaques-leurope-doit-passer-a-loffensive-par-eric-chol-CVJWHFY7QJHXZHU4GQ4AGBT6QE/",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.lexpress.fr/economie/politique-economique/abdelmalek-alaoui-economiste-marocain-le-proces-fait-au-maroc-sur-son-partenariat-avec-la-chine-est-5DXG6UYOCVBV7IHU27JHK23CG4/": {
   "anciens_titres": [],
@@ -14859,6 +15432,14 @@
   "url": "https://www.liberation.fr/culture/lucie-aubrac-par-lucie-tisser-les-mots-dune-vie-hors-norme-20261217_4CL2LV4OXJDWRGSBJFALVXGLUQ/",
   "vu": "2026-12-17T06:50:53+00:00"
  },
+ "https://www.liberation.fr/culture/musique/vises-par-une-oqtf-les-musiciens-dun-groupe-beninois-pourront-finalement-rester-en-france-20261217_5CAUYRQS2JH4LMCPQ5I5EPXZ7Y/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2026-12-17T11:08:54+00:00",
+  "titre": "Visés par une OQTF, les musiciens béninois du Gangbé Brass Band pourront finalement rester en France",
+  "url": "https://www.liberation.fr/culture/musique/vises-par-une-oqtf-les-musiciens-dun-groupe-beninois-pourront-finalement-rester-en-france-20261217_5CAUYRQS2JH4LMCPQ5I5EPXZ7Y/",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.liberation.fr/economie/conso/les-salaries-devraient-pouvoir-debloquer-jusqua-7-500-euros-de-leur-epargne-salariale-en-2027-20261216_EQFLJYQKM5ERXOHWWKCSSWIXFU/": {
   "anciens_titres": [],
   "media": "liberation",
@@ -14890,6 +15471,14 @@
   "titre": "Seine-Saint-Denis : les élus de Plaine commune votent la suspension des installations de data centers sur le territoire",
   "url": "https://www.liberation.fr/economie/economie-numerique/seine-saint-denis-les-elus-de-plaine-commune-votent-la-suspension-des-installations-de-data-centers-sur-le-territoire-20261216_JKA6UWRNFVA6DF26SFVD3UMDZM/",
   "vu": "2026-12-16T15:38:00+00:00"
+ },
+ "https://www.liberation.fr/economie/economie-numerique/tiktok-lue-inflige-une-amende-d19-milliard-deuros-a-la-plateforme-pour-atteinte-au-bien-etre-des-utilisateurs-20261217_C3MDQWU4JFHXDJRSIU7ZGFJN3Y/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2026-12-17T11:20:20+00:00",
+  "titre": "TikTok : l’UE inflige une amende d’1,9 milliard d’euros à la plateforme pour atteinte au bien-être des utilisateurs",
+  "url": "https://www.liberation.fr/economie/economie-numerique/tiktok-lue-inflige-une-amende-d19-milliard-deuros-a-la-plateforme-pour-atteinte-au-bien-etre-des-utilisateurs-20261217_C3MDQWU4JFHXDJRSIU7ZGFJN3Y/",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.liberation.fr/economie/emploi-celine-dion-paquebot-leconomie-francaise-en-eaux-troubles-pour-2027-20261216_CANPHXGJFRAZLBONF2XMFUCQYE/": {
   "anciens_titres": [],
@@ -15108,6 +15697,14 @@
   "titre": "Un agent fédéral américain inculpé pour le meurtre d’Alex Pretti à Minneapolis en janvier",
   "url": "https://www.liberation.fr/international/amerique/un-agent-federal-americain-inculpe-pour-le-meurtre-dalex-pretti-a-minneapolis-en-janvier-20261215_BDQINKZLFNDTTHMKBR24JVMIBE/",
   "vu": "2026-12-16T11:01:49+00:00"
+ },
+ "https://www.liberation.fr/international/asie-pacifique/aux-philippines-la-vice-presidente-sara-duterte-destituee-par-le-senat-20261217_7JAVXATACRCRFHXNYN6VBB65SY/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2026-12-17T11:03:53+00:00",
+  "titre": "Aux Philippines, la vice-présidente Sara Duterte destituée par le Sénat",
+  "url": "https://www.liberation.fr/international/asie-pacifique/aux-philippines-la-vice-presidente-sara-duterte-destituee-par-le-senat-20261217_7JAVXATACRCRFHXNYN6VBB65SY/",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.liberation.fr/international/asie-pacifique/pandas-geants-la-france-dit-adieu-a-ses-jumelles-en-attendant-larrivee-dun-nouveau-couple-20261217_B2XM6JTHDNHEVAWO7P4TIMIWNE/": {
   "anciens_titres": [],
@@ -15348,11 +15945,12 @@
  "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/": {
   "anciens_titres": [
    "EN DIRECT – Présidentielle 2027 : l’Union des étudiants juifs de France diffuse des paroles de Ginette Kolinka sur la façade du siège du RN",
-   "EN DIRECT – Présence du RN à l’hommage à Ginette Kolinka : «Je trouve très dur d’aller contre sa volonté», regrette son petit-fils Roman qui n’ira pas à la cérémonie"
+   "EN DIRECT – Présence du RN à l’hommage à Ginette Kolinka : «Je trouve très dur d’aller contre sa volonté», regrette son petit-fils Roman qui n’ira pas à la cérémonie",
+   "EN DIRECT – Hommage national à Ginette Kolinka : suivez la cérémonie aux Invalides"
   ],
   "media": "liberation",
   "publie": "2026-12-17T06:48:28+00:00",
-  "titre": "EN DIRECT – Hommage national à Ginette Kolinka : suivez la cérémonie aux Invalides",
+  "titre": "EN DIRECT – Hommage national à Ginette Kolinka : Emmanuel Macron dénonce ceux qui ont voulu «réduire les chambres à gaz à “un détail de l’histoire”»",
   "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
   "vu": "2026-12-17T06:50:53+00:00"
  },
@@ -15403,6 +16001,14 @@
   "titre": "Présidentielle 2027 : les bulletins de vote ne seront plus envoyés à domicile",
   "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-les-bulletins-de-vote-ne-seront-plus-envoyes-a-domicile-20261216_TYHNLPYUJZFGLALFJHZ7M5NE2U/",
   "vu": "2026-12-16T21:13:06+00:00"
+ },
+ "https://www.liberation.fr/politique/elections/quon-regle-nos-problemes-par-des-bulletins-de-vote-demande-melenchon-apres-lechec-de-le-pen-devant-la-cour-de-cassation-20261217_JR3S55B7WNAQ7KC6NQNW5BDTYQ/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2026-12-17T10:54:12+00:00",
+  "titre": "«Qu’on règle nos problèmes par des bulletins de vote», demande Mélenchon après l’échec de Le Pen devant la Cour de cassation",
+  "url": "https://www.liberation.fr/politique/elections/quon-regle-nos-problemes-par-des-bulletins-de-vote-demande-melenchon-apres-lechec-de-le-pen-devant-la-cour-de-cassation-20261217_JR3S55B7WNAQ7KC6NQNW5BDTYQ/",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/": {
   "anciens_titres": [
@@ -15483,6 +16089,22 @@
   "titre": "Sarah Knafo contre Pierre-Emmanuel Barré : la liberté d’expression à géométrie variable de l’élue Reconquête",
   "url": "https://www.liberation.fr/politique/sarah-knafo-contre-pierre-emmanuel-barre-la-liberte-dexpression-a-geometrie-variable-de-lelue-reconquete-20261216_JGWCDPYEYRE6PIQZB3WBEPVGCQ/",
   "vu": "2026-12-16T11:01:49+00:00"
+ },
+ "https://www.liberation.fr/politique/tous-les-noirs-ne-se-ressemblent-pas-la-deputee-nadege-abomangoli-confondue-avec-sa-collegue-dieynaba-diop-20261217_GDBT2JKY3VCR7OYEVUJJ3BGVLY/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2026-12-17T11:02:58+00:00",
+  "titre": "«Tous les noirs ne se ressemblent pas» : la députée Nadège Abomangoli confondue avec sa collègue Dieynaba Diop",
+  "url": "https://www.liberation.fr/politique/tous-les-noirs-ne-se-ressemblent-pas-la-deputee-nadege-abomangoli-confondue-avec-sa-collegue-dieynaba-diop-20261217_GDBT2JKY3VCR7OYEVUJJ3BGVLY/",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.liberation.fr/politique/un-avant-gout-de-la-france-en-2027-dans-le-var-un-maire-rn-accuse-davoir-voulu-censurer-un-cine-debat-au-dernier-moment-20261217_6VZOF3GB3NE4VGIOP2WIO3QV2Q/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2026-12-17T11:15:02+00:00",
+  "titre": "«Un avant-goût de la France en 2027» : dans le Var, un maire RN accusé d’avoir voulu censurer un ciné débat au dernier moment",
+  "url": "https://www.liberation.fr/politique/un-avant-gout-de-la-france-en-2027-dans-le-var-un-maire-rn-accuse-davoir-voulu-censurer-un-cine-debat-au-dernier-moment-20261217_6VZOF3GB3NE4VGIOP2WIO3QV2Q/",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.liberation.fr/politique/xavier-bertrand-veut-laisser-passer-le-mois-de-lisnard-avant-de-se-confronter-a-lui-20261216_M35VUB7MOVDG5OODYHHFEZIPI4/": {
   "anciens_titres": [],
@@ -15661,6 +16283,14 @@
   "titre": "Jusqu’à trois mois de prison avec sursis pour le cyberharcèlement antisémite contre l’animateur Arthur",
   "url": "https://www.liberation.fr/societe/police-justice/jusqua-trois-mois-de-prison-avec-sursis-pour-le-cyberharcelement-antisemite-contre-lanimateur-arthur-20261216_7KDPPBKL4JEODDB6PIUPDNVZYA/",
   "vu": "2026-12-16T19:14:36+00:00"
+ },
+ "https://www.liberation.fr/societe/police-justice/le-parlement-adopte-limprescriptibilite-des-crimes-sexuels-commis-sur-des-mineurs-20261217_W6MFBMCCUJDV3E2ZBQ43BMDAYI/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2026-12-17T10:57:03+00:00",
+  "titre": "Le Parlement adopte l’imprescriptibilité des crimes sexuels commis sur des mineurs",
+  "url": "https://www.liberation.fr/societe/police-justice/le-parlement-adopte-limprescriptibilite-des-crimes-sexuels-commis-sur-des-mineurs-20261217_W6MFBMCCUJDV3E2ZBQ43BMDAYI/",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.liberation.fr/societe/police-justice/meurtre-dangela-rostas-femme-rom-enceinte-de-sept-mois-23-de-la-roumanie-a-la-haute-savoie-la-quete-discrete-dune-vie-meilleure-20261217_6DXTMROVBZEUXEDRKNMA6TJ4CQ/": {
   "anciens_titres": [],
@@ -16063,6 +16693,30 @@
   "titre": "« Une détection très préoccupante » : des tortillas rappelées en urgence partout en France à cause d’un risque de botulisme",
   "url": "https://www.ouest-france.fr/economie/consommation/rappel-produit/une-detection-tres-preoccupante-des-tortillas-rappelees-en-urgence-partout-en-france-a-cause-dun-risque-de-botulisme-abb35934-fa02-11f1-bbd0-6bb8f0abefa4",
   "vu": "2026-12-17T10:39:31+00:00"
+ },
+ "https://www.ouest-france.fr/economie/demographie/carte-population-combien-y-a-t-il-dhabitants-dans-votre-commune-du-departement-de-la-sarthe-bc41e768-f893-11f1-bc35-f5b0b2963f67": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-17T11:00:33+00:00",
+  "titre": "CARTE. Population : combien y a-t-il d’habitants dans votre commune du département de la Sarthe ?",
+  "url": "https://www.ouest-france.fr/economie/demographie/carte-population-combien-y-a-t-il-dhabitants-dans-votre-commune-du-departement-de-la-sarthe-bc41e768-f893-11f1-bc35-f5b0b2963f67",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.ouest-france.fr/economie/demographie/carte-recensement-de-la-population-votre-commune-a-t-elle-gagne-ou-perdu-des-habitants-40ef5824-f9f7-11f1-8d3c-6c4c1e8f88a2": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-17T11:00:11+00:00",
+  "titre": "CARTE. Recensement de la population : votre commune a-t-elle gagné ou perdu des habitants ?",
+  "url": "https://www.ouest-france.fr/economie/demographie/carte-recensement-de-la-population-votre-commune-a-t-elle-gagne-ou-perdu-des-habitants-40ef5824-f9f7-11f1-8d3c-6c4c1e8f88a2",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
+ "https://www.ouest-france.fr/economie/demographie/elle-accueille-1-000-nouveaux-habitants-chaque-annee-la-ville-dangers-reste-attractive-son-maire-christophe-bechu-sen-felicite-8456a65e-fa00-11f1-bc35-f5b0b2963f67": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-17T11:33:23+00:00",
+  "titre": "Elle accueille « 1 000 nouveaux habitants chaque année » : la ville d’Angers reste attractive, son maire Christophe Béchu s’en félicite",
+  "url": "https://www.ouest-france.fr/economie/demographie/elle-accueille-1-000-nouveaux-habitants-chaque-annee-la-ville-dangers-reste-attractive-son-maire-christophe-bechu-sen-felicite-8456a65e-fa00-11f1-bc35-f5b0b2963f67",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.ouest-france.fr/economie/entreprises/specialisee-dans-les-velos-a-assistance-electrique-et-implantee-a-la-fleche-lentreprise-neomouv-placee-en-liquidation-judiciaire-74753196-f966-11f1-bc35-f5b0b2963f67": {
   "anciens_titres": [],
@@ -16940,6 +17594,14 @@
   "url": "https://www.ouest-france.fr/sport/coupe-du-monde/coupe-du-monde-les-six-premiers-pays-qualifies-du-mondial-2030-sont-connus-b795d82e-f987-11f1-bc35-f5b0b2963f67",
   "vu": "2026-12-16T20:01:47+00:00"
  },
+ "https://www.ouest-france.fr/sport/cyclisme/decathlon-ag2r-la-mondiale/cyclisme-atteint-dun-cancer-du-systeme-lymphatique-aurelien-paret-peintre-prolonge-jusquen-2029-avec-decathlon-cma-cgm-26471fb8-fa04-11f1-bc35-f5b0b2963f67": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-17T10:53:07+00:00",
+  "titre": "Cyclisme. Atteint d’un cancer du système lymphatique, Aurélien Paret-Peintre prolonge jusqu’en 2029 avec Decathlon CMA CGM",
+  "url": "https://www.ouest-france.fr/sport/cyclisme/decathlon-ag2r-la-mondiale/cyclisme-atteint-dun-cancer-du-systeme-lymphatique-aurelien-paret-peintre-prolonge-jusquen-2029-avec-decathlon-cma-cgm-26471fb8-fa04-11f1-bc35-f5b0b2963f67",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.ouest-france.fr/sport/cyclisme/jordan-jegat/tour-de-france-dans-le-top-10-des-deux-dernieres-editions-jordan-jegat-ne-devrait-pas-prendre-le-depart-en-2027-avec-sa-nouvelle-equipe-8efe27ec-f962-11f1-8d3c-6c4c1e8f88a2": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -17035,6 +17697,14 @@
   "titre": "Affaire Folarin Balogun à la Coupe du monde : la Fédération belge de football contre-attaque face à l’absence d’avancées concrètes",
   "url": "https://www.ouest-france.fr/sport/football/equipe-belgique/affaire-folarin-balogun-a-la-coupe-du-monde-la-federation-belge-de-football-contre-attaque-face-a-labsence-davancees-concretes-24c2fdc8-f9fb-11f1-8d3c-6c4c1e8f88a2",
   "vu": "2026-12-17T09:44:28+00:00"
+ },
+ "https://www.ouest-france.fr/sport/football/equipe-italie/un-accident-le-milieu-italien-jorginho-suspendu-quatre-mois-au-bresil-apres-un-controle-antidopage-positif-3df05858-fa01-11f1-8d3c-6c4c1e8f88a2": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-17T10:42:46+00:00",
+  "titre": "« Un accident » : le milieu italien Jorginho suspendu quatre mois au Brésil après un contrôle antidopage positif",
+  "url": "https://www.ouest-france.fr/sport/football/equipe-italie/un-accident-le-milieu-italien-jorginho-suspendu-quatre-mois-au-bresil-apres-un-controle-antidopage-positif-3df05858-fa01-11f1-8d3c-6c4c1e8f88a2",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.ouest-france.fr/sport/football/italie/deux-cartons-rouges-mctominay-la-bouche-en-sang-grosse-bagarre-en-coupe-ditalie-lors-de-naples-fiorentina-2b8abea6-f9e3-11f1-bc35-f5b0b2963f67": {
   "anciens_titres": [],
@@ -17164,6 +17834,14 @@
   "url": "https://www.ouest-france.fr/sport/rugby/top-14/top-14-deux-clubs-du-championnat-de-france-ont-depasse-le-plafond-salarial-lors-de-la-saison-2024-2025-78e17fa8-f954-11f1-bc35-f5b0b2963f67",
   "vu": "2026-12-16T13:52:13+00:00"
  },
+ "https://www.ouest-france.fr/sport/running/marathon/apres-un-grave-accident-de-voiture-les-medecins-lui-annoncent-quil-ne-remarchera-plus-jamais-il-vient-de-boucler-un-marathon-a982b46a-fa08-11f1-bbd0-6bb8f0abefa4": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-17T11:15:00+00:00",
+  "titre": "Après un grave accident de voiture, les médecins lui annoncent qu’il ne remarchera plus jamais : il vient de boucler un marathon",
+  "url": "https://www.ouest-france.fr/sport/running/marathon/apres-un-grave-accident-de-voiture-les-medecins-lui-annoncent-quil-ne-remarchera-plus-jamais-il-vient-de-boucler-un-marathon-a982b46a-fa08-11f1-bbd0-6bb8f0abefa4",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.ouest-france.fr/sport/running/marathon/running-une-coureuse-de-40-ans-decede-lors-dun-marathon-au-mexique-dispute-sous-une-forte-chaleur-9a6bfd18-f951-11f1-bc35-f5b0b2963f67": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -17203,6 +17881,14 @@
   "titre": "Avec ses panoramas uniques, cet ancien village cathare de l’Hérault est l’un des plus beaux de France",
   "url": "https://www.ouest-france.fr/tourisme/avec-ses-panoramas-uniques-cet-ancien-village-cathare-de-lherault-est-lun-des-plus-beaux-de-france-f1902992-f939-11f1-bbd0-6bb8f0abefa4",
   "vu": "2026-12-16T17:30:02+00:00"
+ },
+ "https://www.ouest-france.fr/tourisme/non-loin-de-paris-cette-ville-medievale-fortifiee-est-classee-au-patrimoine-mondial-de-lunesco-3f5c82c8-fa03-11f1-8d3c-6c4c1e8f88a2": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-17T10:50:49+00:00",
+  "titre": "Non loin de Paris, cette ville médiévale fortifiée est classée au patrimoine mondial de l’Unesco",
+  "url": "https://www.ouest-france.fr/tourisme/non-loin-de-paris-cette-ville-medievale-fortifiee-est-classee-au-patrimoine-mondial-de-lunesco-3f5c82c8-fa03-11f1-8d3c-6c4c1e8f88a2",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.ouest-france.fr/tourisme/voyage-aux-etats-unis-quelle-est-cette-taxe-de-100-euros-que-vous-devrez-forcement-payer-en-2027-pour-visiter-les-plus-beaux-parcs-du-pays-f444ea32-f895-11f1-bbd0-6bb8f0abefa4": {
   "anciens_titres": [],
@@ -17318,6 +18004,14 @@
   "url": "https://www.radiofrance.fr/franceinter/podcasts/c-est-une-chanson/c-est-une-chanson-du-mercredi-16-decembre-2026-9506600",
   "vu": "2026-12-16T13:52:13+00:00"
  },
+ "https://www.radiofrance.fr/franceinter/podcasts/carnets-de-campagne/carnets-de-campagne-du-jeudi-17-decembre-2026-2209104": {
+  "anciens_titres": [],
+  "media": "franceinter",
+  "publie": "2026-12-17T11:31:10+00:00",
+  "titre": "Collectif A4 : l’activité agricole pour accompagner les personnes exilées",
+  "url": "https://www.radiofrance.fr/franceinter/podcasts/carnets-de-campagne/carnets-de-campagne-du-jeudi-17-decembre-2026-2209104",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.radiofrance.fr/franceinter/podcasts/carnets-de-campagne/carnets-de-campagne-du-mercredi-16-decembre-2026-6346243": {
   "anciens_titres": [],
   "media": "franceinter",
@@ -17343,10 +18037,12 @@
   "vu": "2026-12-16T15:38:00+00:00"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/daniel-morin-en-liberte/daniel-morin-en-liberte-du-jeudi-17-decembre-2026-1670225": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Daniel Morin en liberté du jeudi 17 décembre 2026"
+  ],
   "media": "franceinter",
   "publie": "2026-12-17T10:35:00+00:00",
-  "titre": "Daniel Morin en liberté du jeudi 17 décembre 2026",
+  "titre": "Daniel Morin en liberté : Xavier Leherper et son bilan ciné de l'année",
   "url": "https://www.radiofrance.fr/franceinter/podcasts/daniel-morin-en-liberte/daniel-morin-en-liberte-du-jeudi-17-decembre-2026-1670225",
   "vu": "2026-12-17T10:39:31+00:00"
  },
@@ -17393,10 +18089,12 @@
   "vu": "2026-12-17T05:39:51+00:00"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/franche-culture/franche-culture-du-jeudi-17-decembre-2026-6151870": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Dimitri Rassam, producteur de cinéma"
+  ],
   "media": "franceinter",
   "publie": "2026-12-17T10:04:50+00:00",
-  "titre": "Dimitri Rassam, producteur de cinéma",
+  "titre": "Dimitri Rassam, les paris d'un producteur de cinéma",
   "url": "https://www.radiofrance.fr/franceinter/podcasts/franche-culture/franche-culture-du-jeudi-17-decembre-2026-6151870",
   "vu": "2026-12-17T10:39:31+00:00"
  },
@@ -17635,6 +18333,14 @@
   "url": "https://www.radiofrance.fr/franceinter/podcasts/la-chronique-d-ameziane/la-chronique-d-ameziane-du-mercredi-16-decembre-2026-5020268",
   "vu": "2026-12-16T17:30:02+00:00"
  },
+ "https://www.radiofrance.fr/franceinter/podcasts/la-chronique-de-christophe-carron/christophe-carron-l-amie-de-la-franche-du-jeudi-17-decembre-2026-7752714": {
+  "anciens_titres": [],
+  "media": "franceinter",
+  "publie": "2026-12-17T10:40:00+00:00",
+  "titre": "Les Feux de l’amour : 37 ans de trahisons, de gâteaux et de moustaches",
+  "url": "https://www.radiofrance.fr/franceinter/podcasts/la-chronique-de-christophe-carron/christophe-carron-l-amie-de-la-franche-du-jeudi-17-decembre-2026-7752714",
+  "vu": "2026-12-17T11:33:31+00:00"
+ },
  "https://www.radiofrance.fr/franceinter/podcasts/la-chronique-de-fiona-gianilla/fiona-gianilla-la-franche-touch-du-jeudi-17-decembre-2026-3193841": {
   "anciens_titres": [],
   "media": "franceinter",
@@ -17642,6 +18348,14 @@
   "titre": "2026 : une année sans avortement, mais riche en émotions !",
   "url": "https://www.radiofrance.fr/franceinter/podcasts/la-chronique-de-fiona-gianilla/fiona-gianilla-la-franche-touch-du-jeudi-17-decembre-2026-3193841",
   "vu": "2026-12-17T10:39:31+00:00"
+ },
+ "https://www.radiofrance.fr/franceinter/podcasts/la-chronique-de-julien-santini/julien-santini-a-midi-10-en-franche-du-jeudi-17-decembre-2026-8326917": {
+  "anciens_titres": [],
+  "media": "franceinter",
+  "publie": "2026-12-17T11:10:00+00:00",
+  "titre": "Julien, futur prof de surf… à condition de ne pas faire de sport !",
+  "url": "https://www.radiofrance.fr/franceinter/podcasts/la-chronique-de-julien-santini/julien-santini-a-midi-10-en-franche-du-jeudi-17-decembre-2026-8326917",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/la-chronique-de-marie-de-brauer/la-chronique-de-marie-de-brauer-du-mercredi-16-decembre-2026-3338800": {
   "anciens_titres": [],
@@ -18622,6 +19336,14 @@
   "titre": "Israël change de ton, l’Europe attend des actes",
   "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261216-isra%C3%ABl-change-de-ton-l-europe-attend-des-actes",
   "vu": "2026-12-16T12:47:39+00:00"
+ },
+ "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261217-sexe-mensonges-et-semi-conducteurs-comment-l-affaire-nvidia-est-devenue-un-scandale-d-%C3%A9tat": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-17T08:18:17+00:00",
+  "titre": "Sexe, mensonges et semi-conducteurs: comment l’affaire Nvidia est devenue un scandale d’État",
+  "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261217-sexe-mensonges-et-semi-conducteurs-comment-l-affaire-nvidia-est-devenue-un-scandale-d-%C3%A9tat",
+  "vu": "2026-12-17T11:33:31+00:00"
  },
  "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261216-centrafrique-le-pays-a-%C3%A9t%C3%A9-une-sorte-de-laboratoire-des-techniques-de-manipulation-informationnelle": {
   "anciens_titres": [],

@@ -1326,10 +1326,12 @@
   "vu": "2026-12-18T20:30:40+00:00"
  },
  "https://www.20minutes.fr/faits_divers/4271081-20261219-corse-homme-tue-balle-village": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Corse : Un proche de « l'immortel » tué par balle dans un village de l’est"
+  ],
   "media": "20minutes",
   "publie": "2026-12-19T09:44:13+00:00",
-  "titre": "Corse : Un proche de « l'immortel » tué par balle dans un village de l’est",
+  "titre": "Corse : Un proche de « l’immortel » tué par balle dans un village de l’est",
   "url": "https://www.20minutes.fr/faits_divers/4271081-20261219-corse-homme-tue-balle-village",
   "vu": "2026-12-19T11:02:15+00:00"
  },
@@ -1382,12 +1384,22 @@
   "vu": "2026-12-19T11:02:15+00:00"
  },
  "https://www.20minutes.fr/high-tech/by-the-web/4271084-20261219-approche-noel-gare-fausses-pubs-jouets-generees-intelligence-artificielle": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "A l’approche de Noël, gare aux fausses pubs de jouets générées par intelligence artificielle"
+  ],
   "media": "20minutes",
   "publie": "2026-12-19T10:32:59+00:00",
-  "titre": "A l’approche de Noël, gare aux fausses pubs de jouets générées par intelligence artificielle",
+  "titre": "À l’approche de Noël, gare aux fausses pubs de jouets générées par intelligence artificielle",
   "url": "https://www.20minutes.fr/high-tech/by-the-web/4271084-20261219-approche-noel-gare-fausses-pubs-jouets-generees-intelligence-artificielle",
   "vu": "2026-12-19T11:02:15+00:00"
+ },
+ "https://www.20minutes.fr/high-tech/by-the-web/4271100-20261219-marre-noel-maire-rn-saisit-education-nationale-chanson-maternelle": {
+  "anciens_titres": [],
+  "media": "20minutes",
+  "publie": "2026-12-19T15:28:23+00:00",
+  "titre": "« On en a marre de Noël »… Un maire RN saisit l’Education nationale pour une chanson de maternelle",
+  "url": "https://www.20minutes.fr/high-tech/by-the-web/4271100-20261219-marre-noel-maire-rn-saisit-education-nationale-chanson-maternelle",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.20minutes.fr/justice/4270228-20261215-grotesque-reagit-lanceuse-alerte-anti-pesticides-condamnee-appel-avoir-critique-vins-bordeaux": {
   "anciens_titres": [],
@@ -1508,6 +1520,14 @@
   "titre": "Tebboune exige que la France indemnise l’Algérie pour les essais nucléaires",
   "url": "https://www.20minutes.fr/monde/4270587-20261217-tebboune-exige-france-indemnise-algerie-essais-nucleaires",
   "vu": "2026-12-17T06:50:53+00:00"
+ },
+ "https://www.20minutes.fr/monde/4271105-20261219-huit-adolescents-tunisiens-voyage-educatifs-portes-disparus-londres": {
+  "anciens_titres": [],
+  "media": "20minutes",
+  "publie": "2026-12-19T15:23:16+00:00",
+  "titre": "Huit adolescents tunisiens en voyage éducatifs portés disparus à Londres",
+  "url": "https://www.20minutes.fr/monde/4271105-20261219-huit-adolescents-tunisiens-voyage-educatifs-portes-disparus-londres",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.20minutes.fr/monde/etats-unis/4270333-20261216-etats-unis-besoin-rien-trump-martele-etre-corrompu": {
   "anciens_titres": [],
@@ -3592,6 +3612,14 @@
   "url": "https://www.bfmtv.com/economie/entreprises/le-chantier-naval-du-titanic-a-bien-failli-couler-pourquoi-londres-a-accepte-de-verser-plus-de-200-millions-de-livres-supplementaires-aux-espagnols-pour-qu-ils-viennent-le-sauver_AN-202612190149.html",
   "vu": "2026-12-19T08:36:14+00:00"
  },
+ "https://www.bfmtv.com/economie/entreprises/le-groupe-veut-placer-le-livre-d-occasion-au-coeur-du-modele-les-librairies-gibert-en-redressement-judiciaire-obtiennent-six-mois-supplementaires-pour-trouver-une-solution-economique-et-financiere-favorable_AD-202612190283.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-19T15:46:01+00:00",
+  "titre": "Le groupe veut \"placer le livre d'occasion au coeur du modèle\": les librairies Gibert, en redressement judiciaire, obtiennent six mois supplémentaires pour trouver une solution économique et financière favorable",
+  "url": "https://www.bfmtv.com/economie/entreprises/le-groupe-veut-placer-le-livre-d-occasion-au-coeur-du-modele-les-librairies-gibert-en-redressement-judiciaire-obtiennent-six-mois-supplementaires-pour-trouver-une-solution-economique-et-financiere-favorable_AD-202612190283.html",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.bfmtv.com/economie/entreprises/le-nombre-de-creations-d-entreprises-baisse-en-novembre-mais-sur-un-an-elles-ont-augmente-de-13_AD-202612180315.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -3815,6 +3843,14 @@
   "titre": "Le chômage au Chili est au plus haut depuis cinq ans (à 10%), le ministre du Travail démissionne",
   "url": "https://www.bfmtv.com/economie/international/le-chomage-au-chili-est-au-plus-haut-depuis-cinq-ans-a-10-le-ministre-du-travail-demissionne_AD-202612170740.html",
   "vu": "2026-12-17T17:29:58+00:00"
+ },
+ "https://www.bfmtv.com/economie/international/le-meilleur-bar-du-monde-en-a-marre-d-etre-le-meilleur-file-d-attente-de-deux-heures-touristes-vols-l-etablissement-hongkongais-aimerait-simplement-redevenir-un-bar-de-quartier_AN-202612190277.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-19T15:21:19+00:00",
+  "titre": "Le meilleur bar du monde en a marre d’être le meilleur: file d'attente de deux heures, touristes, vols... l'établissement hongkongais aimerait simplement redevenir un bar de quartier",
+  "url": "https://www.bfmtv.com/economie/international/le-meilleur-bar-du-monde-en-a-marre-d-etre-le-meilleur-file-d-attente-de-deux-heures-touristes-vols-l-etablissement-hongkongais-aimerait-simplement-redevenir-un-bar-de-quartier_AN-202612190277.html",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.bfmtv.com/economie/international/le-parlement-americain-valide-un-plan-d-aide-massif-aux-agriculteurs-pour-les-aider-a-supporter-l-envolee-des-couts-depuis-le-declenchement-de-la-guerre-en-iran_AD-202612180783.html": {
   "anciens_titres": [],
@@ -5502,6 +5538,14 @@
   "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-presidentielle-2028-aux-etats-unis-donald-trump-juge-super-une-candidature-de-jd-vance-et-marco-rubio_VN-202612170997.html",
   "vu": "2026-12-17T21:10:11+00:00"
  },
+ "https://www.bfmtv.com/international/asie/chine/video-dune-3-l-avant-premiere-officielle-annulee-en-chine-a-cause-d-un-costume-inspire-du-dalai-lama_VN-202612190288.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-19T15:48:39+00:00",
+  "titre": "Dune 3 : l’avant-première officielle annulée en Chine à cause d’un costume inspiré du Dalaï-Lama",
+  "url": "https://www.bfmtv.com/international/asie/chine/video-dune-3-l-avant-premiere-officielle-annulee-en-chine-a-cause-d-un-costume-inspire-du-dalai-lama_VN-202612190288.html",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.bfmtv.com/international/asie/inde/video-l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique_VN-202612160694.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -6504,6 +6548,14 @@
   "url": "https://www.bfmtv.com/meteo/video-de-nombreuses-averses-et-de-fortes-rafales-de-vent-la-meteo-de-ce-samedi-19-decembre_VN-202612190057.html",
   "vu": "2026-12-19T05:31:43+00:00"
  },
+ "https://www.bfmtv.com/meteo/video-la-meteo-pour-ce-dimanche-20-decembre-2026_VN-202612190281.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-19T15:35:51+00:00",
+  "titre": "La météo pour ce dimanche 20 décembre 2026",
+  "url": "https://www.bfmtv.com/meteo/video-la-meteo-pour-ce-dimanche-20-decembre-2026_VN-202612190281.html",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.bfmtv.com/meteo/video-la-meteo-pour-ce-jeudi-17-decembre-2026_VN-202612160551.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -7313,6 +7365,14 @@
   "url": "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-sur-l-ensemble-du-territoire_VN-202612170588.html",
   "vu": "2026-12-17T14:44:17+00:00"
  },
+ "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-a-lyon-un-face-a-face-est-en-cours-entre-les-manifestants-et-les-forces-de-l-ordre_VN-202612190290.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-19T15:56:13+00:00",
+  "titre": "Mobilisation du 19 décembre à Lyon: un face-à-face est en cours entre les manifestants et les forces de l'ordre",
+  "url": "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-a-lyon-un-face-a-face-est-en-cours-entre-les-manifestants-et-les-forces-de-l-ordre_VN-202612190290.html",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-a-marseille-1000-manifestants-se-dirigent-vers-le-vieux-port-les-forces-de-l-ordre-font-usage-de-gaz-lacrymogene-pour-les-faire-reculer_VN-202612190271.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -7320,6 +7380,22 @@
   "titre": "Mobilisation du 19 décembre à Marseille: 1000 manifestants se dirigent vers le Vieux-Port, les forces de l'ordre font usage de gaz lacrymogène pour les faire reculer",
   "url": "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-a-marseille-1000-manifestants-se-dirigent-vers-le-vieux-port-les-forces-de-l-ordre-font-usage-de-gaz-lacrymogene-pour-les-faire-reculer_VN-202612190271.html",
   "vu": "2026-12-19T15:01:48+00:00"
+ },
+ "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-a-marseille-des-evacuations-sont-en-cours-au-niveau-du-vieux-port_VN-202612190286.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-19T15:44:41+00:00",
+  "titre": "Mobilisation du 19 décembre à Marseille: des évacuations sont en cours au niveau du Vieux-Port",
+  "url": "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-a-marseille-des-evacuations-sont-en-cours-au-niveau-du-vieux-port_VN-202612190286.html",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
+ "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-a-paris-des-tirs-de-gaz-lacrymogene-ont-ete-utilises-par-les-forces-de-l-ordre-pour-disperser-les-corteges_VN-202612190278.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-19T15:25:51+00:00",
+  "titre": "Mobilisation du 19 décembre à Paris: des tirs de gaz lacrymogène ont été utilisés par les forces de l'ordre pour disperser les cortèges",
+  "url": "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-a-paris-des-tirs-de-gaz-lacrymogene-ont-ete-utilises-par-les-forces-de-l-ordre-pour-disperser-les-corteges_VN-202612190278.html",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-des-tensions-en-cours-a-bordeaux_VN-202612190257.html": {
   "anciens_titres": [],
@@ -7336,6 +7412,14 @@
   "titre": "Mobilisation du 19 décembre: le ministère de l’Intérieur prévoit une journée “à haut risque”",
   "url": "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-le-ministere-de-l-interieur-prevoit-une-journee-a-haut-risque_VN-202612170771.html",
   "vu": "2026-12-17T18:08:19+00:00"
+ },
+ "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-les-forces-de-l-ordre-repoussent-les-manifestants-a-paris-ou-des-rassemblements-non-autorises-se-sont-formes-pres-de-republique_VN-202612190275.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-19T15:16:02+00:00",
+  "titre": "Mobilisation du 19 décembre: les forces de l'ordre repoussent les manifestants à Paris où des rassemblements non autorisés se sont formés près de République",
+  "url": "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-les-forces-de-l-ordre-repoussent-les-manifestants-a-paris-ou-des-rassemblements-non-autorises-se-sont-formes-pres-de-republique_VN-202612190275.html",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-trois-corteges-non-autorises-ont-ete-identifies-a-marseille-selon-une-source-policiere_VN-202612190262.html": {
   "anciens_titres": [],
@@ -8782,6 +8866,14 @@
   "url": "https://www.bfmtv.com/politique/video-hommage-a-ginette-kolinka-le-propre-d-un-hommage-national-c-est-d-accueillir-tous-les-representants-de-la-nation-assure-marion-marechal-presidente-du-parti-identite-libertes_VN-202612180247.html",
   "vu": "2026-12-18T07:58:09+00:00"
  },
+ "https://www.bfmtv.com/politique/video-il-ne-faut-pas-casser-l-ecole-edouard-philippe-candidat-horizons-a-l-election-presidentielle-s-exprime-sur-sa-vision-de-l-education_VN-202612190287.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-19T15:47:02+00:00",
+  "titre": "\"Il ne faut pas casser l’école\", Édouard Philippe, candidat Horizons à l'élection présidentielle, s’exprime sur sa vision de l’éducation",
+  "url": "https://www.bfmtv.com/politique/video-il-ne-faut-pas-casser-l-ecole-edouard-philippe-candidat-horizons-a-l-election-presidentielle-s-exprime-sur-sa-vision-de-l-education_VN-202612190287.html",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.bfmtv.com/politique/video-incendie-sur-un-site-seveso-en-alsace-on-ne-peut-qu-avoir-des-inquietudes-pour-la-population-avoisinante-affirme-sandra-regol-deputee-les-ecologistes-du-bas-rhin_VN-202612190185.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -8958,6 +9050,14 @@
   "url": "https://www.bfmtv.com/politique/video-marion-marechal-presidente-du-parti-identite-libertes-confirme-que-le-rn-pourrait-gouverner-avec-david-lisnard_VN-202612180258.html",
   "vu": "2026-12-18T07:58:09+00:00"
  },
+ "https://www.bfmtv.com/politique/video-mobilisation-du-19-decembre-a-nantes-face-a-face-entre-policiers-et-manifestants_VN-202612190273.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-19T15:08:25+00:00",
+  "titre": "Mobilisation du 19 décembre à Nantes: face-à-face entre policiers et manifestants",
+  "url": "https://www.bfmtv.com/politique/video-mobilisation-du-19-decembre-a-nantes-face-a-face-entre-policiers-et-manifestants_VN-202612190273.html",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.bfmtv.com/politique/video-mobilisation-du-19-decembre-ce-qu-on-nous-annonce-c-est-de-la-delinquance-pure-de-la-violence-urbaine-estime-laurent-nunez-ministre-de-l-interieur_VN-202612170603.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -8965,6 +9065,14 @@
   "titre": "Mobilisation du 19 décembre: \"Ce qu'on nous annonce, c'est de la délinquance pure, de la violence urbaine\", estime Laurent Nuñez, ministre de l'Intérieur",
   "url": "https://www.bfmtv.com/politique/video-mobilisation-du-19-decembre-ce-qu-on-nous-annonce-c-est-de-la-delinquance-pure-de-la-violence-urbaine-estime-laurent-nunez-ministre-de-l-interieur_VN-202612170603.html",
   "vu": "2026-12-17T15:37:27+00:00"
+ },
+ "https://www.bfmtv.com/politique/video-mobilisation-du-19-decembre-l-appel-au-calme-de-benoit-payan-maire-divers-gauche-de-marseille_VN-202612190276.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-19T15:19:36+00:00",
+  "titre": "Mobilisation du 19 décembre: l'appel au calme de Benoît Payan, maire \"Divers Gauche\" de Marseille",
+  "url": "https://www.bfmtv.com/politique/video-mobilisation-du-19-decembre-l-appel-au-calme-de-benoit-payan-maire-divers-gauche-de-marseille_VN-202612190276.html",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.bfmtv.com/politique/video-mobilisation-du-19-decembre-la-prefecture-de-police-a-propose-un-rassemblement-statique-sur-le-cours-de-vincennes_VN-202612170606.html": {
   "anciens_titres": [],
@@ -9037,6 +9145,14 @@
   "titre": "Présidentielle 2027: \"Il faut se retirer à partir du moment où l'on n'est pas celui qui porte la dynamique pour être au second tour à la place de Jean-Luc Mélenchon\", affirme Olivier Galzi, maire d'Avignon et soutien de David Lisnard",
   "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-il-faut-se-retirer-a-partir-du-moment-ou-l-on-n-est-pas-celui-qui-porte-la-dynamique-pour-etre-au-second-tour-a-la-place-de-jean-luc-melenchon-affirme-olivier-galzi-maire-d-avignon-et-soutien-de-david-lisnard_VN-202612170831.html",
   "vu": "2026-12-17T19:19:09+00:00"
+ },
+ "https://www.bfmtv.com/politique/video-presidentielle-2027-je-propose-que-nous-faisions-le-choix-du-progres-declare-edouard-philippe-candidat-horizons-a-l-election-presidentielle-lors-d-une-reunion-publique-a-templeuve-en-pevele-nord_VN-202612190285.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-19T15:45:22+00:00",
+  "titre": "Présidentielle 2027 : \"Je propose que nous faisions le choix du progrès\", déclare Édouard Philippe, candidat Horizons à l'élection présidentielle, lors d'une réunion publique à Templeuve-en-Pévèle (Nord)",
+  "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-je-propose-que-nous-faisions-le-choix-du-progres-declare-edouard-philippe-candidat-horizons-a-l-election-presidentielle-lors-d-une-reunion-publique-a-templeuve-en-pevele-nord_VN-202612190285.html",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.bfmtv.com/politique/video-presidentielle-2027-marine-le-pen-se-dit-prete-a-faire-campagne-avec-un-boulet-au-pied_VN-202612160548.html": {
   "anciens_titres": [],
@@ -9510,6 +9626,14 @@
   "url": "https://www.bfmtv.com/societe/ce-parti-n-a-pas-sa-place-a-l-hommage-national-a-ginette-kolinka-action-de-l-union-des-etudiants-juifs-de-france-au-qg-du-rn_AD-202612170341.html",
   "vu": "2026-12-17T09:44:28+00:00"
  },
+ "https://www.bfmtv.com/societe/dans-la-nievre-les-habitants-d-une-commune-psychotent-autour-de-la-presence-d-un-clown-malfaisant_AN-202612190272.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-19T15:08:42+00:00",
+  "titre": "Dans la Nièvre, les habitants d'une commune \"psychotent\" autour de la présence d'un \"clown malfaisant\"",
+  "url": "https://www.bfmtv.com/societe/dans-la-nievre-les-habitants-d-une-commune-psychotent-autour-de-la-presence-d-un-clown-malfaisant_AN-202612190272.html",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.bfmtv.com/societe/direct-emmanuel-macron-preside-ce-jeudi-l-hommage-national-a-ginette-kolina-en-presence-du-rn_LN-202612170182.html": {
   "anciens_titres": [
    "DIRECT. Hommage à Ginette Kolinka: un de ses petits-fils annonce qu'il n'y assistera pas en raison de la présence du RN",
@@ -9608,11 +9732,12 @@
  "https://www.bfmtv.com/societe/manifestations/direct-manifestations-du-19-decembre-un-important-dispositif-deploye-pour-l-acte-10-de-la-mobilisation-contre-la-vie-chere-a-quelques-jours-de-noel_LN-202612190100.html": {
   "anciens_titres": [
    "DIRECT. Manifestations du 19 décembre: un important dispositif déployé pour l'acte 10 de la mobilisation contre la vie chère à quelques jours de Noël",
-   "DIRECT. Manifestations du 19 décembre: la CGT \"n'appelle pas\" à rejoindre le rassemblement à Paris"
+   "DIRECT. Manifestations du 19 décembre: la CGT \"n'appelle pas\" à rejoindre le rassemblement à Paris",
+   "DIRECT. Mobilisations du 19 décembre: 3.600 manifestants recensés en France à 14h, 600 à Paris"
   ],
   "media": "bfmtv",
   "publie": "2026-12-19T06:16:14+00:00",
-  "titre": "DIRECT. Mobilisations du 19 décembre: 3.600 manifestants recensés en France à 14h, 600 à Paris",
+  "titre": "DIRECT. Mobilisations du 19 décembre: Paris, Marseille, Montpellier... Plusieurs rassemblements interdits en cours",
   "url": "https://www.bfmtv.com/societe/manifestations/direct-manifestations-du-19-decembre-un-important-dispositif-deploye-pour-l-acte-10-de-la-mobilisation-contre-la-vie-chere-a-quelques-jours-de-noel_LN-202612190100.html",
   "vu": "2026-12-19T06:43:23+00:00"
  },
@@ -11348,11 +11473,12 @@
  },
  "https://www.cnews.fr/faits-divers/2026-12-19/bas-rhin-un-incendie-en-cours-sur-le-site-industriel-de-safran-molsheim-de": {
   "anciens_titres": [
-   "Bas-Rhin : un incendie en cours sur le site industriel de Safran à Molsheim, au moins trois blessés"
+   "Bas-Rhin : un incendie en cours sur le site industriel de Safran à Molsheim, au moins trois blessés",
+   "Bas-Rhin : un incendie en cours sur le site industriel de Safran à Molsheim, au moins quatre blessés"
   ],
   "media": "cnews",
   "publie": "2026-12-19T08:57:08+00:00",
-  "titre": "Bas-Rhin : un incendie en cours sur le site industriel de Safran à Molsheim, au moins quatre blessés",
+  "titre": "Bas-Rhin : l'incendie à Molsheim sur un site industriel de Safran classé Seveso est maîtrisé",
   "url": "https://www.cnews.fr/faits-divers/2026-12-19/bas-rhin-un-incendie-en-cours-sur-le-site-industriel-de-safran-molsheim-de",
   "vu": "2026-12-19T10:28:35+00:00"
  },
@@ -12218,6 +12344,22 @@
   "url": "https://www.cnews.fr/france/2026-12-19/canon-francais-valenciennes-un-contre-banquet-et-des-appels-manifester-organises",
   "vu": "2026-12-19T10:28:35+00:00"
  },
+ "https://www.cnews.fr/france/2026-12-19/en-marre-de-noel-le-maire-rn-de-la-fleche-interpelle-le-ministere-de-leducation": {
+  "anciens_titres": [],
+  "media": "cnews",
+  "publie": "2026-12-19T14:54:42+00:00",
+  "titre": "«On en a marre de noël» : le maire RN de La Flèche interpelle le ministère de l'Education sur une chanson apprise en maternelle",
+  "url": "https://www.cnews.fr/france/2026-12-19/en-marre-de-noel-le-maire-rn-de-la-fleche-interpelle-le-ministere-de-leducation",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
+ "https://www.cnews.fr/france/2026-12-19/il-faut-partir-maintenant-david-lisnard-repond-francois-bayrou-apres-les": {
+  "anciens_titres": [],
+  "media": "cnews",
+  "publie": "2026-12-19T15:27:47+00:00",
+  "titre": "«Il faut partir maintenant» : David Lisnard répond à François Bayrou après les critiques de l'ancien Premier ministre",
+  "url": "https://www.cnews.fr/france/2026-12-19/il-faut-partir-maintenant-david-lisnard-repond-francois-bayrou-apres-les",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.cnews.fr/france/2026-12-19/mobilisation-du-19-decembre-lelysee-des-banques-et-des-mairies-vises-par-des": {
   "anciens_titres": [],
   "media": "cnews",
@@ -12753,6 +12895,14 @@
   "titre": "Cancer du sein : les soutiens-gorge adaptés bientôt pris en charge par l'Assurance maladie",
   "url": "https://www.cnews.fr/sante/2026-12-18/cancer-du-sein-les-soutiens-gorge-adaptes-bientot-pris-en-charge-par-lassurance",
   "vu": "2026-12-18T11:35:09+00:00"
+ },
+ "https://www.cnews.fr/sante/2026-12-19/noel-2026-les-6-gestes-adopter-pour-limiter-les-risques-dintoxication-alimentaire": {
+  "anciens_titres": [],
+  "media": "cnews",
+  "publie": "2026-12-19T15:18:21+00:00",
+  "titre": "Noël 2026 : les 6 gestes à adopter pour limiter les risques d'intoxication alimentaire",
+  "url": "https://www.cnews.fr/sante/2026-12-19/noel-2026-les-6-gestes-adopter-pour-limiter-les-risques-dintoxication-alimentaire",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.cnews.fr/science/2026-12-14/voici-pourquoi-certains-enfants-ont-des-difficultes-en-maths-1972196": {
   "anciens_titres": [],
@@ -14308,7 +14458,8 @@
    "Manifestations en direct : la CGT \"n'appelle pas\" à rejoindre le rassemblement parisien autorisé",
    "En direct : la France face à de nouvelles manifestations et la crainte d'un nouveau 17 octobre",
    "En direct : des contrôles de police massifs à République, un rassemblement dispersé à Montmartre",
-   "🔴 En direct : 3 600 manifestants en France à la mi-journée, dont 600 à Paris, selon le ministère de l’Intérieur"
+   "🔴 En direct : 3 600 manifestants en France à la mi-journée, dont 600 à Paris, selon le ministère de l’Intérieur",
+   "🔴 Manifestations en direct : des contrôles de police massifs à République, un rassemblement dispersé à Montmartre"
   ],
   "media": "france24",
   "publie": "2026-12-19T06:57:53+00:00",
@@ -14331,6 +14482,14 @@
   "titre": "Ligue Europa: L'UEFA a la main lourde, l'OM conteste",
   "url": "https://www.france24.com/fr/info-en-continu/20261218-ligue-europa-l-uefa-a-la-main-lourde-l-om-conteste",
   "vu": "2026-12-18T16:33:14+00:00"
+ },
+ "https://www.france24.com/fr/info-en-continu/20261219-gaza-le-hamas-d%C3%A9nonce-un-m%C3%A9pris-flagrant-du-cessez-le-feu-apr%C3%A8s-les-propos-d-eisenkot": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-19T12:45:46+00:00",
+  "titre": "Gaza : le Hamas dénonce un \"mépris flagrant\" du cessez-le-feu après les propos d'Eisenkot",
+  "url": "https://www.france24.com/fr/info-en-continu/20261219-gaza-le-hamas-d%C3%A9nonce-un-m%C3%A9pris-flagrant-du-cessez-le-feu-apr%C3%A8s-les-propos-d-eisenkot",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.france24.com/fr/moyen-orient/20261216-en-syrie-deux-casques-bleus-n%C3%A9palais-tu%C3%A9s-dans-une-frappe-accidentelle-isra%C3%A9lienne": {
   "anciens_titres": [
@@ -15349,6 +15508,14 @@
   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-au-nigeria-lagos-s-impose-comme-la-capitale-mondiale-de-l-afrobeats",
   "vu": "2026-12-19T13:36:43+00:00"
  },
+ "https://www.france24.com/fr/vid%C3%A9o/20261219-c%C3%B4te-d-ivoire-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda-annul%C3%A9e": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-19T15:34:47+00:00",
+  "titre": "Côte d’Ivoire : l’élection de Tidjane Thiam à la tête du PDCI-RDA annulée",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-c%C3%B4te-d-ivoire-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda-annul%C3%A9e",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.france24.com/fr/vid%C3%A9o/20261219-cisjordanie-routes-ferm%C3%A9es-et-contr%C3%B4les-renforc%C3%A9s-sur-fond-d-op%C3%A9rations-isra%C3%A9liennes": {
   "anciens_titres": [],
   "media": "france24",
@@ -15404,6 +15571,14 @@
   "titre": "Gaza : l’hiver dans les tentes aggrave encore la crise humanitaire",
   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-l-hiver-dans-les-tentes-aggrave-encore-la-crise-humanitaire",
   "vu": "2026-12-19T11:58:52+00:00"
+ },
+ "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-plusieurs-morts-dont-des-enfants-dans-de-nouvelles-frappes-isra%C3%A9liennes": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-19T15:39:09+00:00",
+  "titre": "Gaza : plusieurs morts, dont des enfants, dans de nouvelles frappes israéliennes",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-plusieurs-morts-dont-des-enfants-dans-de-nouvelles-frappes-isra%C3%A9liennes",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-sous-les-bombes-isra%C3%A9liennes-les-habitants-affrontent-aussi-les-inondations": {
   "anciens_titres": [],
@@ -15501,6 +15676,14 @@
   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-mobilisation-du-19-d%C3%A9cembre-qui-se-cache-derri%C3%A8re-les-appels-aux-blocages",
   "vu": "2026-12-19T10:28:35+00:00"
  },
+ "https://www.france24.com/fr/vid%C3%A9o/20261219-nigeria-deux-pannes-en-24-heures-plongent-le-r%C3%A9seau-%C3%A9lectrique-dans-la-crise": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-19T15:36:09+00:00",
+  "titre": "Nigeria : deux pannes en 24 heures plongent le réseau électrique dans la crise",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-nigeria-deux-pannes-en-24-heures-plongent-le-r%C3%A9seau-%C3%A9lectrique-dans-la-crise",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.france24.com/fr/vid%C3%A9o/20261219-pr%C3%A9sidentielle-2027-une-bataille-encore-tr%C3%A8s-ouverte-pour-l-%C3%A9lys%C3%A9e": {
   "anciens_titres": [],
   "media": "france24",
@@ -15508,6 +15691,14 @@
   "titre": "Présidentielle 2027 : une bataille encore très ouverte pour l’Élysée",
   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-pr%C3%A9sidentielle-2027-une-bataille-encore-tr%C3%A8s-ouverte-pour-l-%C3%A9lys%C3%A9e",
   "vu": "2026-12-19T15:01:48+00:00"
+ },
+ "https://www.france24.com/fr/vid%C3%A9o/20261219-raisons-du-succ%C3%A8s-t%C3%A9l%C3%A9films-de-no%C3%ABl-cin%C3%A9ma-culture-prime": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-19T15:22:28+00:00",
+  "titre": "Les raisons du succès des téléfilms de Noël",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-raisons-du-succ%C3%A8s-t%C3%A9l%C3%A9films-de-no%C3%ABl-cin%C3%A9ma-culture-prime",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.franceinfo.fr/culture/a-paris-la-place-maurice-barres-figure-de-l-antisemitisme-va-prendre-le-nom-du-couple-dreyfus_8335548.html": {
   "anciens_titres": [],
@@ -16304,6 +16495,14 @@
   "titre": "Affaire Pierre Palmade : la famille reste brisée par l'accident",
   "url": "https://www.franceinfo.fr/faits-divers/affaire-pierre-palmade-la-famille-reste-brisee-par-l-accident_8332548.html",
   "vu": "2026-12-17T05:39:51+00:00"
+ },
+ "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html": {
+  "anciens_titres": [],
+  "media": "francetvinfo",
+  "publie": "2026-12-19T15:18:05+00:00",
+  "titre": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ?",
+  "url": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-disparition-du-francais-luka-gaugein-a-la-sortie-d-une-boite-de-nuit-en-allemagne_8335122.html": {
   "anciens_titres": [],
@@ -17665,11 +17864,12 @@
   "anciens_titres": [
    "Mobilisation du 19 décembre : des appels à manifester dans de nombreuses villes, 70 000 policiers et gendarmes déployés en France",
    "Mobilisation du 19 décembre : la CGT \"n'appelle pas\" à rejoindre le rassemblement parisien",
-   "Mobilisation du 19 décembre : \"Le ministère de l'Intérieur joue un jeu très dangereux\", accuse l'Unef, après l'interdiction de manifester dans le centre de Paris"
+   "Mobilisation du 19 décembre : \"Le ministère de l'Intérieur joue un jeu très dangereux\", accuse l'Unef, après l'interdiction de manifester dans le centre de Paris",
+   "Mobilisation du 19 décembre : le ministère de l'Intérieur dénombre 3 600 manifestants en France à 14 heures, dont 600 à Paris"
   ],
   "media": "francetvinfo",
   "publie": "2026-12-19T06:02:10+00:00",
-  "titre": "Mobilisation du 19 décembre : le ministère de l'Intérieur dénombre 3 600 manifestants en France à 14 heures, dont 600 à Paris",
+  "titre": "Mobilisation du 19 décembre : 3 600 manifestants en France à 14 heures selon la police, des tensions dans plusieurs grandes villes",
   "url": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html",
   "vu": "2026-12-19T06:43:23+00:00"
  },
@@ -18146,6 +18346,14 @@
   "url": "https://www.humanite.fr/-/-/a-bordeaux-le-tribunal-administratif-rejette-le-recours-des-syndicats",
   "vu": "2026-12-19T12:44:35+00:00"
  },
+ "https://www.humanite.fr/-/-/a-lille-les-manifestants-bloques-et-repousses-par-la-police": {
+  "anciens_titres": [],
+  "media": "humanite",
+  "publie": "2026-12-19T15:08:34+00:00",
+  "titre": "À Lille, les manifestants bloqués et repoussés par la police",
+  "url": "https://www.humanite.fr/-/-/a-lille-les-manifestants-bloques-et-repousses-par-la-police",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.humanite.fr/-/-/a-lyon-250-interpellations-et-45-condamnations-depuis-le-17-octobre": {
   "anciens_titres": [],
   "media": "humanite",
@@ -18153,6 +18361,14 @@
   "titre": "À Lyon, 250 interpellations et 45 condamnations depuis le 17 octobre",
   "url": "https://www.humanite.fr/-/-/a-lyon-250-interpellations-et-45-condamnations-depuis-le-17-octobre",
   "vu": "2026-12-19T13:36:43+00:00"
+ },
+ "https://www.humanite.fr/-/-/a-lyon-6-500-manifestants-et-des-tensions-avec-la-police": {
+  "anciens_titres": [],
+  "media": "humanite",
+  "publie": "2026-12-19T15:23:00+00:00",
+  "titre": "À Lyon, 6 500 manifestants et des tensions avec la police",
+  "url": "https://www.humanite.fr/-/-/a-lyon-6-500-manifestants-et-des-tensions-avec-la-police",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.humanite.fr/-/-/a-marseille-des-manifestants-pourchasses-sous-le-gaz-lacrymogene": {
   "anciens_titres": [],
@@ -18186,6 +18402,14 @@
   "url": "https://www.humanite.fr/-/-/a-montmartre-la-police-tente-de-faire-taire-la-fanfare-2",
   "vu": "2026-12-19T13:36:43+00:00"
  },
+ "https://www.humanite.fr/-/-/a-paris-la-police-annonce-600-manifestants-pourtant-du-monde-se-dirige-vers-chatelet-et-place-de-la-bastille": {
+  "anciens_titres": [],
+  "media": "humanite",
+  "publie": "2026-12-19T15:19:43+00:00",
+  "titre": "À Paris, la police annonce 600 manifestants à Paris, c’est pourtant bien plus de manifestants qui se dirigent vers Châtelet et la place de la Bastille",
+  "url": "https://www.humanite.fr/-/-/a-paris-la-police-annonce-600-manifestants-pourtant-du-monde-se-dirige-vers-chatelet-et-place-de-la-bastille",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.humanite.fr/-/-/aucune-manifestation-autorisee-naura-lieu-regrette-la-cgt": {
   "anciens_titres": [],
   "media": "humanite",
@@ -18218,6 +18442,14 @@
   "url": "https://www.humanite.fr/-/-/important-dispositif-policier-a-chatelet",
   "vu": "2026-12-19T12:44:35+00:00"
  },
+ "https://www.humanite.fr/-/-/la-police-charge-un-cortege-sauvage-sur-la-place-de-la-republique-a-paris": {
+  "anciens_titres": [],
+  "media": "humanite",
+  "publie": "2026-12-19T15:01:21+00:00",
+  "titre": "La police charge un cortège sauvage sur la place de la République, à Paris",
+  "url": "https://www.humanite.fr/-/-/la-police-charge-un-cortege-sauvage-sur-la-place-de-la-republique-a-paris",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.humanite.fr/-/-/la-police-patrouille-dans-le-marche-de-noel-parisien": {
   "anciens_titres": [],
   "media": "humanite",
@@ -18249,6 +18481,30 @@
   "titre": "Place de la République, la police verbalise des adolescents et empêche notre journaliste de filmer",
   "url": "https://www.humanite.fr/-/-/place-de-la-republique-la-police-verbalise-des-adolescents-et-empeche-notre-journaliste-de-filmer",
   "vu": "2026-12-19T15:01:48+00:00"
+ },
+ "https://www.humanite.fr/-/-/quai-de-valmy-a-paris-la-police-nasse-et-fouille-chaque-manifestant-2": {
+  "anciens_titres": [],
+  "media": "humanite",
+  "publie": "2026-12-19T15:12:33+00:00",
+  "titre": "Quai de Valmy à Paris, la police nasse et fouille chaque manifestant",
+  "url": "https://www.humanite.fr/-/-/quai-de-valmy-a-paris-la-police-nasse-et-fouille-chaque-manifestant-2",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
+ "https://www.humanite.fr/-/-/sur-les-bords-du-canal-saint-martin-a-paris-policiers-et-manifestants-jouent-au-chat-et-a-la-souris": {
+  "anciens_titres": [],
+  "media": "humanite",
+  "publie": "2026-12-19T15:34:51+00:00",
+  "titre": "Sur les bords du canal Saint-Martin à Paris, policiers et manifestants jouent au chat et à la souris",
+  "url": "https://www.humanite.fr/-/-/sur-les-bords-du-canal-saint-martin-a-paris-policiers-et-manifestants-jouent-au-chat-et-a-la-souris",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
+ "https://www.humanite.fr/-/-/temoignage-jai-limpression-de-vivre-dans-un-etat-policier": {
+  "anciens_titres": [],
+  "media": "humanite",
+  "publie": "2026-12-19T15:42:03+00:00",
+  "titre": "Témoignage : “J’ai l’impression de vivre dans un État policier”",
+  "url": "https://www.humanite.fr/-/-/temoignage-jai-limpression-de-vivre-dans-un-etat-policier",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.humanite.fr/carnet/allemagne/mort-de-la-centenaire-lise-graf-resistante-des-ses-16-ans": {
   "anciens_titres": [],
@@ -20578,6 +20834,14 @@
   "url": "https://www.la-croix.com/international/philippines-sara-duterte-la-sulfureuse-vice-presidente-destituee-sur-fond-d-enrichissement-inexplique-20261217",
   "vu": "2026-12-17T19:19:09+00:00"
  },
+ "https://www.la-croix.com/international/que-sait-on-de-l-attaque-russe-sur-trois-navires-marchands-en-mer-noire-20261219": {
+  "anciens_titres": [],
+  "media": "lacroix",
+  "publie": "2026-12-19T15:37:10+00:00",
+  "titre": "Que sait-on de l’attaque russe sur trois navires marchands en mer Noire ?",
+  "url": "https://www.la-croix.com/international/que-sait-on-de-l-attaque-russe-sur-trois-navires-marchands-en-mer-noire-20261219",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.la-croix.com/international/royaume-uni-ce-que-va-changer-la-revolution-annoncee-pour-la-chambre-des-lords-20261218": {
   "anciens_titres": [],
   "media": "lacroix",
@@ -21701,6 +21965,30 @@
   "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/30107509896115/opinion-lire-c-est-vivre-par-luce-perrot-presidente-fondatrice-de-lire-la-societe",
   "vu": "2026-12-16T11:01:49+00:00"
  },
+ "https://www.latribune.fr/article/la-tribune-dimanche/opinions/54129785200484/opinion-g7-g20-a-quoi-servent-encore-les-grands-sommets-par-sebastien-boussois-docteur-en-sciences-politiques-consultant-et-chercheur-en-geopolitique": {
+  "anciens_titres": [],
+  "media": "latribune",
+  "publie": "2026-12-19T15:28:42+00:00",
+  "titre": "OPINION. « G7, G20… À quoi servent encore les grands sommets ? », par Sébastien Boussois, docteur en sciences politiques, consultant et chercheur en géopolitique",
+  "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/54129785200484/opinion-g7-g20-a-quoi-servent-encore-les-grands-sommets-par-sebastien-boussois-docteur-en-sciences-politiques-consultant-et-chercheur-en-geopolitique",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
+ "https://www.latribune.fr/article/la-tribune-dimanche/opinions/54981760277576/opinion-relancer-la-competitivite-europeenne-misons-sur-la-puissance-motrice-de-nos-entreprises-par-daniele-chiarella-directeur-general-de-mckinsey-france": {
+  "anciens_titres": [],
+  "media": "latribune",
+  "publie": "2026-12-19T15:30:07+00:00",
+  "titre": "OPINION. « Relancer la compétitivité européenne : misons sur la puissance motrice de nos entreprises », par Daniele Chiarella, Directeur Général de McKinsey France",
+  "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/54981760277576/opinion-relancer-la-competitivite-europeenne-misons-sur-la-puissance-motrice-de-nos-entreprises-par-daniele-chiarella-directeur-general-de-mckinsey-france",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
+ "https://www.latribune.fr/article/la-tribune-dimanche/opinions/62434220646329/opinion-presidentielle-la-revolution-de-lia-na-pas-encore-de-candidat-par-marc-landre-associe-sia-et-ex-redacteur-en-chef-au-figaro": {
+  "anciens_titres": [],
+  "media": "latribune",
+  "publie": "2026-12-19T15:42:32+00:00",
+  "titre": "OPINION. « Présidentielle : la révolution de l'IA n'a pas (encore) de candidat », par Marc Landré, associé Sia et ex-rédacteur en chef au Figaro",
+  "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/62434220646329/opinion-presidentielle-la-revolution-de-lia-na-pas-encore-de-candidat-par-marc-landre-associe-sia-et-ex-redacteur-en-chef-au-figaro",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.latribune.fr/article/la-tribune-dimanche/politique/63042110415451/a-sarcelles-francois-hollande-propose-d-abaisser-l-age-du-vote-a-16-ans": {
   "anciens_titres": [],
   "media": "latribune",
@@ -21875,11 +22163,12 @@
  "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219": {
   "anciens_titres": [
    "EN DIRECT - Manifestations du 19 décembre : 70.000 policiers et gendarmes mobilisés, les centres-villes interdits aux manifestants pour éviter un nouveau 17 octobre",
-   "EN DIRECT - Manifestations du 19 décembre : les centres-villes interdits aux manifestants pour éviter un nouveau 17 octobre, des tensions près du Sacré-Cœur à Paris"
+   "EN DIRECT - Manifestations du 19 décembre : les centres-villes interdits aux manifestants pour éviter un nouveau 17 octobre, des tensions près du Sacré-Cœur à Paris",
+   "EN DIRECT - Manifestations du 19 décembre : 3600 manifestants en France à 14 heures, dont 600 à Paris, selon le ministère de l’Intérieur"
   ],
   "media": "lefigaro",
   "publie": "2026-12-19T09:24:02+00:00",
-  "titre": "EN DIRECT - Manifestations du 19 décembre : 3600 manifestants en France à 14 heures, dont 600 à Paris, selon le ministère de l’Intérieur",
+  "titre": "EN DIRECT - Manifestations du 19 décembre : des tensions à Paris, Marseille, Bordeaux et plusieurs autres villes",
   "url": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219",
   "vu": "2026-12-19T09:33:27+00:00"
  },
@@ -22961,6 +23250,14 @@
   "titre": "Deux complices présumés de l'évasion de «Ganito» mis en examen à Paris",
   "url": "https://www.lefigaro.fr/faits-divers/deux-complices-presumes-de-l-evasion-de-ganito-mis-en-examen-a-paris-20261217",
   "vu": "2026-12-17T20:02:16+00:00"
+ },
+ "https://www.lefigaro.fr/faits-divers/disparition-de-luka-en-allemagne-plus-de-750-personnes-mobilisees-pour-retrouver-l-etudiant-alsacien-son-pere-denonce-d-enormes-loupes-dans-l-enquete-20261219": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-19T14:55:46+00:00",
+  "titre": "Disparition de Luka en Allemagne : plus de 750 personnes mobilisées pour retrouver l’étudiant alsacien, son père dénonce d’«énormes loupés» dans l’enquête",
+  "url": "https://www.lefigaro.fr/faits-divers/disparition-de-luka-en-allemagne-plus-de-750-personnes-mobilisees-pour-retrouver-l-etudiant-alsacien-son-pere-denonce-d-enormes-loupes-dans-l-enquete-20261219",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.lefigaro.fr/faits-divers/en-corse-un-proche-d-olivier-sisti-membre-presume-du-grand-banditisme-tue-par-balle-dans-un-village-de-l-est-20261219": {
   "anciens_titres": [],
@@ -24147,6 +24444,14 @@
   "url": "https://www.lefigaro.fr/secteur/high-tech/plus-de-200-millions-de-dollars-de-puces-nvidia-volees-sont-retrouvees-par-la-police-en-californie-20261217",
   "vu": "2026-12-17T05:39:51+00:00"
  },
+ "https://www.lefigaro.fr/social/la-mauvaise-surprise-qui-attend-certains-retraites-en-janvier-2027-deux-ans-apres-la-revalorisation-de-leur-pension-20261219": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-19T15:15:25+00:00",
+  "titre": "La mauvaise surprise qui attend certains retraités en janvier 2027, deux ans après la revalorisation de leur pension",
+  "url": "https://www.lefigaro.fr/social/la-mauvaise-surprise-qui-attend-certains-retraites-en-janvier-2027-deux-ans-apres-la-revalorisation-de-leur-pension-20261219",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.lefigaro.fr/social/le-budget-de-la-securite-sociale-2027-adopte-en-nouvelle-lecture-a-l-assemblee-apres-l-echec-de-nouvelles-motions-de-censure-20261216": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -24820,6 +25125,14 @@
   "url": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
   "vu": "2026-12-19T09:33:27+00:00"
  },
+ "https://www.lemonde.fr/culture/article/2026/12/19/etre-un-bandit-c-est-presque-un-honneur-le-cineaste-rabah-ameur-zaimeche-devoile-ses-paysages-alternatifs_6823425_3246.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-19T13:00:27+00:00",
+  "titre": "« Etre un bandit, c’est presque un honneur » : le cinéaste Rabah Ameur-Zaïmeche dévoile ses « paysages alternatifs »",
+  "url": "https://www.lemonde.fr/culture/article/2026/12/19/etre-un-bandit-c-est-presque-un-honneur-le-cineaste-rabah-ameur-zaimeche-devoile-ses-paysages-alternatifs_6823425_3246.html",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.lemonde.fr/disparitions/article/2026/12/17/le-journaliste-serge-moati-observateur-de-longue-date-de-la-vie-politique-francaise-est-mort_6822586_3382.html": {
   "anciens_titres": [],
   "media": "lemonde",
@@ -25249,6 +25562,14 @@
   "titre": "Paco Cerda, écrivain espagnol : « Cette Europe à la fois amnésique et sans imagination m’inquiète »",
   "url": "https://www.lemonde.fr/idees/article/2026/12/18/paco-cerda-ecrivain-espagnol-cette-europe-a-la-fois-amnesique-et-sans-imagination-m-inquiete_6822813_3232.html",
   "vu": "2026-12-18T12:45:51+00:00"
+ },
+ "https://www.lemonde.fr/idees/article/2026/12/19/ia-et-mathematiques-un-resultat-n-existe-vraiment-que-s-il-est-adopte-par-la-communaute-scientifique_6823422_3232.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-19T13:00:09+00:00",
+  "titre": "IA et mathématiques : « Un résultat n’existe vraiment que s’il est adopté par la communauté scientifique »",
+  "url": "https://www.lemonde.fr/idees/article/2026/12/19/ia-et-mathematiques-un-resultat-n-existe-vraiment-que-s-il-est-adopte-par-la-communaute-scientifique_6823422_3232.html",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.lemonde.fr/idees/article/2026/12/19/un-budget-2027-adopte-mais-un-compromis-introuvable_6823407_3232.html": {
   "anciens_titres": [],
@@ -25850,6 +26171,14 @@
   "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-volodymyr-zelensky-dit-avoir-propose-a-donald-trump-d-allonger-le-cessez-le-feu_6821338_3210.html",
   "vu": "2026-12-18T17:32:08+00:00"
  },
+ "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-emmanuel-macron-denonce-la-poursuite-de-l-escalade-russe-en-mer-noire-apres-l-attaque-de-navires-marchands_6821338_3210.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-19T15:40:15+00:00",
+  "titre": "EN DIRECT, guerre en Ukraine : Emmanuel Macron dénonce la poursuite de l’« escalade » russe en mer Noire après l’attaque de navires marchands",
+  "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-emmanuel-macron-denonce-la-poursuite-de-l-escalade-russe-en-mer-noire-apres-l-attaque-de-navires-marchands_6821338_3210.html",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-le-point-sur-la-situation_6821338_3210.html": {
   "anciens_titres": [
    "EN DIRECT, guerre en Ukraine : le point sur la situation"
@@ -25885,6 +26214,14 @@
   "titre": "Que faire en famille à Paris et alentours pendant les vacances de Noël ?",
   "url": "https://www.lemonde.fr/intimites/article/2026/12/18/que-faire-en-famille-a-paris-et-alentours-pendant-les-vacances-de-noel_6822780_6190330.html",
   "vu": "2026-12-18T07:58:09+00:00"
+ },
+ "https://www.lemonde.fr/intimites/article/2026/12/19/un-jour-une-visite-special-bac-decouvrir-le-poste-de-commandement-de-rol-tanguy-a-20-metres-sous-paris_6823394_6190330.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-19T08:00:00+00:00",
+  "titre": "Un jour, une visite, spécial bac : découvrir le poste de commandement de Rol-Tanguy, à 20 mètres sous Paris",
+  "url": "https://www.lemonde.fr/intimites/article/2026/12/19/un-jour-une-visite-special-bac-decouvrir-le-poste-de-commandement-de-rol-tanguy-a-20-metres-sous-paris_6823394_6190330.html",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.lemonde.fr/les-decodeurs/article/2025/02/17/savez-vous-ce-qui-emet-un-peu-ou-beaucoup-de-co-prendre-l-avion-manger-de-la-viande-ou-utiliser-un-seche-linge-pendant-un-an_6145983_4355771.html": {
   "anciens_titres": [],
@@ -26655,6 +26992,14 @@
   "titre": "EN DIRECT, présidentielle 2027 | « Les discours des ministres d’Emmanuel Macron, comme les lois proposées, ont fortement contribué au sentiment, dans l’électorat macroniste, que les analyses et propositions de Marine Le Pen étaient fondées » : notre journaliste Clément Guillou répond à vos questions sur l’image du parti",
   "url": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-si-marine-le-pen-prend-le-pouvoir-elle-sera-celle-qui-distribue-les-postes_6822762_823448.html",
   "vu": "2026-12-18T09:43:03+00:00"
+ },
+ "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-de-nombreuses-interpellations-place-de-la-republique-a-paris-des-corteges-sauvages-a-marseille_6823412_823448.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-19T15:09:27+00:00",
+  "titre": "EN DIRECT, mobilisations du 19 décembre : de nombreuses interpellations place de la République à Paris ; situation tendue à Marseille, Lyon ou encore Nantes",
+  "url": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-de-nombreuses-interpellations-place-de-la-republique-a-paris-des-corteges-sauvages-a-marseille_6823412_823448.html",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-suivez-cette-journee-de-manifestations-classee-a-haut-risque-par-les-autorites-70-000-policiers-et-gendarmes-mobilises-dans-tout-le-pays_6823412_823448.html": {
   "anciens_titres": [
@@ -28209,11 +28554,12 @@
  "https://www.leparisien.fr/economie/consommation/carburants-dans-les-hauts-de-seine-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-samedi-19-decembre-19-12-2026-GNU5B3FGXVAR7LEI37EJ44FXVU.php": {
   "anciens_titres": [
    "Prix des carburants dans les Hauts-de-Seine : où trouver les stations les moins chères ce samedi 19 décembre ?",
-   "Prix des carburants dans les Hauts-de-Seine : voici les stations les moins chères ce samedi 19 décembre"
+   "Prix des carburants dans les Hauts-de-Seine : voici les stations les moins chères ce samedi 19 décembre",
+   "Carburants dans les Hauts-de-Seine : où faire le plein d'essence ou de gazole au meilleur prix ce samedi 19 décembre ?"
   ],
   "media": "leparisien",
   "publie": null,
-  "titre": "Carburants dans les Hauts-de-Seine : où faire le plein d'essence ou de gazole au meilleur prix ce samedi 19 décembre ?",
+  "titre": "Prix des carburants dans les Hauts-de-Seine : où trouver les stations les moins chères ce samedi 19 décembre ?",
   "url": "https://www.leparisien.fr/economie/consommation/carburants-dans-les-hauts-de-seine-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-samedi-19-decembre-19-12-2026-GNU5B3FGXVAR7LEI37EJ44FXVU.php",
   "vu": "2026-12-19T05:31:43+00:00"
  },
@@ -28278,7 +28624,7 @@
   ],
   "media": "leparisien",
   "publie": null,
-  "titre": "Carburants en Essonne : où faire le plein d'essence ou de gazole au meilleur prix ce samedi 19 décembre ?",
+  "titre": "Prix des carburants en Essonne : voici les stations les moins chères ce samedi 19 décembre",
   "url": "https://www.leparisien.fr/economie/consommation/carburants-en-essonne-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-samedi-19-decembre-19-12-2026-ID7VH2I3ZNAR5DLXW2ZXMWJHJ4.php",
   "vu": "2026-12-19T04:36:15+00:00"
  },
@@ -28459,7 +28805,7 @@
   ],
   "media": "leparisien",
   "publie": null,
-  "titre": "Prix des carburants dans les Yvelines : où trouver les stations les moins chères ce samedi 19 décembre ?",
+  "titre": "Prix des carburants dans les Yvelines : voici les stations les moins chères ce samedi 19 décembre",
   "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-les-yvelines-ou-trouver-les-stations-les-moins-cheres-ce-samedi-19-decembre-19-12-2026-P45HNPWHAREM5PUGC5SBL2CXBU.php",
   "vu": "2026-12-19T04:36:15+00:00"
  },
@@ -29571,11 +29917,12 @@
    "DIRECT. Manifestations du 19 décembre : les cortèges interdits dans plusieurs villes, les autorités redoutent des débordements",
    "DIRECT. Manifestations du 19 décembre : la CGT « n’appelle pas » à rejoindre le rassemblement prévu à Paris",
    "DIRECT. Manifestations du 19 décembre : la CGT et les Gilets jaunes « n’appellent pas » à rejoindre le rassemblement statique prévu à Paris",
-   "DIRECT. Manifestations du 19 décembre : 3 600 manifestants en France à la mi-journée, dont 600 à Paris, selon le ministère de l’Intérieur"
+   "DIRECT. Manifestations du 19 décembre : 3 600 manifestants en France à la mi-journée, dont 600 à Paris, selon le ministère de l’Intérieur",
+   "DIRECT. Manifestations du 19 décembre : des heurts à Bordeaux, Marseille et Toulouse, situation relativement calme à Paris"
   ],
   "media": "leparisien",
   "publie": null,
-  "titre": "DIRECT. Manifestations du 19 décembre : des heurts à Bordeaux, Marseille et Toulouse, situation relativement calme à Paris",
+  "titre": "DIRECT. Manifestations du 19 décembre : plusieurs rassemblements interdits à Paris, des heurts à Bordeaux, Marseille et Toulouse",
   "url": "https://www.leparisien.fr/faits-divers/direct-manifestations-du-19-decembre-les-corteges-interdits-dans-plusieurs-villes-les-autorites-redoutent-des-debordements-19-12-2026-WEQ34F37MJDO7JHJ23XY7PQVZ4.php",
   "vu": "2026-12-19T08:36:14+00:00"
  },
@@ -31723,6 +32070,14 @@
   "url": "https://www.leparisien.fr/paris-75/seule-la-restauration-rapide-a-les-moyens-apres-des-annees-de-bataille-five-guys-va-sinstaller-dans-le-quartier-latin-16-12-2026-LKNHQMDNPFFY7LIL7WFDYNZJOQ.php",
   "vu": "2026-12-16T17:30:02+00:00"
  },
+ "https://www.leparisien.fr/paris-75/surveiller-des-figurines-cest-lunaire-pillees-le-17-octobre-les-boutiques-geek-de-paris-rouvrent-malgre-la-manifestation-19-12-2026-RS6UDX6GIJCDNJROCHPD3U76Y4.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "« Surveiller des figurines, c’est lunaire » : pillées le 17 octobre, les boutiques « geek » de Paris rouvrent malgré la manifestation",
+  "url": "https://www.leparisien.fr/paris-75/surveiller-des-figurines-cest-lunaire-pillees-le-17-octobre-les-boutiques-geek-de-paris-rouvrent-malgre-la-manifestation-19-12-2026-RS6UDX6GIJCDNJROCHPD3U76Y4.php",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.leparisien.fr/paris-75/tes-un-sale-chien-frere-dans-un-appartement-parisien-un-chiot-de-2-mois-maltraite-en-plein-live-tiktok-16-12-2026-G7SHO2HPXRG7FHMGC7RZQQDW44.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -32310,6 +32665,14 @@
   "titre": "« Les Noirs, il les confond » : Nadège Abomangoli, députée de Seine-Saint-Denis, confondue avec Dieynaba Diop par un parlementaire sur X",
   "url": "https://www.leparisien.fr/seine-saint-denis-93/les-noirs-il-les-confond-nadege-abomangoli-deputee-de-seine-saint-denis-confondue-avec-dieynaba-diop-par-un-parlementaire-sur-x-16-12-2026-UWXZTE2BRNGFJEHAFSDU6YZQME.php",
   "vu": "2026-12-16T21:13:06+00:00"
+ },
+ "https://www.leparisien.fr/seine-saint-denis-93/mort-de-mauricio-en-garde-a-vue-a-saint-ouen-lavocat-de-la-famille-denonce-un-lynchage-raciste-apres-un-rapport-dautopsie-le-parquet-conteste-19-12-2026-WPBECRH2LVBX7I5PA3YUY445FY.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Mort de Mauricio en garde à vue à Saint-Ouen : l’avocat de la famille dénonce un « lynchage raciste » après un rapport d’autopsie, le parquet conteste",
+  "url": "https://www.leparisien.fr/seine-saint-denis-93/mort-de-mauricio-en-garde-a-vue-a-saint-ouen-lavocat-de-la-famille-denonce-un-lynchage-raciste-apres-un-rapport-dautopsie-le-parquet-conteste-19-12-2026-WPBECRH2LVBX7I5PA3YUY445FY.php",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.leparisien.fr/seine-saint-denis-93/noisy-le-sec-place-en-garde-a-vue-pour-apologie-du-terrorisme-ce-jeudi-matin-le-maire-olivier-sarrabeyrouse-a-ete-remis-en-liberte-17-12-2026-EJ4UXM5FRBBI3JN4ZU63I7VGGU.php": {
   "anciens_titres": [
@@ -32907,6 +33270,14 @@
   "url": "https://www.leparisien.fr/sports/cyclisme/lancien-cycliste-espagnol-oscar-freire-place-en-detention-pour-lagression-presumee-de-son-ex-compagne-et-dun-autre-homme-18-12-2026-ZAFUXXYYPBGN7CBBQSZIISA6DI.php",
   "vu": "2026-12-18T14:42:16+00:00"
  },
+ "https://www.leparisien.fr/sports/cyclisme/mathieu-van-der-poel-simpose-pour-sa-premiere-course-de-cyclo-cross-de-la-saison-wout-van-aert-sur-le-podium-19-12-2026-IBOC4DPG7RFJZEGKQFTR6BW7WU.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Mathieu Van der Poel s’impose pour sa première course de cyclo-cross de la saison, Wout Van Aert sur le podium",
+  "url": "https://www.leparisien.fr/sports/cyclisme/mathieu-van-der-poel-simpose-pour-sa-premiere-course-de-cyclo-cross-de-la-saison-wout-van-aert-sur-le-podium-19-12-2026-IBOC4DPG7RFJZEGKQFTR6BW7WU.php",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.leparisien.fr/sports/cyclisme/paris-nice/paris-nice-2027-le-parcours-complet-de-la-course-avec-le-grand-retour-dun-contre-la-montre-au-col-deze-16-12-2026-Y5PEM5OYGZDMPFOF376XBIYEK4.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -33030,6 +33401,14 @@
   "titre": "PSG-Mamelodi Sundowns (2-0) : revivez la finale et le nouveau trophée remporté par Paris, toujours meilleur club du monde",
   "url": "https://www.leparisien.fr/sports/football/direct-psg-mamelodi-sundowns-suivez-la-finale-de-la-coupe-intercontinentale-avec-un-nouveau-trophee-pour-paris-16-12-2026-WYEAGDF32ZFI3PSUADNUAXLVFY.php",
   "vu": "2026-12-16T15:38:00+00:00"
+ },
+ "https://www.leparisien.fr/sports/football/en-plein-match-le-gardien-algerien-farid-chaal-se-porte-au-secours-dun-adversaire-victime-dun-malaise-19-12-2026-FDGSUKRT65C7XLKWQV7QNRDQWM.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "En plein match, le gardien algérien Farid Chaâl se porte au secours d’un adversaire victime d’un malaise",
+  "url": "https://www.leparisien.fr/sports/football/en-plein-match-le-gardien-algerien-farid-chaal-se-porte-au-secours-dun-adversaire-victime-dun-malaise-19-12-2026-FDGSUKRT65C7XLKWQV7QNRDQWM.php",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.leparisien.fr/sports/football/equipe-de-france/nous-sommes-lies-pour-la-vie-la-mise-au-point-de-didier-deschamps-sur-sa-relation-avec-zinedine-zidane-16-12-2026-KADK6ITC6JC6TKGN4T3STQL6UU.php": {
   "anciens_titres": [],
@@ -33581,6 +33960,14 @@
   "url": "https://www.leparisien.fr/sports/hippisme/arrivee-du-quinte-du-mercredi-16-decembre-a-paris-vincennes-lidylle-de-jean-michel-bazire-16-12-2026-NTRJ3JROFNAI7CGUOSUVA27XEA.php",
   "vu": "2026-12-16T14:46:35+00:00"
  },
+ "https://www.leparisien.fr/sports/hippisme/arrivee-du-quinte-du-samedi-19-decembre-a-vincennes-metallica-smart-seule-la-victoire-compte-19-12-2026-C77CQ27M2BBEZMJJR2MGJP7XKQ.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Arrivée du quinté du samedi 19 décembre, à Vincennes : Metallica Smart, seule la victoire compte",
+  "url": "https://www.leparisien.fr/sports/hippisme/arrivee-du-quinte-du-samedi-19-decembre-a-vincennes-metallica-smart-seule-la-victoire-compte-19-12-2026-C77CQ27M2BBEZMJJR2MGJP7XKQ.php",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.leparisien.fr/sports/hippisme/arrivee-du-quinte-du-vendredi-18-decembre-a-deauville-mister-black-enfin-recompense-18-12-2026-DHMCIP4M6VBHFHZX2FZX232XQM.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -33790,6 +34177,14 @@
   "titre": "Meurtre d’Hadjira à Franconville : « Elle voulait s’enfuir et mettre ses enfants en sécurité », au procès de son mari, sa belle-sœur raconte",
   "url": "https://www.leparisien.fr/val-d-oise-95/meurtre-dhadjira-a-franconville-elle-voulait-senfuir-et-mettre-ses-enfants-en-securite-au-proces-de-son-mari-sa-belle-soeur-raconte-16-12-2026-MJRK5YKCJJDGVA7UF2VLRJYLEM.php",
   "vu": "2026-12-16T10:55:03+00:00"
+ },
+ "https://www.leparisien.fr/val-d-oise-95/nous-ne-savons-toujours-pas-pourquoi-elle-est-morte-une-marche-blanche-pour-marie-eve-decedee-aux-urgences-a-gonesse-19-12-2026-R3ZFC6ORG5DRHOFWBYXKND76MY.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "« Nous ne savons toujours pas pourquoi elle est morte » : une marche blanche pour Marie-Ève, décédée aux urgences à Gonesse",
+  "url": "https://www.leparisien.fr/val-d-oise-95/nous-ne-savons-toujours-pas-pourquoi-elle-est-morte-une-marche-blanche-pour-marie-eve-decedee-aux-urgences-a-gonesse-19-12-2026-R3ZFC6ORG5DRHOFWBYXKND76MY.php",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.leparisien.fr/val-d-oise-95/pas-damende-pour-le-traineau-du-pere-noel-dans-ce-village-les-elus-ont-tout-prevu-pour-faciliter-la-distribution-de-cadeaux-17-12-2026-Q2EIL6I6UFAWRDV6Y5M5QCCRHY.php": {
   "anciens_titres": [],
@@ -34660,6 +35055,14 @@
   "titre": "Droit de vote à 16 ans : en Europe, des réussites et des ratés",
   "url": "https://www.lexpress.fr/monde/europe/droit-de-vote-a-16-ans-en-europe-des-reussites-et-des-rates-AIUDTW2IBNHWTIDJK4EMUYQD3Q/",
   "vu": "2026-12-17T07:54:55+00:00"
+ },
+ "https://www.lexpress.fr/monde/europe/en-allemagne-les-lander-ouvrent-la-voie-a-une-possible-interdiction-de-lafd-XXNQEQLBNZFWFCBKHSZLEDYMUA/": {
+  "anciens_titres": [],
+  "media": "lexpress",
+  "publie": "2026-12-19T15:28:42+00:00",
+  "titre": "En Allemagne, les Lander ouvrent la voie à une possible interdiction de l'AfD",
+  "url": "https://www.lexpress.fr/monde/europe/en-allemagne-les-lander-ouvrent-la-voie-a-une-possible-interdiction-de-lafd-XXNQEQLBNZFWFCBKHSZLEDYMUA/",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.lexpress.fr/monde/europe/entre-la-france-et-lallemagne-deux-memoires-autour-de-verdun-chaque-pays-arrete-la-bataille-le-jour-J4LSBRHL6FEOXD5RJIF3PDM624/": {
   "anciens_titres": [],
@@ -36606,6 +37009,14 @@
   "url": "https://www.liberation.fr/international/europe/lukraine-frappe-de-nouveau-le-pont-de-crimee-20261218_SN4VMOMWWFC2TKZT6DVO7FTYGY/",
   "vu": "2026-12-18T07:58:09+00:00"
  },
+ "https://www.liberation.fr/international/europe/prison-de-mons-une-nouvelle-evasion-spectaculaire-de-deux-detenus-dont-un-francais-en-belgique-20261219_6IJ4UY6LK5A5DK5DKROVJVQMG4/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2026-12-19T15:13:46+00:00",
+  "titre": "Prison de Mons : une nouvelle évasion spectaculaire de deux détenus, dont un Français, en Belgique",
+  "url": "https://www.liberation.fr/international/europe/prison-de-mons-une-nouvelle-evasion-spectaculaire-de-deux-detenus-dont-un-francais-en-belgique-20261219_6IJ4UY6LK5A5DK5DKROVJVQMG4/",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.liberation.fr/international/europe/revelations-de-libe-sur-un-tir-de-lbd-mort-de-william-sheller-budget-bientot-adopte-lactu-de-ce-vendredi-18-decembre-20261218_KJSJRX5HBJBJJOHBJRBJT3UPBI/": {
   "anciens_titres": [],
   "media": "liberation",
@@ -37472,11 +37883,12 @@
    "EN DIRECT – Mobilisation du 19 décembre : la CGT «n’appelle pas» à rejoindre le rassemblement statique à Paris",
    "EN DIRECT – Mobilisation du 19 décembre : à Paris, un cortège au milieu des boutiques de souvenirs dans les rues de Montmartre",
    "EN DIRECT – Mobilisation du 19 décembre : à Paris, un cortège sauvage à Montmartre vite dispersé, un rassemblement attendu cours de Vincennes",
-   "EN DIRECT – Mobilisation du 19 décembre : 3 600 manifestants en France à 14 heures, dont 600 à Paris selon le ministère de l’Intérieur"
+   "EN DIRECT – Mobilisation du 19 décembre : 3 600 manifestants en France à 14 heures, dont 600 à Paris selon le ministère de l’Intérieur",
+   "EN DIRECT – Mobilisation du 19 décembre : des tensions avec la police dans les centres-villes de Toulouse, Bordeaux et Marseille, arrosés de gaz lacrymogènes"
   ],
   "media": "liberation",
   "publie": "2026-12-19T07:34:03+00:00",
-  "titre": "EN DIRECT – Mobilisation du 19 décembre : des tensions avec la police dans les centres-villes de Toulouse, Bordeaux et Marseille, arrosés de gaz lacrymogènes",
+  "titre": "EN DIRECT – Mobilisation du 19 décembre : «Cantonner un rassemblement à un truc immobile en périphérie, c’est se moquer de nous»",
   "url": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/",
   "vu": "2026-12-19T07:43:58+00:00"
  },
@@ -37728,6 +38140,14 @@
   "titre": "«On ne peut pas réduire l’autre à un animal» : une plainte pour injures racistes déposée contre une militante pro Le Pen à La Réunion",
   "url": "https://www.liberation.fr/societe/police-justice/on-ne-peut-pas-reduire-lautre-a-un-animal-une-plainte-pour-injures-racistes-deposee-contre-une-militante-pro-le-pen-a-la-reunion-20261218_E4OBU5EUWFBEDDZCNCPFNYNB2Q/",
   "vu": "2026-12-18T18:40:40+00:00"
+ },
+ "https://www.liberation.fr/societe/police-justice/plus-de-750-personnes-recherchent-luka-letudiant-de-21-ans-disparu-a-la-frontiere-franco-allemande-20261219_4UGQSUSJCBGJXN23ZUCC65SBQY/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2026-12-19T15:04:25+00:00",
+  "titre": "Plus de 750 personnes recherchent Luka, l’étudiant de 21 ans disparu à la frontière franco-allemande",
+  "url": "https://www.liberation.fr/societe/police-justice/plus-de-750-personnes-recherchent-luka-letudiant-de-21-ans-disparu-a-la-frontiere-franco-allemande-20261219_4UGQSUSJCBGJXN23ZUCC65SBQY/",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.liberation.fr/societe/police-justice/pour-la-defense-de-vincent-bollore-une-procedure-farce-et-dun-vide-sideral-20261217_YGBPTKYIRNAYVKGRHNUXESXIX4/": {
   "anciens_titres": [],
@@ -38253,6 +38673,14 @@
   "url": "https://www.mediapart.fr/journal/france/191226/apres-l-attentat-de-trappes-le-defi-urgentissime-de-la-formation-des-enfants-contre-le-racisme",
   "vu": "2026-12-19T11:58:52+00:00"
  },
+ "https://www.mediapart.fr/journal/france/191226/en-direct-de-la-mobilisation-des-corteges-spontanes-un-peu-partout-dans-les-centres-villes": {
+  "anciens_titres": [],
+  "media": "mediapart",
+  "publie": "2026-12-19T10:42:02+00:00",
+  "titre": "En direct de la mobilisation. Des cortèges spontanés un peu partout dans les centres-villes",
+  "url": "https://www.mediapart.fr/journal/france/191226/en-direct-de-la-mobilisation-des-corteges-spontanes-un-peu-partout-dans-les-centres-villes",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.mediapart.fr/journal/france/191226/en-direct-de-la-mobilisation-je-suis-intimidee-mais-je-viens-parce-que-c-est-important": {
   "anciens_titres": [],
   "media": "mediapart",
@@ -38428,6 +38856,14 @@
   "titre": "Réduction de l’abattement fiscal des retraités : des bénévoles menacent de quitter leur association… ou de faire grève",
   "url": "https://www.ouest-france.fr/associations/benevole/reduction-de-labattement-fiscal-des-retraites-des-benevoles-menacent-de-quitter-leur-association-ou-de-faire-greve-35061e36-fa3c-11f1-8d3c-6c4c1e8f88a2",
   "vu": "2026-12-19T09:33:27+00:00"
+ },
+ "https://www.ouest-france.fr/auvergne-rhone-alpes/ardeche/en-ardeche-elle-piege-quatre-sangliers-pour-proteger-sa-recolte-de-chataignes-elle-risque-500-euros-damende-0c86d210-fbbe-11f1-a606-fb5dc38b9a4b": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-19T15:24:04+00:00",
+  "titre": "En Ardèche, elle piège quatre sangliers pour protéger sa récolte de châtaignes : elle risque 500 € d’amende",
+  "url": "https://www.ouest-france.fr/auvergne-rhone-alpes/ardeche/en-ardeche-elle-piege-quatre-sangliers-pour-proteger-sa-recolte-de-chataignes-elle-risque-500-euros-damende-0c86d210-fbbe-11f1-a606-fb5dc38b9a4b",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.ouest-france.fr/bretagne/arzal-56190/lie-a-lhistoire-des-templiers-le-manoir-de-lantiern-et-ses-murs-charges-dhistoire-vont-etre-vendus-aux-encheres-dans-le-morbihan-f4f95f40-f6e1-11f1-b219-3f5f3696a494": {
   "anciens_titres": [],
@@ -39388,6 +39824,14 @@
   "url": "https://www.ouest-france.fr/faits-divers/corruption/des-appartements-saisis-et-des-auditions-en-france-dans-une-enquete-sur-une-corruption-presumee-autour-de-gilets-pare-balles-en-ukraine-8276050c-fa21-11f1-bc35-f5b0b2963f67",
   "vu": "2026-12-17T15:37:27+00:00"
  },
+ "https://www.ouest-france.fr/faits-divers/disparition/disparition-de-luka-gaugein-plus-de-750-personnes-recherchent-letudiant-disparu-a-la-frontiere-franco-allemande-477a8096-fbba-11f1-a606-fb5dc38b9a4b": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-19T15:34:00+00:00",
+  "titre": "Disparition de Luka Gaugein : plus de 750 personnes recherchent l’étudiant disparu à la frontière franco-allemande",
+  "url": "https://www.ouest-france.fr/faits-divers/disparition/disparition-de-luka-gaugein-plus-de-750-personnes-recherchent-letudiant-disparu-a-la-frontiere-franco-allemande-477a8096-fbba-11f1-a606-fb5dc38b9a4b",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.ouest-france.fr/faits-divers/disparition/disparition-inquietante-dun-jeune-alsacien-de-21-ans-en-allemagne-une-enquete-pour-enlevement-et-sequestration-ouverte-348d3200-fa46-11f1-bc35-f5b0b2963f67": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -39641,6 +40085,14 @@
   "titre": "Une influenceuse française pose avec un cerf mort dans une région d’Ukraine interdite à la chasse, la police ouvre une enquête",
   "url": "https://www.ouest-france.fr/high-tech/reseaux-sociaux/une-influenceuse-francaise-pose-avec-un-cerf-mort-dans-une-region-dukraine-interdite-a-la-chasse-la-police-ouvre-une-enquete-14c860e4-f969-11f1-bbd0-6bb8f0abefa4",
   "vu": "2026-12-16T16:34:27+00:00"
+ },
+ "https://www.ouest-france.fr/high-tech/sfr/rachat-de-sfr-deux-accords-sociaux-signes-concernant-lavenir-des-8-000-salaries-de-loperateur-telephonique-d2f280da-fbb3-11f1-ac39-07ca3283b1bc": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-19T14:59:55+00:00",
+  "titre": "Rachat de SFR : deux accords sociaux signés concernant l’avenir des 8 000 salariés de l’opérateur téléphonique",
+  "url": "https://www.ouest-france.fr/high-tech/sfr/rachat-de-sfr-deux-accords-sociaux-signes-concernant-lavenir-des-8-000-salaries-de-loperateur-telephonique-d2f280da-fbb3-11f1-ac39-07ca3283b1bc",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.ouest-france.fr/high-tech/tiktok/tiktok-ecope-dune-amende-europeenne-record-de-1-91-milliard-deuros-pour-sa-conception-addictive-le-reseau-social-annonce-faire-appel-c3f0a804-fa0b-11f1-bc35-f5b0b2963f67": {
   "anciens_titres": [],
@@ -41124,6 +41576,14 @@
   "url": "https://www.ouest-france.fr/sport/basket/nba/video-nba-philadelphie-et-portland-retrouvent-la-victoire-le-resume-de-la-nuit-du-18-decembre-119be26a-faa9-11f1-a606-fb5dc38b9a4b",
   "vu": "2026-12-18T06:51:26+00:00"
  },
+ "https://www.ouest-france.fr/sport/basket/paris-basketball/betclic-elite-gros-coup-dur-pour-le-paris-basketball-tj-warren-annonce-son-depart-en-pleine-saison-f2a66f1a-fbbb-11f1-a606-fb5dc38b9a4b": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-19T15:21:35+00:00",
+  "titre": "Betclic Élite. Gros coup dur pour le Paris Basketball : TJ Warren annonce son départ en pleine saison",
+  "url": "https://www.ouest-france.fr/sport/basket/paris-basketball/betclic-elite-gros-coup-dur-pour-le-paris-basketball-tj-warren-annonce-son-depart-en-pleine-saison-f2a66f1a-fbbb-11f1-a606-fb5dc38b9a4b",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.ouest-france.fr/sport/basket/victor-wembanyama/basket-je-suis-un-grand-fan-apres-une-rencontre-avec-un-ancien-champion-ufc-victor-wembanyama-pris-de-passion-pour-le-mma-62989362-fa35-11f1-bc35-f5b0b2963f67": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -41572,6 +42032,14 @@
   "url": "https://www.ouest-france.fr/sport/football/espagne/fc-barcelone/football-blesse-lamine-yamal-pourrait-faire-son-retour-debut-janvier-avec-le-fc-barcelone-pedri-de-retour-des-samedi-pour-la-sociedad-11034ea6-faf4-11f1-ac39-07ca3283b1bc",
   "vu": "2026-12-18T15:35:10+00:00"
  },
+ "https://www.ouest-france.fr/sport/football/espagne/football-le-parquet-bresilien-porte-plainte-contre-un-joueur-de-la-selecao-pour-agression-et-violence-psychologique-contre-son-ex-compagne-c3e0d908-fbbc-11f1-ac39-07ca3283b1bc": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-19T15:53:01+00:00",
+  "titre": "Football. Le parquet brésilien porte plainte contre un joueur de la Seleção pour agression et violence psychologique contre son ex-compagne",
+  "url": "https://www.ouest-france.fr/sport/football/espagne/football-le-parquet-bresilien-porte-plainte-contre-un-joueur-de-la-selecao-pour-agression-et-violence-psychologique-contre-son-ex-compagne-c3e0d908-fbbc-11f1-ac39-07ca3283b1bc",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.ouest-france.fr/sport/football/espagne/real-madrid/real-madrid-je-nai-pas-parle-avec-lui-et-ne-compte-pas-le-faire-mourinho-ferme-encore-plus-la-porte-a-un-depart-dendrick-165ddd06-fb9b-11f1-a606-fb5dc38b9a4b": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -41982,6 +42450,14 @@
   "url": "https://www.ouest-france.fr/sport/handball/granville-pl/handball-n2m-apres-une-preparation-physique-un-peu-baclee-dorian-beslin-est-pret-a-monter-en-puissance-avec-granville-15f4bf34-fae6-11f1-9174-017bc1fb2c8f",
   "vu": "2026-12-19T07:43:58+00:00"
  },
+ "https://www.ouest-france.fr/sport/handball/js-cherbourg/hand-proligue-nous-avons-manque-les-moments-charnieres-la-reaction-de-lentraineur-franck-maurice-apres-la-defaite-a-ivry-cb75238e-fb19-11f1-ac39-07ca3283b1bc": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-19T15:58:27+00:00",
+  "titre": "Hand - Proligue. « Nous avons manqué les moments charnières » : la réaction de l’entraîneur Franck Maurice après la défaite à Ivry",
+  "url": "https://www.ouest-france.fr/sport/handball/js-cherbourg/hand-proligue-nous-avons-manque-les-moments-charnieres-la-reaction-de-lentraineur-franck-maurice-apres-la-defaite-a-ivry-cb75238e-fb19-11f1-ac39-07ca3283b1bc",
+  "vu": "2026-12-19T15:59:43+00:00"
+ },
  "https://www.ouest-france.fr/sport/hockey-sur-glace/ducs-angers/hockey-sur-glace-angers-est-devenu-un-foyer-pour-moi-matt-prapavessis-un-defenseur-stabilise-qui-dynamise-les-ducs-en-ligue-magnus-10f77aa2-fa29-11f1-bbd0-6bb8f0abefa4": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -42261,6 +42737,14 @@
   "titre": "Volley-ball. Ligue A : Saint-Nazaire - Sète, le plaisir des retrouvailles pour Fulvio Bertini",
   "url": "https://www.ouest-france.fr/sport/volley/saint-nazaire-vba/volley-ball-ligue-a-saint-nazaire-sete-le-plaisir-des-retrouvailles-pour-fulvio-bertini-bbd9e486-f97b-11f1-bbd0-6bb8f0abefa4",
   "vu": "2026-12-18T05:39:22+00:00"
+ },
+ "https://www.ouest-france.fr/sport/volley/volley-ligue-a-inquietude-pour-earvin-ngapeth-sorti-sur-blessure-lors-de-la-lourde-defaite-de-tours-a-cannes-ca141d60-fbb9-11f1-a606-fb5dc38b9a4b": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-19T15:18:23+00:00",
+  "titre": "Volley - Ligue A. Inquiétude pour Earvin Ngapeth, sorti sur blessure lors de la lourde défaite de Tours à Cannes",
+  "url": "https://www.ouest-france.fr/sport/volley/volley-ligue-a-inquietude-pour-earvin-ngapeth-sorti-sur-blessure-lors-de-la-lourde-defaite-de-tours-a-cannes-ca141d60-fbb9-11f1-a606-fb5dc38b9a4b",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.ouest-france.fr/tourisme/avec-ses-panoramas-uniques-cet-ancien-village-cathare-de-lherault-est-lun-des-plus-beaux-de-france-f1902992-f939-11f1-bbd0-6bb8f0abefa4": {
   "anciens_titres": [],
@@ -43308,6 +43792,14 @@
   "titre": "Ce que les tops de fin d’année révèlent des pratiques d’écoute selon les pays",
   "url": "https://www.radiofrance.fr/franceinter/podcasts/la-b-o-du-monde/la-bo-du-monde-du-mercredi-16-decembre-2026-7033547",
   "vu": "2026-12-16T18:09:18+00:00"
+ },
+ "https://www.radiofrance.fr/franceinter/podcasts/la-ballade/la-ballade-du-samedi-19-decembre-2026-5679748": {
+  "anciens_titres": [],
+  "media": "franceinter",
+  "publie": "2026-12-19T15:04:40+00:00",
+  "titre": "La ballade d'Aldebert",
+  "url": "https://www.radiofrance.fr/franceinter/podcasts/la-ballade/la-ballade-du-samedi-19-decembre-2026-5679748",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/la-chronique-d-ameziane/la-chronique-d-ameziane-du-jeudi-17-decembre-2026-3159737": {
   "anciens_titres": [],
@@ -45108,6 +45600,14 @@
   "titre": "Ukraine: des adolescentes manipulées par la Russie pour tuer des soldats ukraniens",
   "url": "https://www.rfi.fr/fr/europe/20261219-adolescentes-manipul%C3%A9es-par-la-russie-pour-tuer-des-soldats-ukraniensdol",
   "vu": "2026-12-19T09:33:27+00:00"
+ },
+ "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-19T15:10:04+00:00",
+  "titre": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
+  "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
+  "vu": "2026-12-19T15:59:43+00:00"
  },
  "https://www.rfi.fr/fr/europe/20261219-vols-habit%C3%A9s-dans-l-espace-derri%C3%A8re-l-ambition-de-l-europe-quelques-projets-concrets": {
   "anciens_titres": [],

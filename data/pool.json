@@ -16303,6 +16303,14 @@
   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-%C3%A0-paris-des-cort%C3%A8ges-sauvages-malgr%C3%A9-les-interdictions",
   "vu": "2026-12-19T17:26:21+00:00"
  },
+ "https://www.france24.com/fr/vid%C3%A9o/20261219-a-table-le-chef-nicolas-cloiseau-pr%C3%A9sente-ses-b%C3%BBches-de-no%C3%ABl": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-19T23:40:16+00:00",
+  "titre": "A table ! Le chef Nicolas Cloiseau présente ses bûches de Noël",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-a-table-le-chef-nicolas-cloiseau-pr%C3%A9sente-ses-b%C3%BBches-de-no%C3%ABl",
+  "vu": "2026-12-20T00:43:14+00:00"
+ },
  "https://www.france24.com/fr/vid%C3%A9o/20261219-au-g20-de-miami-vladimir-poutine-d%C3%A9fend-sa-guerre-en-ukraine": {
   "anciens_titres": [],
   "media": "france24",
@@ -16422,6 +16430,14 @@
   "titre": "Haïti : trois militaires salvadoriens tués dans une offensive contre les gangs",
   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-ha%C3%AFti-trois-militaires-salvadoriens-tu%C3%A9s-dans-une-offensive-contre-les-gangs",
   "vu": "2026-12-19T11:58:52+00:00"
+ },
+ "https://www.france24.com/fr/vid%C3%A9o/20261219-l-ukraine-rave-encore-on-voulait-montrer-cette-soif-de-vivre-en-ukraine": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-19T23:57:31+00:00",
+  "titre": "L'Ukraine rave encore : \"On voulait montrer cette soif de vivre\" en Ukraine",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-l-ukraine-rave-encore-on-voulait-montrer-cette-soif-de-vivre-en-ukraine",
+  "vu": "2026-12-20T00:43:14+00:00"
  },
  "https://www.france24.com/fr/vid%C3%A9o/20261219-la-france-signe-un-exploit-en-%C3%A9liminant-la-norv%C3%A8ge-en-demi-finales-de-l-euro": {
   "anciens_titres": [],
@@ -26151,6 +26167,14 @@
   "url": "https://www.lefigaro.fr/sports/rugby/top-14/renouer-avec-son-passe-et-relancer-sa-saison-le-grand-defi-du-stade-francais-qui-accueille-toulouse-au-stade-de-france-20261219",
   "vu": "2026-12-19T06:43:23+00:00"
  },
+ "https://www.lefigaro.fr/sports/rugby/top-14/stade-francais-toulouse-vive-inquietude-pour-le-parisien-halaifonua-evacue-en-urgence-a-l-hopital-20261220": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-20T00:33:22+00:00",
+  "titre": "Stade Français-Toulouse : vive inquiétude pour le Parisien Halaifonua, évacué en urgence à l’hôpital",
+  "url": "https://www.lefigaro.fr/sports/rugby/top-14/stade-francais-toulouse-vive-inquietude-pour-le-parisien-halaifonua-evacue-en-urgence-a-l-hopital-20261220",
+  "vu": "2026-12-20T00:43:14+00:00"
+ },
  "https://www.lefigaro.fr/sports/rugby/top-14/top-14-la-rochelle-tombe-de-haut-a-domicile-face-a-castres-le-racing-92-stoppe-la-serie-de-vannes-bayonne-etrille-l-usap-20261219": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -27592,10 +27616,12 @@
   "vu": "2026-12-19T05:31:43+00:00"
  },
  "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot"
+  ],
   "media": "lemonde",
   "publie": "2026-12-19T20:05:37+00:00",
-  "titre": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
+  "titre": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Nétanyahou contre le gouvernement Eisenkot",
   "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
   "vu": "2026-12-19T20:29:32+00:00"
  },
@@ -27856,10 +27882,12 @@
   "vu": "2026-12-19T07:43:58+00:00"
  },
  "https://www.lemonde.fr/livres/article/2026/12/19/rencontre-avec-nadja-creatrice-du-mythique-album-chien-bleu-est-ce-qu-on-n-en-a-pas-assez-de-l-affrontement-permanent_6823442_3260.html": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Rencontre avec Nadja, créatrice du mythique album « Chien bleu » : « Est-ce qu’on n’en a pas assez, de l’affrontement permanent ? »"
+  ],
   "media": "lemonde",
-  "publie": "2026-12-19T18:00:08+00:00",
-  "titre": "Rencontre avec Nadja, créatrice du mythique album « Chien bleu » : « Est-ce qu’on n’en a pas assez, de l’affrontement permanent ? »",
+  "publie": "2026-12-19T18:00:07+00:00",
+  "titre": "Rencontre avec Nadja, créatrice du mythique livre « Chien bleu » : « Est-ce qu’on n’en a pas assez, de l’affrontement permanent ? »",
   "url": "https://www.lemonde.fr/livres/article/2026/12/19/rencontre-avec-nadja-creatrice-du-mythique-album-chien-bleu-est-ce-qu-on-n-en-a-pas-assez-de-l-affrontement-permanent_6823442_3260.html",
   "vu": "2026-12-19T22:30:06+00:00"
  },
@@ -47925,6 +47953,14 @@
   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-ha%C3%AFti-des-employ%C3%A9s-de-m%C3%A9decins-sans-fronti%C3%A8res-bloqu%C3%A9s-dans-la-commune-de-carrefour-th%C3%A9%C3%A2tre-de-violents-affrontements",
   "vu": "2026-12-19T21:57:38+00:00"
  },
+ "https://www.rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-caroline-wren-figure-maga-li%C3%A9e-aux-manifestations-qui-ont-pr%C3%A9c%C3%A9d%C3%A9-l-attaque-du-capitole-rejoint-la-maison-blanche": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-20T00:00:05+00:00",
+  "titre": "États-Unis: Caroline Wren, figure MAGA liée aux manifestations qui ont précédé l'attaque du Capitole, rejoint la Maison Blanche",
+  "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-caroline-wren-figure-maga-li%C3%A9e-aux-manifestations-qui-ont-pr%C3%A9c%C3%A9d%C3%A9-l-attaque-du-capitole-rejoint-la-maison-blanche",
+  "vu": "2026-12-20T00:43:14+00:00"
+ },
  "https://www.rfi.fr/fr/asie-pacifique/20261216-inde-entre-s%C3%A9cheresse-et-pertes-agricoles-vague-de-suicides-chez-les-agriculteurs-du-maharashtra": {
   "anciens_titres": [],
   "media": "rfi",
@@ -48249,6 +48285,14 @@
   "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
   "vu": "2026-12-19T15:59:43+00:00"
  },
+ "https://www.rfi.fr/fr/europe/20261219-ukraine-soup%C3%A7onn%C3%A9e-de-braconnage-une-influenceuse-chasse-fran%C3%A7aise-vis%C3%A9e-par-une-enqu%C3%AAte": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-19T22:26:45+00:00",
+  "titre": "Ukraine: soupçonnée de braconnage, une influenceuse chasse française visée par une enquête après la mort d'un cerf",
+  "url": "https://www.rfi.fr/fr/europe/20261219-ukraine-soup%C3%A7onn%C3%A9e-de-braconnage-une-influenceuse-chasse-fran%C3%A7aise-vis%C3%A9e-par-une-enqu%C3%AAte",
+  "vu": "2026-12-20T00:43:14+00:00"
+ },
  "https://www.rfi.fr/fr/europe/20261219-vols-habit%C3%A9s-dans-l-espace-derri%C3%A8re-l-ambition-de-l-europe-quelques-projets-concrets": {
   "anciens_titres": [],
   "media": "rfi",
@@ -48558,6 +48602,14 @@
   "titre": "Irak: une localité tenue par une milice pro-Iran retourne sous le giron gouvernemental",
   "url": "https://www.rfi.fr/fr/moyen-orient/20261219-irak-une-localit%C3%A9-tenue-par-une-milice-pro-iran-retourne-sous-le-giron-gouvernemental",
   "vu": "2026-12-19T06:43:23+00:00"
+ },
+ "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-20T00:03:42+00:00",
+  "titre": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
+  "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
+  "vu": "2026-12-20T00:43:14+00:00"
  },
  "https://www.rfi.fr/fr/musique/20261218-le-chanteur-et-compositeur-fran%C3%A7ais-william-sheller-est-mort-%C3%A0-l-%C3%A2ge-de-80-ans": {
   "anciens_titres": [],

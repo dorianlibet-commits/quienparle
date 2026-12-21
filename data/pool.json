@@ -1581,14 +1581,6 @@
   "url": "https://www.20minutes.fr/monde/chine/4271199-20261220-chine-trois-cas-coronavirus-mers-dont-mortel-detectes",
   "vu": "2026-12-20T22:41:44+00:00"
  },
- "https://www.20minutes.fr/monde/etats-unis/4270581-20261217-etats-unis-plus-200-millions-dollars-puces-nvidia-volees-retrouvees-californie": {
-  "anciens_titres": [],
-  "media": "20minutes",
-  "publie": "2026-12-17T01:33:16+00:00",
-  "titre": "Etats-Unis : Plus de 200 millions de dollars de puces Nvidia volées retrouvées en Californie",
-  "url": "https://www.20minutes.fr/monde/etats-unis/4270581-20261217-etats-unis-plus-200-millions-dollars-puces-nvidia-volees-retrouvees-californie",
-  "vu": "2026-12-17T01:52:08+00:00"
- },
  "https://www.20minutes.fr/monde/etats-unis/4270589-20261217-affaire-epstein-donald-trump-met-veto-loi-transparence-dossier": {
   "anciens_titres": [],
   "media": "20minutes",
@@ -12788,6 +12780,14 @@
   "url": "https://www.cnews.fr/sport/2026-12-20/boxe-deux-combattants-se-mettent-ko-en-meme-temps-video-1975950",
   "vu": "2026-12-20T16:51:19+00:00"
  },
+ "https://www.cnews.fr/sport/2026-12-20/boxe-le-terrible-ko-encaisse-par-tony-yoka-contre-lamericain-jarrell-miller-video": {
+  "anciens_titres": [],
+  "media": "cnews",
+  "publie": "2026-12-20T22:47:50+00:00",
+  "titre": "Boxe : le terrible KO encaissé par Tony Yoka contre l'Américain Jarrell Miller (vidéo)",
+  "url": "https://www.cnews.fr/sport/2026-12-20/boxe-le-terrible-ko-encaisse-par-tony-yoka-contre-lamericain-jarrell-miller-video",
+  "vu": "2026-12-21T02:31:21+00:00"
+ },
  "https://www.cnews.fr/sport/2026-12-20/coupe-de-france-le-psg-laisse-lintegralite-de-la-recette-milizac-1975875": {
   "anciens_titres": [],
   "media": "cnews",
@@ -14782,6 +14782,14 @@
   "titre": "Marie-Cécile Zinsou : quand les arbres d'Afrique nous racontent le monde",
   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-marie-c%C3%A9cile-zinsou-quand-les-arbres-d-afrique-nous-racontent-le-monde",
   "vu": "2026-12-20T22:41:44+00:00"
+ },
+ "https://www.france24.com/fr/vid%C3%A9o/20261220-pr%C3%A9sidentielle-2027-nos-invit%C3%A9s-nous-livrent-leurs-pronostics": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-20T23:21:27+00:00",
+  "titre": "Présidentielle 2027 : nos invités nous livrent leurs pronostics",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-pr%C3%A9sidentielle-2027-nos-invit%C3%A9s-nous-livrent-leurs-pronostics",
+  "vu": "2026-12-21T02:31:21+00:00"
  },
  "https://www.france24.com/fr/vid%C3%A9o/20261220-rd-congo-pr%C3%A8s-de-7-000-morts-d-ebola-le-patron-de-l-oms-sur-place": {
   "anciens_titres": [],
@@ -22127,14 +22135,6 @@
   "url": "https://www.lefigaro.fr/international/belgique-deux-detenus-dont-un-francais-s-evadent-en-sciant-les-barreaux-de-leur-cellule-20261218",
   "vu": "2026-12-18T12:45:51+00:00"
  },
- "https://www.lefigaro.fr/international/bresil-les-recherches-de-15-disparus-dans-le-naufrage-d-un-bateau-de-peche-suspendues-20261217": {
-  "anciens_titres": [],
-  "media": "lefigaro",
-  "publie": "2026-12-17T00:22:33+00:00",
-  "titre": "Brésil : les recherches de 15 disparus dans le naufrage d’un bateau de pêche suspendues",
-  "url": "https://www.lefigaro.fr/international/bresil-les-recherches-de-15-disparus-dans-le-naufrage-d-un-bateau-de-peche-suspendues-20261217",
-  "vu": "2026-12-17T01:52:08+00:00"
- },
  "https://www.lefigaro.fr/international/ces-parasites-l-ont-bien-merite-luigi-mangione-ce-bourgeois-diplome-auteur-d-un-manifeste-rageur-contre-le-systeme-de-sante-americain-20241211": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -22752,14 +22752,6 @@
   "url": "https://www.lefigaro.fr/politique/debat-sur-le-cout-de-l-immigration-a-l-assemblee-le-depute-centriste-ludovic-mendes-demissionne-de-son-poste-de-rapporteur-20261218",
   "vu": "2026-12-18T14:42:16+00:00"
  },
- "https://www.lefigaro.fr/politique/decision-de-la-cour-de-cassation-sur-le-pen-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-20261217": {
-  "anciens_titres": [],
-  "media": "lefigaro",
-  "publie": "2026-12-17T01:19:49+00:00",
-  "titre": "Décision de la Cour de cassation sur Le Pen : Mélenchon se dit «très surpris» par le calendrier judiciaire",
-  "url": "https://www.lefigaro.fr/politique/decision-de-la-cour-de-cassation-sur-le-pen-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-20261217",
-  "vu": "2026-12-17T01:52:08+00:00"
- },
  "https://www.lefigaro.fr/politique/emmanuel-macron-doit-il-accueillir-hamza-la-douane-en-stage-a-l-elysee-20261218": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -22867,14 +22859,6 @@
   "titre": "Climat : les scientifiques redoutent un nouveau blanchissement massif des coraux d’ici à mai 2027, El Niño dans le viseur",
   "url": "https://www.lefigaro.fr/sciences/climat-les-scientifiques-redoutent-un-nouveau-blanchissement-massif-des-coraux-d-ici-a-mai-2027-el-nino-dans-le-viseur-20261217",
   "vu": "2026-12-17T06:50:53+00:00"
- },
- "https://www.lefigaro.fr/sciences/l-annee-2026-devrait-etre-l-annee-la-plus-chaude-jamais-enregistree-au-royaume-uni-20261217": {
-  "anciens_titres": [],
-  "media": "lefigaro",
-  "publie": "2026-12-17T00:31:26+00:00",
-  "titre": "L'année 2026 devrait être l’année la plus chaude jamais enregistrée au Royaume-Uni",
-  "url": "https://www.lefigaro.fr/sciences/l-annee-2026-devrait-etre-l-annee-la-plus-chaude-jamais-enregistree-au-royaume-uni-20261217",
-  "vu": "2026-12-17T01:52:08+00:00"
  },
  "https://www.lefigaro.fr/sciences/nitrates-dans-l-eau-potable-la-france-condamnee-par-la-justice-europeenne-20261217": {
   "anciens_titres": [],
@@ -25892,14 +25876,6 @@
   "url": "https://www.lemonde.fr/societe/article/2026/12/17/gerald-darmanin-veut-modifier-les-textes-de-l-ecole-nationale-de-la-magistrature-pour-y-installer-son-directeur-de-cabinet-adjoint_6822555_3224.html",
   "vu": "2026-12-17T14:44:17+00:00"
  },
- "https://www.lemonde.fr/societe/article/2026/12/17/la-lourde-charge-du-parquet-national-financier-contre-vincent-bollore-juge-pour-corruption-au-togo_6822358_3224.html": {
-  "anciens_titres": [],
-  "media": "lemonde",
-  "publie": "2026-12-17T01:04:44+00:00",
-  "titre": "Contre Vincent Bolloré, jugé pour corruption au Togo, la lourde charge du Parquet national financier",
-  "url": "https://www.lemonde.fr/societe/article/2026/12/17/la-lourde-charge-du-parquet-national-financier-contre-vincent-bollore-juge-pour-corruption-au-togo_6822358_3224.html",
-  "vu": "2026-12-17T01:52:08+00:00"
- },
  "https://www.lemonde.fr/societe/article/2026/12/17/le-conseil-constitutionnel-valide-la-loi-pour-une-presomption-de-legitime-defense-pour-les-forces-de-l-ordre-avec-des-reserves-minimes_6822611_3224.html": {
   "anciens_titres": [],
   "media": "lemonde",
@@ -26123,6 +26099,14 @@
   "titre": "Dans le Morbihan, les tensions persistent après le placement d’un enfant de la communauté des gens du voyage",
   "url": "https://www.lemonde.fr/societe/article/2026/12/21/dans-le-morbihan-les-tensions-persistent-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_6823810_3224.html",
   "vu": "2026-12-21T01:13:36+00:00"
+ },
+ "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-21T02:07:30+00:00",
+  "titre": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
+  "url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
+  "vu": "2026-12-21T02:31:21+00:00"
  },
  "https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-rescapee-de-la-shoah-les-dernieres-informations-sur-la-ceremonie-aux-invalides_6822513_3224.html": {
   "anciens_titres": [
@@ -29926,14 +29910,6 @@
   "titre": "« Personne ne souhaite davantage la paix que le peuple ukrainien » : l’UE affiche son soutien à Zelensky, malmené au G20",
   "url": "https://www.leparisien.fr/international/ukraine/personne-ne-souhaite-davantage-la-paix-que-le-peuple-ukrainien-lue-affiche-son-soutien-a-zelensky-malmene-au-g20-17-12-2026-L7DXGYCRZ5APFID7TU3QJH57AE.php",
   "vu": "2026-12-17T03:36:33+00:00"
- },
- "https://www.leparisien.fr/international/ukraine/premier-rapprochement-tangible-ukraine-et-russie-echangent-des-centaines-de-prisonniers-sous-loeil-des-emissaires-des-etats-unis-17-12-2026-JZW7LEUW55BLPAQZ2I25XL37QE.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "Premier rapprochement tangible, Ukraine et Russie échangent des centaines de prisonniers sous l’œil des émissaires des États-Unis",
-  "url": "https://www.leparisien.fr/international/ukraine/premier-rapprochement-tangible-ukraine-et-russie-echangent-des-centaines-de-prisonniers-sous-loeil-des-emissaires-des-etats-unis-17-12-2026-JZW7LEUW55BLPAQZ2I25XL37QE.php",
-  "vu": "2026-12-17T01:52:08+00:00"
  },
  "https://www.leparisien.fr/international/ukraine/ukraine-une-frappe-russe-endommage-un-batiment-culturel-abritant-lalliance-francaise-a-dnipro-19-12-2026-7JL4WMY6XBF6PGCHWRITS7CAYY.php": {
   "anciens_titres": [],
@@ -42016,14 +41992,6 @@
   "titre": "La playlist soundsystem de Valentine Chédebois",
   "url": "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-dimanche-20-decembre-2026-6002153",
   "vu": "2026-12-20T01:43:16+00:00"
- },
- "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-jeudi-17-decembre-2026-5557458": {
-  "anciens_titres": [],
-  "media": "franceinter",
-  "publie": "2026-12-17T01:03:00+00:00",
-  "titre": "La playlist soundsystem de Djubaka",
-  "url": "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-jeudi-17-decembre-2026-5557458",
-  "vu": "2026-12-17T01:52:08+00:00"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-lundi-21-decembre-2026-6717898": {
   "anciens_titres": [],

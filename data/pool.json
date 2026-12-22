@@ -1597,14 +1597,6 @@
   "url": "https://www.20minutes.fr/monde/ukraine/4271509-20261221-guerre-ukraine-russie-intensifie-transferts-vers-kaliningrad-ombre-plane-explosion-belgrade",
   "vu": "2026-12-21T19:40:58+00:00"
  },
- "https://www.20minutes.fr/paris/4270849-20261218-ile-france-greve-reconduite-jusqu-lundi-ligne": {
-  "anciens_titres": [],
-  "media": "20minutes",
-  "publie": "2026-12-18T04:08:51+00:00",
-  "titre": "Île-de-France : La grève reconduite jusqu’à lundi sur la ligne L",
-  "url": "https://www.20minutes.fr/paris/4270849-20261218-ile-france-greve-reconduite-jusqu-lundi-ligne",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.20minutes.fr/planete/4269930-20261219-france-200-fermes-disparaissent-chaque-semaine": {
   "anciens_titres": [],
   "media": "20minutes",
@@ -1990,14 +1982,6 @@
   "titre": "« Ma piscine préférée n'est pas en France »… Ce nageur allemand veut tester tous les bassins d’Europe",
   "url": "https://www.20minutes.fr/societe/4270743-20261220-piscine-preferee-france-nageur-allemand-veut-tester-tous-bassins-europe",
   "vu": "2026-12-20T07:46:44+00:00"
- },
- "https://www.20minutes.fr/societe/4270812-20261218-fort-plus-cours-comment-ginette-kolinka-marque-generations-eleves": {
-  "anciens_titres": [],
-  "media": "20minutes",
-  "publie": "2026-12-18T04:02:37+00:00",
-  "titre": "« C’était fort plus que dans les cours »… Comment Ginette Kolinka a marqué des générations d’élèves",
-  "url": "https://www.20minutes.fr/societe/4270812-20261218-fort-plus-cours-comment-ginette-kolinka-marque-generations-eleves",
-  "vu": "2026-12-18T04:43:37+00:00"
  },
  "https://www.20minutes.fr/societe/4270855-20261218-manifestations-19-decembre-emmanuel-macron-reunit-conseil-defense-securite": {
   "anciens_titres": [],
@@ -21211,6 +21195,14 @@
   "url": "https://www.lefigaro.fr/secteur/high-tech/impots-comptes-bancaires-pourquoi-l-etat-peine-t-il-a-proteger-les-donnees-des-francais-20261208",
   "vu": "2026-12-21T16:43:37+00:00"
  },
+ "https://www.lefigaro.fr/secteur/high-tech/intelligence-artificielle-le-chinois-moonshot-ai-lance-un-modele-capable-d-utiliser-des-puces-nationales-20261222": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-22T04:23:39+00:00",
+  "titre": "Intelligence artificielle : le chinois Moonshot AI lance un modèle capable d’utiliser des puces nationales",
+  "url": "https://www.lefigaro.fr/secteur/high-tech/intelligence-artificielle-le-chinois-moonshot-ai-lance-un-modele-capable-d-utiliser-des-puces-nationales-20261222",
+  "vu": "2026-12-22T04:47:31+00:00"
+ },
  "https://www.lefigaro.fr/secteur/high-tech/la-poste-belge-ciblee-par-une-cyberattaque-20261220": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -22230,7 +22222,7 @@
  "https://www.lemonde.fr/culture/article/2026/12/21/le-jazz-contemporain-se-reinvente-a-los-angeles-la-musique-est-plus-fraiche-moins-fermee_6824079_3246.html": {
   "anciens_titres": [],
   "media": "lemonde",
-  "publie": "2026-12-21T13:00:08+00:00",
+  "publie": "2026-12-21T13:00:06+00:00",
   "titre": "Le jazz contemporain se réinvente à Los Angeles : « La musique est plus fraîche, moins fermée »",
   "url": "https://www.lemonde.fr/culture/article/2026/12/21/le-jazz-contemporain-se-reinvente-a-los-angeles-la-musique-est-plus-fraiche-moins-fermee_6824079_3246.html",
   "vu": "2026-12-21T13:57:00+00:00"
@@ -22303,14 +22295,6 @@
   "url": "https://www.lemonde.fr/economie/article/2026/12/17/sncf-la-greve-sur-la-ligne-l-en-banlieue-ouest-de-paris-reconduite-jusqu-a-lundi_6822623_3234.html",
   "vu": "2026-12-18T06:51:26+00:00"
  },
- "https://www.lemonde.fr/economie/article/2026/12/18/amazon-lance-la-livraison-de-produits-frais-en-ile-de-france-et-met-fin-a-son-partenariat-avec-monoprix_6822761_3234.html": {
-  "anciens_titres": [],
-  "media": "lemonde",
-  "publie": "2026-12-18T04:39:38+00:00",
-  "titre": "Amazon lance la livraison de produits frais en Ile-de-France et met fin à son partenariat avec Monoprix",
-  "url": "https://www.lemonde.fr/economie/article/2026/12/18/amazon-lance-la-livraison-de-produits-frais-en-ile-de-france-et-met-fin-a-son-partenariat-avec-monoprix_6822761_3234.html",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.lemonde.fr/economie/article/2026/12/18/apres-la-france-patrick-drahi-en-passe-de-quitter-les-etats-unis-en-lachant-les-renes-d-optimum-son-cablo-operateur-lourdement-endette_6822783_3234.html": {
   "anciens_titres": [],
   "media": "lemonde",
@@ -22318,16 +22302,6 @@
   "titre": "Après la France, Patrick Drahi en passe de quitter les Etats-Unis en lâchant les rênes d’Optimum, son câblo-opérateur lourdement endetté",
   "url": "https://www.lemonde.fr/economie/article/2026/12/18/apres-la-france-patrick-drahi-en-passe-de-quitter-les-etats-unis-en-lachant-les-renes-d-optimum-son-cablo-operateur-lourdement-endette_6822783_3234.html",
   "vu": "2026-12-18T08:50:12+00:00"
- },
- "https://www.lemonde.fr/economie/article/2026/12/18/aux-etats-unis-le-marche-immobilier-s-effondre-lourdement-penalise-par-le-cout-eleve-des-credits_6822754_3234.html": {
-  "anciens_titres": [
-   "Aux Etats-Unis, le marché immobilier s’effondre, lourdement pénalisé par le coût élevé des crédits"
-  ],
-  "media": "lemonde",
-  "publie": "2026-12-18T04:30:07+00:00",
-  "titre": "Pourquoi le marché immobilier s’effondre aux Etats-Unis",
-  "url": "https://www.lemonde.fr/economie/article/2026/12/18/aux-etats-unis-le-marche-immobilier-s-effondre-lourdement-penalise-par-le-cout-eleve-des-credits_6822754_3234.html",
-  "vu": "2026-12-18T04:43:37+00:00"
  },
  "https://www.lemonde.fr/economie/article/2026/12/18/engrais-et-soja-les-angles-morts-de-la-souverainete-agricole-francaise_6822772_3234.html": {
   "anciens_titres": [],
@@ -22692,24 +22666,6 @@
   "titre": "Maisons fissurées : « La prévention doit être encouragée, mais elle ne peut devenir une condition d’accès à l’indemnisation »",
   "url": "https://www.lemonde.fr/idees/article/2026/12/21/maisons-fissurees-la-prevention-doit-etre-encouragee-mais-elle-ne-peut-devenir-une-condition-d-acces-a-l-indemnisation_6823978_3232.html",
   "vu": "2026-12-21T13:57:00+00:00"
- },
- "https://www.lemonde.fr/international/article/2026/12/18/affaire-epstein-le-congres-inflige-une-humiliation-a-donald-trump-en-surmontant-son-veto-et-impose-plus-de-transparence_6822758_3210.html": {
-  "anciens_titres": [
-   "Affaire Epstein : le Congrès inflige une humiliation à Donald Trump en surmontant son veto et impose plus de transparence"
-  ],
-  "media": "lemonde",
-  "publie": "2026-12-18T04:30:35+00:00",
-  "titre": "Affaire Epstein : le Congrès inflige une humiliation à Donald Trump en surmontant son veto et en imposant plus de transparence",
-  "url": "https://www.lemonde.fr/international/article/2026/12/18/affaire-epstein-le-congres-inflige-une-humiliation-a-donald-trump-en-surmontant-son-veto-et-impose-plus-de-transparence_6822758_3210.html",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
- "https://www.lemonde.fr/international/article/2026/12/18/attentat-antisemite-de-sydney-un-rate-dans-le-port-d-armes-octroye-a-l-un-des-auteurs-selon-l-enquete_6822690_3210.html": {
-  "anciens_titres": [],
-  "media": "lemonde",
-  "publie": "2026-12-18T02:38:23+00:00",
-  "titre": "Attentat antisémite de Sydney : un raté dans le port d’armes octroyé à l’un des auteurs, selon l’enquête",
-  "url": "https://www.lemonde.fr/international/article/2026/12/18/attentat-antisemite-de-sydney-un-rate-dans-le-port-d-armes-octroye-a-l-un-des-auteurs-selon-l-enquete_6822690_3210.html",
-  "vu": "2026-12-18T04:43:37+00:00"
  },
  "https://www.lemonde.fr/international/article/2026/12/18/au-quebec-le-projet-d-une-troisieme-semaine-de-vacances-par-an-fait-des-vagues_6822688_3210.html": {
   "anciens_titres": [
@@ -23201,6 +23157,22 @@
   "titre": "Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne",
   "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html",
   "vu": "2026-12-22T03:46:34+00:00"
+ },
+ "https://www.lemonde.fr/international/article/2026/12/22/course-a-la-maison-blanche-marco-rubio-laisse-planer-le-doute-sur-sa-candidature-a-l-investiture-republicaine-pour-2028_6824338_3210.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-22T04:31:55+00:00",
+  "titre": "Course à la Maison Blanche : Marco Rubio laisse planer le doute sur sa candidature à l’investiture républicaine pour 2028",
+  "url": "https://www.lemonde.fr/international/article/2026/12/22/course-a-la-maison-blanche-marco-rubio-laisse-planer-le-doute-sur-sa-candidature-a-l-investiture-republicaine-pour-2028_6824338_3210.html",
+  "vu": "2026-12-22T04:47:31+00:00"
+ },
+ "https://www.lemonde.fr/international/article/2026/12/22/le-cheque-education-vante-par-david-lisnard-en-partie-responsable-de-la-segregation-scolaire-en-suede_6824239_3210.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-22T02:30:08+00:00",
+  "titre": "Le « chèque éducation » vanté par David Lisnard, en partie responsable de la ségrégation scolaire en Suède",
+  "url": "https://www.lemonde.fr/international/article/2026/12/22/le-cheque-education-vante-par-david-lisnard-en-partie-responsable-de-la-segregation-scolaire-en-suede_6824239_3210.html",
+  "vu": "2026-12-22T04:47:31+00:00"
  },
  "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html": {
   "anciens_titres": [],
@@ -23777,6 +23749,14 @@
   "url": "https://www.lemonde.fr/planete/article/2026/12/21/tunnel-lyon-turin-une-etude-alerte-sur-l-impact-du-chantier-concernant-les-eaux-souterraines-en-maurienne_6823982_3244.html",
   "vu": "2026-12-21T05:56:52+00:00"
  },
+ "https://www.lemonde.fr/planete/article/2026/12/22/en-indonesie-une-saison-d-incendies-hors-norme-amplifies-par-el-nino-aux-lourdes-consequences-sanitaires_6824306_3244.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-22T04:00:15+00:00",
+  "titre": "En Indonésie, une saison d’incendies hors norme, amplifiés par El Niño, aux lourdes conséquences sanitaires",
+  "url": "https://www.lemonde.fr/planete/article/2026/12/22/en-indonesie-une-saison-d-incendies-hors-norme-amplifies-par-el-nino-aux-lourdes-consequences-sanitaires_6824306_3244.html",
+  "vu": "2026-12-22T04:47:31+00:00"
+ },
  "https://www.lemonde.fr/podcasts/article/2026/12/21/trump-le-debut-de-la-fin-1-7-donald-trump-un-americain-comme-les-autres_6823911_5463015.html": {
   "anciens_titres": [],
   "media": "lemonde",
@@ -23816,16 +23796,6 @@
   "titre": "« Jordan Bardella n’est plus un atout » : l’image du président du RN chute et contamine Marine Le Pen après ses propos antisémites",
   "url": "https://www.lemonde.fr/politique/article/2026/12/18/jordan-bardella-n-est-plus-un-atout-l-image-du-president-du-rn-chute-et-contamine-marine-le-pen-apres-ses-propos-antisemites_6822779_823448.html",
   "vu": "2026-12-18T12:45:51+00:00"
- },
- "https://www.lemonde.fr/politique/article/2026/12/18/le-maire-communiste-de-noisy-le-sec-en-garde-a-vue-pour-apologie-du-terrorisme_6822722_823448.html": {
-  "anciens_titres": [
-   "Le maire communiste de Noisy-le-Sec en garde à vue pour « apologie du terrorisme »"
-  ],
-  "media": "lemonde",
-  "publie": "2026-12-18T04:00:04+00:00",
-  "titre": "Le maire communiste de Noisy-le-Sec a été placé en garde à vue pour « apologie du terrorisme »",
-  "url": "https://www.lemonde.fr/politique/article/2026/12/18/le-maire-communiste-de-noisy-le-sec-en-garde-a-vue-pour-apologie-du-terrorisme_6822722_823448.html",
-  "vu": "2026-12-18T04:43:37+00:00"
  },
  "https://www.lemonde.fr/politique/article/2026/12/18/nouveau-record-historique-pour-la-dette-francaise-qui-frole-120-du-pib_6822784_823448.html": {
   "anciens_titres": [],
@@ -24121,14 +24091,6 @@
   "url": "https://www.lemonde.fr/societe/article/2026/12/18/attentat-de-la-rue-copernic-le-canada-refuse-d-extrader-en-france-hassan-diab-condamne-a-perpetuite-en-2023-on-a-le-coupable-et-on-ne-veut-pas-qu-il-paie-pour-ses-actes_6822871_3224.html",
   "vu": "2026-12-18T19:40:36+00:00"
  },
- "https://www.lemonde.fr/societe/article/2026/12/18/au-proces-bollore-la-defense-plaide-l-absence-d-offre-corruptrice-et-demande-la-relaxe_6822755_3224.html": {
-  "anciens_titres": [],
-  "media": "lemonde",
-  "publie": "2026-12-18T04:30:14+00:00",
-  "titre": "Au procès Bolloré, la défense plaide « l’absence d’offre corruptrice » et demande la relaxe",
-  "url": "https://www.lemonde.fr/societe/article/2026/12/18/au-proces-bollore-la-defense-plaide-l-absence-d-offre-corruptrice-et-demande-la-relaxe_6822755_3224.html",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.lemonde.fr/societe/article/2026/12/18/justin-timberlake-le-chanteur-revele-avoir-ete-agresse-sexuellement-a-l-age-de-3-ans_6822837_3224.html": {
   "anciens_titres": [],
   "media": "lemonde",
@@ -24144,14 +24106,6 @@
   "titre": "L’auteur de l’attentat de la basilique de Nice, qui a fait trois morts, condamné en appel à la perpétuité réelle",
   "url": "https://www.lemonde.fr/societe/article/2026/12/18/l-auteur-de-l-attentat-de-la-basilique-de-nice-qui-a-fait-trois-morts-condamne-en-appel-a-la-perpetuite-reelle_6822885_3224.html",
   "vu": "2026-12-18T21:30:32+00:00"
- },
- "https://www.lemonde.fr/societe/article/2026/12/18/le-conseil-d-etat-contredit-le-tribunal-administratif-de-paris-et-retablit-pour-une-journee-l-interdiction-de-rassemblement-autour-de-seize-lycees-parisiens_6822655_3224.html": {
-  "anciens_titres": [],
-  "media": "lemonde",
-  "publie": "2026-12-17T23:12:42+00:00",
-  "titre": "Le Conseil d’Etat contredit le tribunal administratif de Paris et rétablit, pour une journée, l’interdiction de rassemblement autour de seize lycées parisiens",
-  "url": "https://www.lemonde.fr/societe/article/2026/12/18/le-conseil-d-etat-contredit-le-tribunal-administratif-de-paris-et-retablit-pour-une-journee-l-interdiction-de-rassemblement-autour-de-seize-lycees-parisiens_6822655_3224.html",
-  "vu": "2026-12-18T04:43:37+00:00"
  },
  "https://www.lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html": {
   "anciens_titres": [
@@ -24186,14 +24140,6 @@
   "titre": "Mobilisation étudiante : dans les universités, l’épineuse question des partiels après un semestre perturbé",
   "url": "https://www.lemonde.fr/societe/article/2026/12/18/mobilisation-etudiante-dans-les-universites-l-epineuse-question-des-partiels-apres-un-semestre-perturbe_6822830_3224.html",
   "vu": "2026-12-18T13:48:55+00:00"
- },
- "https://www.lemonde.fr/societe/article/2026/12/18/nous-sommes-devenus-votre-voix-lors-de-l-hommage-a-ginette-kolinka-l-emotion-des-eleves-et-la-gravite-d-emmanuel-macron-contre-cet-odieux-antisemitisme_6822756_3224.html": {
-  "anciens_titres": [],
-  "media": "lemonde",
-  "publie": "2026-12-18T04:30:07+00:00",
-  "titre": "« Nous sommes devenus votre voix » : lors de l’hommage à Ginette Kolinka, l’émotion des élèves et la gravité d’Emmanuel Macron contre « cet odieux antisémitisme »",
-  "url": "https://www.lemonde.fr/societe/article/2026/12/18/nous-sommes-devenus-votre-voix-lors-de-l-hommage-a-ginette-kolinka-l-emotion-des-eleves-et-la-gravite-d-emmanuel-macron-contre-cet-odieux-antisemitisme_6822756_3224.html",
-  "vu": "2026-12-18T04:43:37+00:00"
  },
  "https://www.lemonde.fr/societe/article/2026/12/18/un-endocrinologue-corse-mis-en-examen-pour-agressions-sexuelles-aggravees-sur-des-patientes_6822881_3224.html": {
   "anciens_titres": [],
@@ -24350,6 +24296,22 @@
   "titre": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
   "url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
   "vu": "2026-12-21T02:31:21+00:00"
+ },
+ "https://www.lemonde.fr/societe/article/2026/12/22/grand-age-les-departements-beneficiaires-de-trois-reformes-dont-l-une-sur-le-financement-des-ehpad_6824308_3224.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-22T04:00:24+00:00",
+  "titre": "Grand âge : les départements bénéficiaires de trois réformes, dont l’une sur le financement des Ehpad",
+  "url": "https://www.lemonde.fr/societe/article/2026/12/22/grand-age-les-departements-beneficiaires-de-trois-reformes-dont-l-une-sur-le-financement-des-ehpad_6824308_3224.html",
+  "vu": "2026-12-22T04:47:31+00:00"
+ },
+ "https://www.lemonde.fr/societe/article/2026/12/22/la-nomination-de-laurent-ulrich-comme-cardinal-contestee-par-des-victimes-de-violences-sexuelles-qui-mettent-en-cause-sa-gestion-a-lille_6824206_3224.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-22T01:52:38+00:00",
+  "titre": "La nomination de Laurent Ulrich comme cardinal contestée par des victimes de violences sexuelles qui mettent en cause sa gestion à Lille",
+  "url": "https://www.lemonde.fr/societe/article/2026/12/22/la-nomination-de-laurent-ulrich-comme-cardinal-contestee-par-des-victimes-de-violences-sexuelles-qui-mettent-en-cause-sa-gestion-a-lille_6824206_3224.html",
+  "vu": "2026-12-22T04:47:31+00:00"
  },
  "https://www.lemonde.fr/sport/article/2026/12/18/apres-les-incidents-contre-le-levski-sofia-l-olympique-de-marseille-menace-d-exclusion-des-coupes-d-europe_6822856_3242.html": {
   "anciens_titres": [],
@@ -24882,14 +24844,6 @@
   "url": "https://www.leparisien.fr/culture-loisirs/musique/jai-appris-a-jouer-du-piano-sur-ses-chansons-apres-la-mort-de-william-sheller-lhommage-de-calogero-et-jeanne-cherhal-18-12-2026-AJIKSVI2CBGMHDFGRV6RHFMTC4.php",
   "vu": "2026-12-18T17:32:08+00:00"
  },
- "https://www.leparisien.fr/culture-loisirs/musique/je-netais-quun-gamin-justin-timberlake-revele-avoir-ete-victime-dabus-sexuels-a-lage-de-3-ans-par-un-pasteur-aux-etats-unis-18-12-2026-5DFGV343ZFAVTABMFC6U4YTDUU.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "« Je n’étais qu’un gamin » : Justin Timberlake révèle avoir été victime d’abus sexuels à l’âge de 3 ans, par un pasteur aux États-Unis",
-  "url": "https://www.leparisien.fr/culture-loisirs/musique/je-netais-quun-gamin-justin-timberlake-revele-avoir-ete-victime-dabus-sexuels-a-lage-de-3-ans-par-un-pasteur-aux-etats-unis-18-12-2026-5DFGV343ZFAVTABMFC6U4YTDUU.php",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.leparisien.fr/culture-loisirs/musique/le-chanteur-gims-sera-juge-en-mai-2027-devant-le-tribunal-correctionnel-de-paris-pour-corruption-de-policiers-18-12-2026-QXYF5WBBMVCXZER5NBR3XA5GMI.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -25252,6 +25206,14 @@
   "url": "https://www.leparisien.fr/economie/consommation/carburants-dans-le-val-de-marne-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-samedi-19-decembre-19-12-2026-BR4GBYDVRJHA5NOXKCPMOWZWH4.php",
   "vu": "2026-12-19T04:36:15+00:00"
  },
+ "https://www.leparisien.fr/economie/consommation/carburants-dans-le-val-doise-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-22-decembre-22-12-2026-7KJFCTDX6RB4TMER3NFOAQJQEU.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Carburants dans le Val-d'Oise : où faire le plein d'essence ou de gazole au meilleur prix ce mardi 22 décembre ?",
+  "url": "https://www.leparisien.fr/economie/consommation/carburants-dans-le-val-doise-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-22-decembre-22-12-2026-7KJFCTDX6RB4TMER3NFOAQJQEU.php",
+  "vu": "2026-12-22T04:47:31+00:00"
+ },
  "https://www.leparisien.fr/economie/consommation/carburants-dans-le-val-doise-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-samedi-19-decembre-19-12-2026-DSBJSP4DLVBLDKKQ7SCTPCB6IU.php": {
   "anciens_titres": [
    "Prix des carburants dans le Val-d'Oise : où trouver les stations les moins chères ce samedi 19 décembre ?",
@@ -25322,6 +25284,14 @@
   "url": "https://www.leparisien.fr/economie/consommation/carburants-dans-les-yvelines-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-lundi-21-decembre-21-12-2026-TH64FEYAJJFZFD5KLPSLXEGTDI.php",
   "vu": "2026-12-21T04:56:01+00:00"
  },
+ "https://www.leparisien.fr/economie/consommation/carburants-dans-les-yvelines-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-22-decembre-22-12-2026-VOEKPKG63NDMDALALZNWWEM2NY.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Carburants dans les Yvelines : où faire le plein d'essence ou de gazole au meilleur prix ce mardi 22 décembre ?",
+  "url": "https://www.leparisien.fr/economie/consommation/carburants-dans-les-yvelines-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-22-decembre-22-12-2026-VOEKPKG63NDMDALALZNWWEM2NY.php",
+  "vu": "2026-12-22T04:47:31+00:00"
+ },
  "https://www.leparisien.fr/economie/consommation/carburants-dans-loise-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-dimanche-20-decembre-20-12-2026-KLIT5MS6PVBE3ETFJSDUNFPNAY.php": {
   "anciens_titres": [
    "Carburants dans l'Oise : où faire le plein d'essence ou de gazole au meilleur prix ce dimanche 20 décembre ?",
@@ -25346,6 +25316,14 @@
   "url": "https://www.leparisien.fr/economie/consommation/carburants-dans-loise-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-lundi-21-decembre-21-12-2026-OBTNQWELKJFYLE26LOPHZTLV6E.php",
   "vu": "2026-12-21T04:56:01+00:00"
  },
+ "https://www.leparisien.fr/economie/consommation/carburants-dans-loise-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-22-decembre-22-12-2026-F5SPGLGV5JGRPEGVAF6ZGJMC5A.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Carburants dans l'Oise : où faire le plein d'essence ou de gazole au meilleur prix ce mardi 22 décembre ?",
+  "url": "https://www.leparisien.fr/economie/consommation/carburants-dans-loise-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-22-decembre-22-12-2026-F5SPGLGV5JGRPEGVAF6ZGJMC5A.php",
+  "vu": "2026-12-22T04:47:31+00:00"
+ },
  "https://www.leparisien.fr/economie/consommation/carburants-dans-paris-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-dimanche-20-decembre-20-12-2026-V6VKTXCQABEY5LQ4MB3JKMAOVM.php": {
   "anciens_titres": [
    "Carburants dans Paris : où faire le plein d'essence ou de gazole au meilleur prix ce dimanche 20 décembre ?",
@@ -25358,16 +25336,21 @@
   "url": "https://www.leparisien.fr/economie/consommation/carburants-dans-paris-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-dimanche-20-decembre-20-12-2026-V6VKTXCQABEY5LQ4MB3JKMAOVM.php",
   "vu": "2026-12-20T04:36:43+00:00"
  },
- "https://www.leparisien.fr/economie/consommation/carburants-dans-paris-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-vendredi-18-decembre-18-12-2026-NXIORWTLNRCLJJFBC7QPFTJ7HM.php": {
-  "anciens_titres": [
-   "Carburants dans Paris : où faire le plein d'essence ou de gazole au meilleur prix ce vendredi 18 décembre ?",
-   "Prix des carburants dans Paris : où trouver les stations les moins chères ce vendredi 18 décembre ?"
-  ],
+ "https://www.leparisien.fr/economie/consommation/carburants-dans-paris-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-22-decembre-22-12-2026-BRRSMLMQZRHONB2EJZTY7K4LVA.php": {
+  "anciens_titres": [],
   "media": "leparisien",
   "publie": null,
-  "titre": "Carburants dans Paris : où faire le plein d'essence ou de gazole au meilleur prix ce vendredi 18 décembre ?",
-  "url": "https://www.leparisien.fr/economie/consommation/carburants-dans-paris-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-vendredi-18-decembre-18-12-2026-NXIORWTLNRCLJJFBC7QPFTJ7HM.php",
-  "vu": "2026-12-18T04:43:37+00:00"
+  "titre": "Carburants dans Paris : où faire le plein d'essence ou de gazole au meilleur prix ce mardi 22 décembre ?",
+  "url": "https://www.leparisien.fr/economie/consommation/carburants-dans-paris-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-22-decembre-22-12-2026-BRRSMLMQZRHONB2EJZTY7K4LVA.php",
+  "vu": "2026-12-22T04:47:31+00:00"
+ },
+ "https://www.leparisien.fr/economie/consommation/carburants-en-essonne-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-22-decembre-22-12-2026-TQN2V3KFLVCCBAIMV7LQRSB7NE.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Carburants en Essonne : où faire le plein d'essence ou de gazole au meilleur prix ce mardi 22 décembre ?",
+  "url": "https://www.leparisien.fr/economie/consommation/carburants-en-essonne-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-22-decembre-22-12-2026-TQN2V3KFLVCCBAIMV7LQRSB7NE.php",
+  "vu": "2026-12-22T04:47:31+00:00"
  },
  "https://www.leparisien.fr/economie/consommation/carburants-en-essonne-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-samedi-19-decembre-19-12-2026-ID7VH2I3ZNAR5DLXW2ZXMWJHJ4.php": {
   "anciens_titres": [
@@ -25522,16 +25505,13 @@
   "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-le-val-de-marne-ou-trouver-les-stations-les-moins-cheres-ce-dimanche-20-decembre-20-12-2026-RPPPZS5U4RCPNEDMEXMPR6ISX4.php",
   "vu": "2026-12-20T04:36:43+00:00"
  },
- "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-le-val-de-marne-voici-les-stations-les-moins-cheres-ce-vendredi-18-decembre-18-12-2026-6G3SSBKI7RCGXAF5INOGG75FYE.php": {
-  "anciens_titres": [
-   "Prix des carburants dans le Val-de-Marne : voici les stations les moins chères ce vendredi 18 décembre",
-   "Prix des carburants dans le Val-de-Marne : où trouver les stations les moins chères ce vendredi 18 décembre ?"
-  ],
+ "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-le-val-de-marne-voici-les-stations-les-moins-cheres-ce-mardi-22-decembre-22-12-2026-R2OFJI44WFC2VOVM7WFXB4NRKY.php": {
+  "anciens_titres": [],
   "media": "leparisien",
   "publie": null,
-  "titre": "Prix des carburants dans le Val-de-Marne : voici les stations les moins chères ce vendredi 18 décembre",
-  "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-le-val-de-marne-voici-les-stations-les-moins-cheres-ce-vendredi-18-decembre-18-12-2026-6G3SSBKI7RCGXAF5INOGG75FYE.php",
-  "vu": "2026-12-18T04:43:37+00:00"
+  "titre": "Prix des carburants dans le Val-de-Marne : voici les stations les moins chères ce mardi 22 décembre",
+  "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-le-val-de-marne-voici-les-stations-les-moins-cheres-ce-mardi-22-decembre-22-12-2026-R2OFJI44WFC2VOVM7WFXB4NRKY.php",
+  "vu": "2026-12-22T04:47:31+00:00"
  },
  "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-le-val-doise-ou-trouver-les-stations-les-moins-cheres-ce-dimanche-20-decembre-20-12-2026-AFEWJW3SL5HENIOJI5NU74I47U.php": {
   "anciens_titres": [
@@ -25555,17 +25535,13 @@
   "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-le-val-doise-voici-les-stations-les-moins-cheres-ce-lundi-21-decembre-21-12-2026-BWAZAHGVKNAIJCNHUNCPE7GB4M.php",
   "vu": "2026-12-21T04:56:01+00:00"
  },
- "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-les-hauts-de-seine-ou-trouver-les-stations-les-moins-cheres-ce-vendredi-18-decembre-18-12-2026-X2XENRDLUZFAVDM7DUOR2WGVYE.php": {
-  "anciens_titres": [
-   "Prix des carburants dans les Hauts-de-Seine : où trouver les stations les moins chères ce vendredi 18 décembre ?",
-   "Carburants dans les Hauts-de-Seine : où faire le plein d'essence ou de gazole au meilleur prix ce vendredi 18 décembre ?",
-   "Prix des carburants dans les Hauts-de-Seine : voici les stations les moins chères ce vendredi 18 décembre"
-  ],
+ "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-les-hauts-de-seine-ou-trouver-les-stations-les-moins-cheres-ce-mardi-22-decembre-22-12-2026-N3NYUJYOSNEEDKKCYGLKLPYWGY.php": {
+  "anciens_titres": [],
   "media": "leparisien",
   "publie": null,
-  "titre": "Prix des carburants dans les Hauts-de-Seine : voici les stations les moins chères ce vendredi 18 décembre",
-  "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-les-hauts-de-seine-ou-trouver-les-stations-les-moins-cheres-ce-vendredi-18-decembre-18-12-2026-X2XENRDLUZFAVDM7DUOR2WGVYE.php",
-  "vu": "2026-12-18T04:43:37+00:00"
+  "titre": "Prix des carburants dans les Hauts-de-Seine : où trouver les stations les moins chères ce mardi 22 décembre ?",
+  "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-les-hauts-de-seine-ou-trouver-les-stations-les-moins-cheres-ce-mardi-22-decembre-22-12-2026-N3NYUJYOSNEEDKKCYGLKLPYWGY.php",
+  "vu": "2026-12-22T04:47:31+00:00"
  },
  "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-les-hauts-de-seine-voici-les-stations-les-moins-cheres-ce-dimanche-20-decembre-20-12-2026-ERTTDW6MXRELDF4VHT66GJL3II.php": {
   "anciens_titres": [
@@ -25590,18 +25566,6 @@
   "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-les-yvelines-ou-trouver-les-stations-les-moins-cheres-ce-samedi-19-decembre-19-12-2026-P45HNPWHAREM5PUGC5SBL2CXBU.php",
   "vu": "2026-12-19T04:36:15+00:00"
  },
- "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-les-yvelines-ou-trouver-les-stations-les-moins-cheres-ce-vendredi-18-decembre-18-12-2026-HLT5SV54IFHSFPJO7RIHEZ7TDA.php": {
-  "anciens_titres": [
-   "Prix des carburants dans les Yvelines : où trouver les stations les moins chères ce vendredi 18 décembre ?",
-   "Carburants dans les Yvelines : où faire le plein d'essence ou de gazole au meilleur prix ce vendredi 18 décembre ?",
-   "Prix des carburants dans les Yvelines : voici les stations les moins chères ce vendredi 18 décembre"
-  ],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "Carburants dans les Yvelines : où faire le plein d'essence ou de gazole au meilleur prix ce vendredi 18 décembre ?",
-  "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-les-yvelines-ou-trouver-les-stations-les-moins-cheres-ce-vendredi-18-decembre-18-12-2026-HLT5SV54IFHSFPJO7RIHEZ7TDA.php",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-loise-ou-trouver-les-stations-les-moins-cheres-ce-samedi-19-decembre-19-12-2026-EEE52AJESNBR5AI2BOAYFN5OGU.php": {
   "anciens_titres": [
    "Prix des carburants dans l'Oise : où trouver les stations les moins chères ce samedi 19 décembre ?"
@@ -25611,17 +25575,6 @@
   "titre": "Prix des carburants dans l'Oise : voici les stations les moins chères ce samedi 19 décembre",
   "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-loise-ou-trouver-les-stations-les-moins-cheres-ce-samedi-19-decembre-19-12-2026-EEE52AJESNBR5AI2BOAYFN5OGU.php",
   "vu": "2026-12-19T04:36:15+00:00"
- },
- "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-loise-voici-les-stations-les-moins-cheres-ce-vendredi-18-decembre-18-12-2026-U4QEOHG23FGTPJMGQNT5IO7CI4.php": {
-  "anciens_titres": [
-   "Prix des carburants dans l'Oise : voici les stations les moins chères ce vendredi 18 décembre",
-   "Prix des carburants dans l'Oise : où trouver les stations les moins chères ce vendredi 18 décembre ?"
-  ],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "Carburants dans l'Oise : où faire le plein d'essence ou de gazole au meilleur prix ce vendredi 18 décembre ?",
-  "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-loise-voici-les-stations-les-moins-cheres-ce-vendredi-18-decembre-18-12-2026-U4QEOHG23FGTPJMGQNT5IO7CI4.php",
-  "vu": "2026-12-18T04:43:37+00:00"
  },
  "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-paris-ou-trouver-les-stations-les-moins-cheres-ce-lundi-21-decembre-21-12-2026-DECZBYUSDNBXFEIGP4LG62SC3I.php": {
   "anciens_titres": [
@@ -25670,29 +25623,6 @@
   "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-essonne-voici-les-stations-les-moins-cheres-ce-dimanche-20-decembre-20-12-2026-RRK3FCQO6ZARDN3NEWH5G6ZWTI.php",
   "vu": "2026-12-20T05:31:07+00:00"
  },
- "https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-essonne-voici-les-stations-les-moins-cheres-ce-vendredi-18-decembre-18-12-2026-DQYK473CWJG37HZKB7D4YE7E4E.php": {
-  "anciens_titres": [
-   "Prix des carburants en Essonne : voici les stations les moins chères ce vendredi 18 décembre",
-   "Carburants en Essonne : où faire le plein d'essence ou de gazole au meilleur prix ce vendredi 18 décembre ?"
-  ],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "Prix des carburants en Essonne : voici les stations les moins chères ce vendredi 18 décembre",
-  "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-essonne-voici-les-stations-les-moins-cheres-ce-vendredi-18-decembre-18-12-2026-DQYK473CWJG37HZKB7D4YE7E4E.php",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
- "https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-seine-et-marne-ou-trouver-les-stations-les-moins-cheres-ce-vendredi-18-decembre-18-12-2026-OAIFOXGXT5CYJJFEVRJNBLTKN4.php": {
-  "anciens_titres": [
-   "Prix des carburants en Seine-et-Marne : où trouver les stations les moins chères ce vendredi 18 décembre ?",
-   "Carburants en Seine-et-Marne : où faire le plein d'essence ou de gazole au meilleur prix ce vendredi 18 décembre ?",
-   "Prix des carburants en Seine-et-Marne : voici les stations les moins chères ce vendredi 18 décembre"
-  ],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "Prix des carburants en Seine-et-Marne : où trouver les stations les moins chères ce vendredi 18 décembre ?",
-  "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-seine-et-marne-ou-trouver-les-stations-les-moins-cheres-ce-vendredi-18-decembre-18-12-2026-OAIFOXGXT5CYJJFEVRJNBLTKN4.php",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-seine-et-marne-voici-les-stations-les-moins-cheres-ce-lundi-21-decembre-21-12-2026-LTX7PLKNRNFZFOCHZ56GY7M22U.php": {
   "anciens_titres": [
    "Prix des carburants en Seine-et-Marne : voici les stations les moins chères ce lundi 21 décembre",
@@ -25703,6 +25633,22 @@
   "titre": "Carburants en Seine-et-Marne : où faire le plein d'essence ou de gazole au meilleur prix ce lundi 21 décembre ?",
   "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-seine-et-marne-voici-les-stations-les-moins-cheres-ce-lundi-21-decembre-21-12-2026-LTX7PLKNRNFZFOCHZ56GY7M22U.php",
   "vu": "2026-12-21T04:56:01+00:00"
+ },
+ "https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-seine-et-marne-voici-les-stations-les-moins-cheres-ce-mardi-22-decembre-22-12-2026-GF764KNYP5CPDGL7QXMMFOREIY.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Prix des carburants en Seine-et-Marne : voici les stations les moins chères ce mardi 22 décembre",
+  "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-seine-et-marne-voici-les-stations-les-moins-cheres-ce-mardi-22-decembre-22-12-2026-GF764KNYP5CPDGL7QXMMFOREIY.php",
+  "vu": "2026-12-22T04:47:31+00:00"
+ },
+ "https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-seine-saint-denis-ou-trouver-les-stations-les-moins-cheres-ce-mardi-22-decembre-22-12-2026-65TBQUDBP5HSJIRM7DFOICMHB4.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Prix des carburants en Seine-Saint-Denis : où trouver les stations les moins chères ce mardi 22 décembre ?",
+  "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-seine-saint-denis-ou-trouver-les-stations-les-moins-cheres-ce-mardi-22-decembre-22-12-2026-65TBQUDBP5HSJIRM7DFOICMHB4.php",
+  "vu": "2026-12-22T04:47:31+00:00"
  },
  "https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-seine-saint-denis-ou-trouver-les-stations-les-moins-cheres-ce-vendredi-18-decembre-18-12-2026-VM4C6NRU5NBRFLRNITZH7JFZPQ.php": {
   "anciens_titres": [
@@ -26214,14 +26160,6 @@
   "url": "https://www.leparisien.fr/environnement/climat/plus-dun-quart-des-francais-minimise-la-menace-climatique-et-ses-consequences-selon-une-etude-18-12-2026-YTO22NGSVZDXBKNQ4LB3UNIS5E.php",
   "vu": "2026-12-18T05:39:22+00:00"
  },
- "https://www.leparisien.fr/environnement/un-mammifere-plutot-mignon-avec-de-longues-moustaches-une-nouvelle-espece-de-musaraigne-decouverte-aux-etats-unis-18-12-2026-Y5OXZH3APZC7VFE7OKI4FE4LKI.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "« Un mammifère plutôt mignon avec de longues moustaches » : une nouvelle espèce de musaraigne découverte aux États-Unis",
-  "url": "https://www.leparisien.fr/environnement/un-mammifere-plutot-mignon-avec-de-longues-moustaches-une-nouvelle-espece-de-musaraigne-decouverte-aux-etats-unis-18-12-2026-Y5OXZH3APZC7VFE7OKI4FE4LKI.php",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.leparisien.fr/essonne-91/accusations-de-racisme-au-sein-de-la-majorite-a-etampes-le-maire-lache-par-son-1er-adjoint-en-plein-conseil-municipal-18-12-2026-AJE37JHTQFB7XESJP2NLOP232Y.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -26641,6 +26579,14 @@
   "titre": "« J’ai encore beaucoup d’amour à diffuser » : à Alençon, la victime percutée par les chauffards en fuite va mieux et le fait savoir",
   "url": "https://www.leparisien.fr/faits-divers/jai-encore-beaucoup-damour-a-diffuser-a-alencon-la-victime-percutee-par-les-chauffards-en-fuite-va-mieux-et-le-fait-savoir-18-12-2026-6RCX3VIDM5BLJM6LKQXEQS6LRY.php",
   "vu": "2026-12-18T18:40:40+00:00"
+ },
+ "https://www.leparisien.fr/faits-divers/la-banque-en-ligne-sumeria-annonce-avoir-ete-victime-dune-cyberattaque-des-donnees-personnelles-de-300-clients-volees-22-12-2026-JFJDPLKKQBCMRGHVZFSOQLGH4Y.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "La banque en ligne Sumeria annonce avoir été victime d’une cyberattaque, des données personnelles de 300 clients volées",
+  "url": "https://www.leparisien.fr/faits-divers/la-banque-en-ligne-sumeria-annonce-avoir-ete-victime-dune-cyberattaque-des-donnees-personnelles-de-300-clients-volees-22-12-2026-JFJDPLKKQBCMRGHVZFSOQLGH4Y.php",
+  "vu": "2026-12-22T04:47:31+00:00"
  },
  "https://www.leparisien.fr/faits-divers/la-cyberattaque-avait-concerne-une-centaine-de-millions-deuros-neuf-jeunes-adultes-mis-en-examen-dans-laffaire-credit-mutuel-arkea-21-12-2026-TDWAFBQB2RDN3D3W3CFVWBNVV4.php": {
   "anciens_titres": [],
@@ -27284,14 +27230,6 @@
   "url": "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/manifestation-du-samedi-19-decembre-a-paris-une-quinzaine-de-stations-de-metro-et-rer-fermees-dans-la-capitale-le-rer-a-en-partie-coupe-18-12-2026-K446PWH7FFGAHHTAXRKW7E74IQ.php",
   "vu": "2026-12-18T18:40:40+00:00"
  },
- "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/on-ne-peut-jamais-faire-confiance-aux-horaires-galere-sur-la-ligne-l-pour-les-usagers-prives-de-la13-18-12-2026-FGTF7VXZANB3ZFKJWBZNDN3PGM.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "« On ne peut jamais faire confiance aux horaires » : galère sur la ligne L pour les usagers privés de l’A13",
-  "url": "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/on-ne-peut-jamais-faire-confiance-aux-horaires-galere-sur-la-ligne-l-pour-les-usagers-prives-de-la13-18-12-2026-FGTF7VXZANB3ZFKJWBZNDN3PGM.php",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/paris-pourquoi-une-centaine-de-stations-de-velos-velib-est-fermee-ce-week-end-18-12-2026-LQIOB2W5EVEVLKOZ4AHC2ACTAY.php": {
   "anciens_titres": [
    "Paris : pourquoi une centaine de stations de vélos Vélib est fermée ce week-end"
@@ -27406,6 +27344,14 @@
   "url": "https://www.leparisien.fr/international/espagne/espagne-la-droite-et-lextreme-droite-signent-un-accord-pour-diriger-le-parlement-les-negociations-gouvernementales-se-poursuivent-21-12-2026-FDB3Z3AMFVH2TJ2XWZ6QN3JM6M.php",
   "vu": "2026-12-21T17:38:03+00:00"
  },
+ "https://www.leparisien.fr/international/etats-unis/elon-musk-a-commence-a-offrir-deux-actions-de-spacex-a-chaque-enfant-des-etats-unis-en-les-versant-sur-les-comptes-trump-22-12-2026-DSP3BVVAL5BLLFL6RZY3ZBFFZE.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Elon Musk a commencé à offrir deux actions de SpaceX à chaque enfant des États-Unis, en les versant sur les « comptes Trump »",
+  "url": "https://www.leparisien.fr/international/etats-unis/elon-musk-a-commence-a-offrir-deux-actions-de-spacex-a-chaque-enfant-des-etats-unis-en-les-versant-sur-les-comptes-trump-22-12-2026-DSP3BVVAL5BLLFL6RZY3ZBFFZE.php",
+  "vu": "2026-12-22T04:47:31+00:00"
+ },
  "https://www.leparisien.fr/international/etats-unis/etats-unis-deja-condamne-a-la-prison-a-vie-lauteur-de-la-tuerie-raciste-de-buffalo-risque-desormais-la-peine-de-mort-21-12-2026-TN4Y6QGOUVC7FM4WHRVLX3R5AU.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -27429,14 +27375,6 @@
   "titre": "« Les exécutions n’ont jamais été aussi cruelles » : la peine de mort, le grand malaise américain",
   "url": "https://www.leparisien.fr/international/etats-unis/les-executions-nont-jamais-ete-aussi-cruelles-la-peine-de-mort-le-grand-malaise-americain-21-12-2026-OOZJWIV6HFEZHLVKU25XVEHAKI.php",
   "vu": "2026-12-21T08:38:42+00:00"
- },
- "https://www.leparisien.fr/international/etats-unis/les-livreurs-ont-battu-jeff-bezos-contre-amazon-zohran-mamdani-fait-adopter-a-new-york-des-protections-pour-les-livreurs-de-colis-18-12-2026-5VV3ZTYYOJFWVIHBZSGVL3J3DM.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "« Les livreurs ont battu Jeff Bezos » : contre Amazon, Zohran Mamdani fait adopter à New York des protections pour les livreurs de colis",
-  "url": "https://www.leparisien.fr/international/etats-unis/les-livreurs-ont-battu-jeff-bezos-contre-amazon-zohran-mamdani-fait-adopter-a-new-york-des-protections-pour-les-livreurs-de-colis-18-12-2026-5VV3ZTYYOJFWVIHBZSGVL3J3DM.php",
-  "vu": "2026-12-18T04:43:37+00:00"
  },
  "https://www.leparisien.fr/international/etats-unis/meurtre-dun-patron-dassurance-luigi-mangione-condamne-a-35-ans-de-prison-18-12-2026-F2ICN2UHHZDOBL4IDP4L3NNHPE.php": {
   "anciens_titres": [],
@@ -27722,14 +27660,6 @@
   "url": "https://www.leparisien.fr/international/legypte-va-former-la-future-police-palestinienne-professionnelle-de-gaza-annonce-le-conseil-de-la-paix-de-donald-trump-18-12-2026-ZXGUMDQXBZE4VGCIADIW3FW7OY.php",
   "vu": "2026-12-18T06:51:26+00:00"
  },
- "https://www.leparisien.fr/international/pas-de-faille-des-renseignements-menace-antisemite-toujours-presente-laustralie-a-rendu-son-rapport-sur-lattentat-de-bondi-18-12-2026-XIEOUC56TZDBPLGYNGI7QATH5E.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "Pas de faille des renseignements, menace antisémite toujours présente : l’Australie a rendu son rapport sur l’attentat de Bondi",
-  "url": "https://www.leparisien.fr/international/pas-de-faille-des-renseignements-menace-antisemite-toujours-presente-laustralie-a-rendu-son-rapport-sur-lattentat-de-bondi-18-12-2026-XIEOUC56TZDBPLGYNGI7QATH5E.php",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.leparisien.fr/international/portugal-deux-policiers-condamnes-pour-des-faits-de-torture-et-de-violences-sur-des-immigres-et-des-sans-abri-21-12-2026-BCV6T75ETVGRTJPZHDN757H3UI.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -27777,14 +27707,6 @@
   "titre": "« Déferlement de haine » : soupçonnée de braconnage en Ukraine, l’influenceuse Johanna Clermont souhaite que l’enquête « soit menée le plus rapidement possible »",
   "url": "https://www.leparisien.fr/international/ukraine/deferlement-de-haine-soupconnee-de-braconnage-en-ukraine-linfluenceuse-johanna-clermont-souhaite-que-lenquete-soit-menee-le-plus-rapidement-possible-18-12-2026-FGSRADRNZFFIBDYTG4SHRZB3RU.php",
   "vu": "2026-12-18T16:33:14+00:00"
- },
- "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-jai-ete-constamment-tabasse-un-soldat-de-28-ans-tout-juste-libere-raconte-lenfer-des-prisons-russes-18-12-2026-Z5RLT3MZSBBWZN7BS2M5SGUUFU.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "Guerre en Ukraine : « J’ai été constamment tabassé », un soldat de 28 ans tout juste libéré raconte l’enfer des prisons russes",
-  "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-jai-ete-constamment-tabasse-un-soldat-de-28-ans-tout-juste-libere-raconte-lenfer-des-prisons-russes-18-12-2026-Z5RLT3MZSBBWZN7BS2M5SGUUFU.php",
-  "vu": "2026-12-18T04:43:37+00:00"
  },
  "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-la-circulation-sur-le-pont-de-crimee-reste-suspendue-apres-de-nouveaux-bombardements-de-kiev-21-12-2026-RPYC5YFZ2FGGTLEQ3X2IDMHY64.php": {
   "anciens_titres": [
@@ -27843,6 +27765,14 @@
   "titre": "Guerre en Ukraine : record battu, la Russie de Vladimir Poutine a encore dépensé beaucoup plus que prévu sur le plan militaire en 2026",
   "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-record-battu-la-russie-de-vladimir-poutine-a-encore-depense-beaucoup-plus-que-prevu-sur-le-plan-militaire-en-2026-19-12-2026-DVGK3JGPFNGPJE4UQQKXAZTM3Y.php",
   "vu": "2026-12-19T05:31:43+00:00"
+ },
+ "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-sinon-il-ny-aura-plus-aucun-f-16-en-vol-les-pays-bas-vont-reparer-des-chasseurs-de-kiev-a-la-place-de-la-belgique-22-12-2026-5MNADL5E5RDGLMKIVGIBJLYD7Q.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Guerre en Ukraine : « Sinon il n’y aura plus aucun F-16 en vol », les Pays-Bas vont réparer des chasseurs de Kiev à la place de la Belgique",
+  "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-sinon-il-ny-aura-plus-aucun-f-16-en-vol-les-pays-bas-vont-reparer-des-chasseurs-de-kiev-a-la-place-de-la-belgique-22-12-2026-5MNADL5E5RDGLMKIVGIBJLYD7Q.php",
+  "vu": "2026-12-22T04:47:31+00:00"
  },
  "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-testes-avec-succes-en-premiere-ligne-6-000-drones-militaires-allemands-en-partance-pour-kiev-19-12-2026-H2EJH52KSZFXPPDWMZX72TKO34.php": {
   "anciens_titres": [],
@@ -28716,14 +28646,6 @@
   "url": "https://www.leparisien.fr/seine-et-marne-77/dix-jours-apres-le-spectaculaire-incendie-la-pediatrie-de-lhopital-de-fontainebleau-a-deja-rouvert-grace-a-la-mobilisation-des-soignants-18-12-2026-ZRZQJFYLFFHONJKAG3H64NLJZE.php",
   "vu": "2026-12-18T06:51:26+00:00"
  },
- "https://www.leparisien.fr/seine-et-marne-77/il-aurait-pu-tuer-sans-permis-ni-assurance-le-chauffard-de-la4-tente-dechapper-aux-policiers-sur-40-km-18-12-2026-FTI3AD7ESFGIFEBJFV5BEDUBUE.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "«Il aurait pu tuer»: sans permis ni assurance, le chauffard de l’A4 tente d’échapper aux policiers sur 40 km de course-poursuite",
-  "url": "https://www.leparisien.fr/seine-et-marne-77/il-aurait-pu-tuer-sans-permis-ni-assurance-le-chauffard-de-la4-tente-dechapper-aux-policiers-sur-40-km-18-12-2026-FTI3AD7ESFGIFEBJFV5BEDUBUE.php",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.leparisien.fr/seine-et-marne-77/je-dors-mal-deux-ou-trois-nuits-avant-laurent-installe-le-sapin-de-lelysee-depuis-16-ans-20-12-2026-4TU64AWDPRFZPAPKXQYUORXYRM.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -28879,14 +28801,6 @@
   "titre": "La France envoie 700 tonnes d’aide humanitaire au Soudan, en proie à « la pire crise humanitaire du monde »",
   "url": "https://www.leparisien.fr/societe/la-france-envoie-700-tonnes-daide-humanitaire-au-soudan-en-proie-a-la-pire-crise-humanitaire-du-monde-20-12-2026-KPUUBDLI3NC6TC3AGU4JWDU7LE.php",
   "vu": "2026-12-20T19:37:08+00:00"
- },
- "https://www.leparisien.fr/societe/le-ministere-de-leducation-est-a-cote-de-la-plaque-le-questionnaire-sur-les-violences-sexuelles-a-larret-18-12-2026-LTZXUYTQNJE65MGB2HBJHTP2JQ.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "« Le ministère de l’Éducation est à côté de la plaque » : le questionnaire sur les violences sexuelles à l’arrêt",
-  "url": "https://www.leparisien.fr/societe/le-ministere-de-leducation-est-a-cote-de-la-plaque-le-questionnaire-sur-les-violences-sexuelles-a-larret-18-12-2026-LTZXUYTQNJE65MGB2HBJHTP2JQ.php",
-  "vu": "2026-12-18T04:43:37+00:00"
  },
  "https://www.leparisien.fr/societe/le-site-internet-du-jdd-victime-dune-cyberattaque-lacces-aux-articles-perturbe-depuis-plusieurs-jours-19-12-2026-62MZZJ5VCZHPXIJVDEVNB2BNCQ.php": {
   "anciens_titres": [],
@@ -30355,14 +30269,6 @@
   "url": "https://www.leparisien.fr/sports/tony-yoka-avant-son-combat-en-afrique-je-pensais-que-mohamed-ali-faisait-partie-de-ma-famille-20-12-2026-YEJR4PMXTJCIVAYLXVPOYDX47E.php",
   "vu": "2026-12-20T09:31:02+00:00"
  },
- "https://www.leparisien.fr/val-d-oise-95/a-roissy-deux-employes-de-laeroport-mis-en-examen-apres-la-saisie-de-256-kg-de-cocaine-deux-mois-apres-une-premiere-prise-de-165-kg-18-12-2026-FF2GHQHOSVDTLEG43NMGXJEU4E.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "À Roissy, deux employés de l’aéroport mis en examen après la saisie de 256 kg de cocaïne, deux mois après une première prise de 165 kg",
-  "url": "https://www.leparisien.fr/val-d-oise-95/a-roissy-deux-employes-de-laeroport-mis-en-examen-apres-la-saisie-de-256-kg-de-cocaine-deux-mois-apres-une-premiere-prise-de-165-kg-18-12-2026-FF2GHQHOSVDTLEG43NMGXJEU4E.php",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.leparisien.fr/val-d-oise-95/ca-va-nous-changer-la-vie-apres-70-accidents-depuis-2015-le-passage-a-niveau-le-plus-dangereux-de-france-a-ferme-19-12-2026-5VTWJ6OZAZEGBER5S5WYUHZG6Y.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -31004,14 +30910,6 @@
   "titre": "Affaire Epstein : un séisme planétaire",
   "url": "https://www.lexpress.fr/monde/affaire-epstein-un-seisme-planetaire-UBP43YTZOVAWVCKI4DUI4IYGYI/",
   "vu": "2026-12-18T11:35:09+00:00"
- },
- "https://www.lexpress.fr/monde/afrique/avec-lalgerie-nous-devons-etre-capables-dadopter-la-meme-hauteur-de-vue-que-de-gaulle-et-adenauer-T5VKU7ZXYJHE5CWD6NNEMJMX3M/": {
-  "anciens_titres": [],
-  "media": "lexpress",
-  "publie": "2026-12-18T04:30:00+00:00",
-  "titre": "\"Avec l’Algérie, nous devons être capables d’adopter la même hauteur de vue que de Gaulle et Adenauer\" : les propos de David Lisnard vus d’Alger",
-  "url": "https://www.lexpress.fr/monde/afrique/avec-lalgerie-nous-devons-etre-capables-dadopter-la-meme-hauteur-de-vue-que-de-gaulle-et-adenauer-T5VKU7ZXYJHE5CWD6NNEMJMX3M/",
-  "vu": "2026-12-18T04:43:37+00:00"
  },
  "https://www.lexpress.fr/monde/amerique/affaire-epstein-trump-met-son-veto-a-un-texte-exigeant-la-publication-de-documents-lies-a-epstein-55L4ENF7EFFYJFZXC566IJYUGY/": {
   "anciens_titres": [],
@@ -35112,14 +35010,6 @@
   "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/il-faut-ralentir-le-developpement-de-lia-ce-chercheur-de-google-deepmind-demissionne-et-alerte-sur-les-risques-du-secteur-a92f3410-fb94-11f1-a606-fb5dc38b9a4b",
   "vu": "2026-12-19T12:44:35+00:00"
  },
- "https://www.ouest-france.fr/high-tech/intelligence-artificielle/intelligence-artificielle-anthropic-publie-des-pistes-de-decouvertes-en-biologie-offre-jusqua-100-millions-de-dollars-pour-les-tester-32aca940-fa80-11f1-bc35-f5b0b2963f67": {
-  "anciens_titres": [],
-  "media": "ouestfrance",
-  "publie": "2026-12-18T04:12:45+00:00",
-  "titre": "Intelligence artificielle : Anthropic publie des pistes de découvertes en biologie, offre jusqu’à 100 millions de dollars pour les tester",
-  "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/intelligence-artificielle-anthropic-publie-des-pistes-de-decouvertes-en-biologie-offre-jusqua-100-millions-de-dollars-pour-les-tester-32aca940-fa80-11f1-bc35-f5b0b2963f67",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.ouest-france.fr/high-tech/intelligence-artificielle/openai-stoppe-un-modele-experimental-trop-entreprenant-dont-les-agents-voulaient-se-marier-4a6e64d0-fcfe-11f1-a606-fb5dc38b9a4b": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -35377,6 +35267,14 @@
   "titre": "« Strasbourg : la fabrique de Noël » : à quelques jours du 25 décembre, NOVO19 lève le voile sur les secrets du plus ancien marché de Noël",
   "url": "https://www.ouest-france.fr/medias/novo19/strasbourg-la-fabrique-de-noel-a-quelques-jours-du-25-decembre-novo19-leve-le-voile-sur-les-secrets-du-plus-ancien-marche-de-noel-71077d1a-fa66-11f1-bc35-f5b0b2963f67",
   "vu": "2026-12-21T09:54:21+00:00"
+ },
+ "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-dans-les-familles-la-presidentielle-va-t-elle-gacher-les-fetes-de-fin-dannee-e7a9a274-fd75-11f1-ac39-07ca3283b1bc": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-22T04:45:11+00:00",
+  "titre": "Le dessin de Chaunu : dans les familles, la présidentielle va-t-elle gâcher les fêtes de fin d’année ?",
+  "url": "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-dans-les-familles-la-presidentielle-va-t-elle-gacher-les-fetes-de-fin-dannee-e7a9a274-fd75-11f1-ac39-07ca3283b1bc",
+  "vu": "2026-12-22T04:47:31+00:00"
  },
  "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-noel-noir-pour-les-commerces-ca22dcf0-fca5-11f1-a8aa-ce2e5cc18635": {
   "anciens_titres": [],
@@ -35909,6 +35807,14 @@
   "titre": "À La Réunion, dans l’affaire des « emplois fictifs », Didier Robert, l’ex-président du conseil régional, condamné à sept ans d’inéligibilité",
   "url": "https://www.ouest-france.fr/politique/affaires/a-la-reunion-dans-laffaire-des-emplois-fictifs-didier-robert-lex-president-du-conseil-regional-condamne-a-sept-ans-dineligibilite-a4742786-fa3c-11f1-bbd0-6bb8f0abefa4",
   "vu": "2026-12-18T16:33:14+00:00"
+ },
+ "https://www.ouest-france.fr/politique/defense/ca-a-detruit-ma-vie-apres-avoir-vecu-dans-la-rue-cet-ancien-militaire-du-3e-rima-de-vannes-a-ete-sauve-par-ses-freres-darmes-c7eeca12-fa1a-11f1-bc35-f5b0b2963f67": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-22T04:45:07+00:00",
+  "titre": "« Ça a détruit ma vie » : après avoir vécu dans la rue, cet ancien militaire du 3e RIMa de Vannes a été sauvé par ses frères d’armes",
+  "url": "https://www.ouest-france.fr/politique/defense/ca-a-detruit-ma-vie-apres-avoir-vecu-dans-la-rue-cet-ancien-militaire-du-3e-rima-de-vannes-a-ete-sauve-par-ses-freres-darmes-c7eeca12-fa1a-11f1-bc35-f5b0b2963f67",
+  "vu": "2026-12-22T04:47:31+00:00"
  },
  "https://www.ouest-france.fr/politique/emmanuel-macron/aux-cotes-des-soldats-francais-au-liban-emmanuel-macron-appelle-au-deploiement-dune-nouvelle-mission-multinationale-apres-la-finul-9b468796-fd64-11f1-ac39-07ca3283b1bc": {
   "anciens_titres": [],
@@ -37559,14 +37465,6 @@
   "url": "https://www.ouest-france.fr/sport/football/le-mans-fc/football-seconde-ligue-on-doit-faire-mieux-en-2027-sur-ce-type-de-match-le-mans-na-pas-trouve-la-faille-a-roubaix-464fb082-fc9c-11f1-ac39-07ca3283b1bc",
   "vu": "2026-12-20T18:43:21+00:00"
  },
- "https://www.ouest-france.fr/sport/football/ligue-des-champions-feminine/ligue-des-champions-feminine-a-quelle-heure-et-sur-quelle-chaine-tv-suivre-le-tirage-au-sort-de-la-phase-finale-07072de2-fa2b-11f1-8d3c-6c4c1e8f88a2": {
-  "anciens_titres": [],
-  "media": "ouestfrance",
-  "publie": "2026-12-18T04:19:02+00:00",
-  "titre": "Ligue des champions féminine. À quelle heure et sur quelle chaîne TV suivre le tirage au sort de la phase finale ?",
-  "url": "https://www.ouest-france.fr/sport/football/ligue-des-champions-feminine/ligue-des-champions-feminine-a-quelle-heure-et-sur-quelle-chaine-tv-suivre-le-tirage-au-sort-de-la-phase-finale-07072de2-fa2b-11f1-8d3c-6c4c1e8f88a2",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.ouest-france.fr/sport/football/ligue-europa-euro-2028-coupe-du-monde-2030-bein-sports-lance-15-nouvelles-chaines-des-janvier-pour-diffuser-ses-nouvelles-competitions-543fb976-fb7f-11f1-ac39-07ca3283b1bc": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -37921,14 +37819,6 @@
   "url": "https://www.ouest-france.fr/sport/handball/euro/euro-feminin-de-handball-on-a-lache-nos-meilleurs-pas-de-danse-laura-glauser-raconte-la-soiree-qui-a-suivi-le-titre-des-bleues-1128a39c-fd59-11f1-ac39-07ca3283b1bc",
   "vu": "2026-12-21T17:38:03+00:00"
  },
- "https://www.ouest-france.fr/sport/handball/euro/france-norvege-a-quelle-heure-et-sur-quelle-chaine-tv-suivre-la-demi-finale-de-leuro-feminin-de-handball-5006d7ec-fa38-11f1-8d3c-6c4c1e8f88a2": {
-  "anciens_titres": [],
-  "media": "ouestfrance",
-  "publie": "2026-12-18T04:43:05+00:00",
-  "titre": "France - Norvège. À quelle heure et sur quelle chaîne TV suivre la demi-finale de l’Euro féminin de handball ?",
-  "url": "https://www.ouest-france.fr/sport/handball/euro/france-norvege-a-quelle-heure-et-sur-quelle-chaine-tv-suivre-la-demi-finale-de-leuro-feminin-de-handball-5006d7ec-fa38-11f1-8d3c-6c4c1e8f88a2",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.ouest-france.fr/sport/handball/granville-pl/handball-n2m-apres-une-preparation-physique-un-peu-baclee-dorian-beslin-est-pret-a-monter-en-puissance-avec-granville-15f4bf34-fae6-11f1-9174-017bc1fb2c8f": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -38152,22 +38042,6 @@
   "titre": "Running. L’incroyable performance de l’ancienne arbitre de foot Stéphanie Frappart, sacrée championne de France du 5 km sur route",
   "url": "https://www.ouest-france.fr/sport/running/running-lincroyable-performance-de-lancienne-arbitre-de-foot-stephanie-frappart-sacree-championne-de-france-du-5-km-sur-route-a5b0b128-fbc2-11f1-a606-fb5dc38b9a4b",
   "vu": "2026-12-19T16:38:12+00:00"
- },
- "https://www.ouest-france.fr/sport/ski-alpin/ski-alpin-a-quelle-heure-et-sur-quelle-chaine-suivre-le-super-g-de-val-gardena-septieme-etape-de-la-coupe-du-monde-9004de2a-fa5b-11f1-bc35-f5b0b2963f67": {
-  "anciens_titres": [],
-  "media": "ouestfrance",
-  "publie": "2026-12-18T04:40:03+00:00",
-  "titre": "Ski alpin. À quelle heure et sur quelle chaîne suivre le Super-G de Val Gardena, septième étape de la Coupe du monde ?",
-  "url": "https://www.ouest-france.fr/sport/ski-alpin/ski-alpin-a-quelle-heure-et-sur-quelle-chaine-suivre-le-super-g-de-val-gardena-septieme-etape-de-la-coupe-du-monde-9004de2a-fa5b-11f1-bc35-f5b0b2963f67",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
- "https://www.ouest-france.fr/sport/ski-alpin/ski-alpin-a-quelle-heure-et-sur-quelle-chaine-suivre-le-super-g-septieme-etape-de-la-coupe-du-monde-b024ea18-fa58-11f1-bc35-f5b0b2963f67": {
-  "anciens_titres": [],
-  "media": "ouestfrance",
-  "publie": "2026-12-18T04:20:03+00:00",
-  "titre": "Ski alpin. À quelle heure et sur quelle chaîne suivre le super-G, septième étape de la Coupe du monde ?",
-  "url": "https://www.ouest-france.fr/sport/ski-alpin/ski-alpin-a-quelle-heure-et-sur-quelle-chaine-suivre-le-super-g-septieme-etape-de-la-coupe-du-monde-b024ea18-fa58-11f1-bc35-f5b0b2963f67",
-  "vu": "2026-12-18T04:43:37+00:00"
  },
  "https://www.ouest-france.fr/sport/ski-alpin/ski-alpin-a-quelle-heure-et-sur-quelle-chaine-tv-suivre-la-deuxieme-descente-de-la-7e-etape-de-la-coupe-du-monde-a-val-gardena-6e7146ee-fae3-11f1-a606-fb5dc38b9a4b": {
   "anciens_titres": [],
@@ -38660,14 +38534,6 @@
   "titre": "Dans la place du samedi 19 décembre 2026",
   "url": "https://www.radiofrance.fr/franceinter/podcasts/dans-la-place/dans-la-place-du-samedi-19-decembre-2026-3983971",
   "vu": "2026-12-19T17:57:01+00:00"
- },
- "https://www.radiofrance.fr/franceinter/podcasts/dans-la-playlist-de-france-inter/dans-la-playlist-de-france-inter-du-vendredi-18-decembre-2026-7268330": {
-  "anciens_titres": [],
-  "media": "franceinter",
-  "publie": "2026-12-18T04:35:50+00:00",
-  "titre": "L'album \"Rite Cruel\" de Bernard Lavilliers",
-  "url": "https://www.radiofrance.fr/franceinter/podcasts/dans-la-playlist-de-france-inter/dans-la-playlist-de-france-inter-du-vendredi-18-decembre-2026-7268330",
-  "vu": "2026-12-18T04:43:37+00:00"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/dans-le-detail/alix-van-pee-dans-le-detail-du-samedi-19-decembre-2026-6771131": {
   "anciens_titres": [],
@@ -39689,14 +39555,6 @@
   "url": "https://www.radiofrance.fr/franceinter/podcasts/le-18-20/le-18-20-du-vendredi-18-decembre-2026-6107552",
   "vu": "2026-12-18T17:32:08+00:00"
  },
- "https://www.radiofrance.fr/franceinter/podcasts/le-5-6/le-5-6-du-vendredi-18-decembre-2026-8377156": {
-  "anciens_titres": [],
-  "media": "franceinter",
-  "publie": "2026-12-18T04:00:00+00:00",
-  "titre": "Le 5/6 du vendredi 18 décembre 2026",
-  "url": "https://www.radiofrance.fr/franceinter/podcasts/le-5-6/le-5-6-du-vendredi-18-decembre-2026-8377156",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.radiofrance.fr/franceinter/podcasts/le-6-9/le-6-9-du-dimanche-du-dimanche-20-decembre-2026-3166621": {
   "anciens_titres": [],
   "media": "franceinter",
@@ -40375,30 +40233,6 @@
   "url": "https://www.rfi.fr/fr/afrique/20261218-dans-la-bataille-pour-le-contr%C3%B4le-du-g%C3%A9ant-des-boissons-castel-de-nouveaux-acteurs-familiaux-montent-au-cr%C3%A9neau",
   "vu": "2026-12-18T17:32:08+00:00"
  },
- "https://www.rfi.fr/fr/afrique/20261218-la-gambie-nouveau-point-de-d%C3%A9part-de-la-migration-irr%C3%A9guli%C3%A8re-en-afrique-de-l-ouest": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-18T04:02:51+00:00",
-  "titre": "La Gambie, nouveau point de départ de la migration irrégulière en Afrique de l’Ouest?",
-  "url": "https://www.rfi.fr/fr/afrique/20261218-la-gambie-nouveau-point-de-d%C3%A9part-de-la-migration-irr%C3%A9guli%C3%A8re-en-afrique-de-l-ouest",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
- "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-18T04:10:35+00:00",
-  "titre": "Mali: les jihadistes du Jnim maintiennent le blocus de Tonka depuis trois semaines, l'armée poursuit ses opérations",
-  "url": "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
- "https://www.rfi.fr/fr/afrique/20261218-rdc-le-projet-de-cantonnement-des-combattants-du-fdlr-%C3%A0-kitona-divise-kinshasa-et-kigali": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-18T04:05:46+00:00",
-  "titre": "RDC: le projet de cantonnement des combattants du FDLR à Kitona divise Kinshasa et Kigali",
-  "url": "https://www.rfi.fr/fr/afrique/20261218-rdc-le-projet-de-cantonnement-des-combattants-du-fdlr-%C3%A0-kitona-divise-kinshasa-et-kigali",
-  "vu": "2026-12-18T04:43:37+00:00"
- },
  "https://www.rfi.fr/fr/afrique/20261219-rdc-le-fmi-d%C3%A9bloque-755-millions-de-dollars-pour-soutenir-l-%C3%A9conomie-et-la-lutte-contre-ebola": {
   "anciens_titres": [],
   "media": "rfi",
@@ -40622,14 +40456,6 @@
   "titre": "J.D. Vance hué en Arizona: qui sont les «groypers», ces ultra-radicaux qui parasitent le parti républicain?",
   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261221-j-d-vance-hu%C3%A9-en-arizona-qui-sont-les-groypers-ces-ultra-radicaux-qui-parasitent-le-parti-r%C3%A9publicain",
   "vu": "2026-12-21T18:42:35+00:00"
- },
- "https://www.rfi.fr/fr/asie-pacifique/20261218-australie-apr%C3%A8s-l-attentat-de-sydney-l-enqu%C3%AAte-pointe-un-rat%C3%A9-dans-l-octroi-d-un-permis-de-port-d-armes": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-18T02:21:03+00:00",
-  "titre": "Australie: après l’attentat de Sydney, l’enquête pointe un raté dans l’octroi d’un permis de port d’armes",
-  "url": "https://www.rfi.fr/fr/asie-pacifique/20261218-australie-apr%C3%A8s-l-attentat-de-sydney-l-enqu%C3%AAte-pointe-un-rat%C3%A9-dans-l-octroi-d-un-permis-de-port-d-armes",
-  "vu": "2026-12-18T04:43:37+00:00"
  },
  "https://www.rfi.fr/fr/asie-pacifique/20261218-des-sanctions-europ%C3%A9ennes-contre-la-cor%C3%A9e-du-nord-ont-elles-%C3%A9t%C3%A9-prises-sans-preuves-suffisantes": {
   "anciens_titres": [],

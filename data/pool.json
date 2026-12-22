@@ -1074,14 +1074,6 @@
   "url": "https://www.20minutes.fr/diaporama/diaporama-4271386-images-ginette-kolinka-jesse-jackson-edgar-morin-raoni-personnalites-quittes-2026",
   "vu": "2026-12-21T12:52:50+00:00"
  },
- "https://www.20minutes.fr/economie/4270848-20261218-craignant-inflation-durable-bce-serre-encore-vis-monetaire": {
-  "anciens_titres": [],
-  "media": "20minutes",
-  "publie": "2026-12-18T03:20:39+00:00",
-  "titre": "Craignant une inflation durable, la BCE serre encore la vis monétaire",
-  "url": "https://www.20minutes.fr/economie/4270848-20261218-craignant-inflation-durable-bce-serre-encore-vis-monetaire",
-  "vu": "2026-12-18T03:41:50+00:00"
- },
  "https://www.20minutes.fr/economie/4270851-20261218-rompant-monoprix-amazon-lance-seul-livrer-produits-frais": {
   "anciens_titres": [],
   "media": "20minutes",
@@ -12133,14 +12125,6 @@
   "url": "https://www.france24.com/fr/am%C3%A9riques/20261221-el-ni%C3%B1o-en-%C3%A9quateur-%C3%A0-san-vicente-des-inondations-meurtri%C3%A8res-emportent-le-cimeti%C3%A8re",
   "vu": "2026-12-21T03:51:54+00:00"
  },
- "https://www.france24.com/fr/asie-pacifique/20261218-australie-attentat-sydney-bondi-beach-enquete-pointe-rate-de-police-appelle-mieux-proteger-juifs-antisemitisme": {
-  "anciens_titres": [],
-  "media": "france24",
-  "publie": "2026-12-18T03:16:21+00:00",
-  "titre": "Attentat de Sydney : l'enquête pointe un raté de la police et appelle à mieux protéger les juifs",
-  "url": "https://www.france24.com/fr/asie-pacifique/20261218-australie-attentat-sydney-bondi-beach-enquete-pointe-rate-de-police-appelle-mieux-proteger-juifs-antisemitisme",
-  "vu": "2026-12-18T03:41:50+00:00"
- },
  "https://www.france24.com/fr/asie-pacifique/20261218-inde-au-moins-42-mineurs-meurent-dans-coup-de-grisou-mine-charbon-explosion-recherches-secours": {
   "anciens_titres": [],
   "media": "france24",
@@ -12166,10 +12150,12 @@
   "vu": "2026-12-20T11:01:44+00:00"
  },
  "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "L'Australie met en garde contre une deuxième vague de cyberattaques"
+  ],
   "media": "france24",
   "publie": "2026-12-21T22:31:46+00:00",
-  "titre": "L'Australie met en garde contre une deuxième vague de cyberattaques",
+  "titre": "Criminels \"opportunistes\" : l'Australie met en garde contre une deuxième vague de cyberattaques",
   "url": "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques",
   "vu": "2026-12-21T23:31:30+00:00"
  },
@@ -12566,6 +12552,14 @@
   "titre": "En direct : \"Je viens d'entrer à Gaza, en territoire palestinien\", déclare Jean-Noël Barrot",
   "url": "https://www.france24.com/fr/moyen-orient/20261221-moyen-orient-en-direct-emmanuel-macron-attendu-liban-noel-finul-ormuz-iran",
   "vu": "2026-12-21T03:51:54+00:00"
+ },
+ "https://www.france24.com/fr/moyen-orient/20261222-en-direct-moyen-orient-liban-emmanuel-macron-beyrouth-joseph-aoun-israel-eisenkot-trump": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-22T03:15:42+00:00",
+  "titre": "En direct : Emmanuel Macron attendu à Beyrouth pour soutenir le président libanais",
+  "url": "https://www.france24.com/fr/moyen-orient/20261222-en-direct-moyen-orient-liban-emmanuel-macron-beyrouth-joseph-aoun-israel-eisenkot-trump",
+  "vu": "2026-12-22T03:46:34+00:00"
  },
  "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis": {
   "anciens_titres": [],
@@ -17357,13 +17351,13 @@
   "url": "https://www.la-croix.com/a-vif/les-jeunes-catholiques-ne-peuvent-ignorer-ce-que-la-liturgie-fait-d-eux-20261221",
   "vu": "2026-12-21T16:43:37+00:00"
  },
- "https://www.la-croix.com/a-vif/natalite-sondages-quand-la-baisse-est-en-recul-20261217": {
+ "https://www.la-croix.com/a-vif/presidentielle-2027-francois-hollande-et-le-trou-de-souris-20261221": {
   "anciens_titres": [],
   "media": "lacroix",
-  "publie": "2026-12-18T03:00:10+00:00",
-  "titre": "Natalité, sondages… quand la baisse est en recul",
-  "url": "https://www.la-croix.com/a-vif/natalite-sondages-quand-la-baisse-est-en-recul-20261217",
-  "vu": "2026-12-18T03:41:50+00:00"
+  "publie": "2026-12-22T03:02:11+00:00",
+  "titre": "Présidentielle 2027 : François Hollande et le trou de souris",
+  "url": "https://www.la-croix.com/a-vif/presidentielle-2027-francois-hollande-et-le-trou-de-souris-20261221",
+  "vu": "2026-12-22T03:46:34+00:00"
  },
  "https://www.la-croix.com/a-vif/proteger-l-enfant-avant-lirreparable-pourquoi-la-loi-doit-enfin-nommer-lincestualite-20261217": {
   "anciens_titres": [],
@@ -20212,6 +20206,22 @@
   "url": "https://www.lefigaro.fr/flash-actu/royaume-uni-accuse-de-comportement-inapproprie-le-chancelier-de-l-universite-de-cambridge-prie-de-se-mettre-en-retrait-20261221",
   "vu": "2026-12-21T22:36:37+00:00"
  },
+ "https://www.lefigaro.fr/flash-eco/le-congres-americain-adopte-des-restrictions-a-l-exportation-de-puces-avec-la-chine-dans-le-viseur-20261221": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-22T03:08:45+00:00",
+  "titre": "Le Congrès américain restreint la vente de puces électroniques à Pékin et impose une ligne dure face à la Chine",
+  "url": "https://www.lefigaro.fr/flash-eco/le-congres-americain-adopte-des-restrictions-a-l-exportation-de-puces-avec-la-chine-dans-le-viseur-20261221",
+  "vu": "2026-12-22T03:46:34+00:00"
+ },
+ "https://www.lefigaro.fr/flash-eco/le-fmi-approuve-une-aide-de-2-milliards-de-dollars-au-senegal-20261222": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-22T02:48:31+00:00",
+  "titre": "Le FMI approuve une aide de 2 milliards de dollars au Sénégal",
+  "url": "https://www.lefigaro.fr/flash-eco/le-fmi-approuve-une-aide-de-2-milliards-de-dollars-au-senegal-20261222",
+  "vu": "2026-12-22T03:46:34+00:00"
+ },
  "https://www.lefigaro.fr/international/700-tonnes-d-aide-humanitaire-francaise-envoyees-vers-le-soudan-annonce-emmanuel-macron-20261220": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -20438,6 +20448,14 @@
   "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-le-president-bielorusse-affirme-etre-pret-a-faire-tout-son-possible-pour-la-fin-de-la-guerre-20261217",
   "vu": "2026-12-18T05:39:22+00:00"
  },
+ "https://www.lefigaro.fr/international/hongkong-l-ex-magnat-de-la-presse-prodemocratie-jimmy-lai-hospitalise-20261222": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-22T03:15:18+00:00",
+  "titre": "Hongkong : l'ex-magnat de la presse prodémocratie Jimmy Lai hospitalisé",
+  "url": "https://www.lefigaro.fr/international/hongkong-l-ex-magnat-de-la-presse-prodemocratie-jimmy-lai-hospitalise-20261222",
+  "vu": "2026-12-22T03:46:34+00:00"
+ },
  "https://www.lefigaro.fr/international/immigration-audiovisuel-public-aide-a-l-ukraine-apres-le-choc-de-l-election-d-ulrich-siegmund-en-saxe-anhalt-l-afd-a-l-epreuve-du-pouvoir-20261219": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -20525,6 +20543,14 @@
   "titre": "L'Arabie saoudite annonce un mort et deux blessés dans une frappe contre le port de Jazan",
   "url": "https://www.lefigaro.fr/international/l-arabie-saoudite-annonce-un-mort-et-deux-blesses-dans-une-frappe-contre-le-port-de-jazan-20261221",
   "vu": "2026-12-21T10:48:40+00:00"
+ },
+ "https://www.lefigaro.fr/international/l-iran-revendique-une-nouvelle-attaque-contre-une-base-militaire-au-koweit-20261222": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-22T02:46:50+00:00",
+  "titre": "L’Iran revendique une nouvelle attaque contre une base militaire au Koweït",
+  "url": "https://www.lefigaro.fr/international/l-iran-revendique-une-nouvelle-attaque-contre-une-base-militaire-au-koweit-20261222",
+  "vu": "2026-12-22T03:46:34+00:00"
  },
  "https://www.lefigaro.fr/international/l-union-europeenne-ouvre-un-peu-plus-la-porte-a-l-adhesion-de-l-ukraine-20261217": {
   "anciens_titres": [],
@@ -23168,6 +23194,14 @@
   "url": "https://www.lemonde.fr/international/article/2026/12/21/sur-la-cote-syrienne-alaouite-un-sentiment-d-abandon-apres-le-depart-des-soldats-russes-allies-de-l-ancien-regime-de-damas_6824094_3210.html",
   "vu": "2026-12-21T16:43:37+00:00"
  },
+ "https://www.lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-22T01:00:16+00:00",
+  "titre": "Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne",
+  "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html",
+  "vu": "2026-12-22T03:46:34+00:00"
+ },
  "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html": {
   "anciens_titres": [],
   "media": "lemonde",
@@ -23610,14 +23644,6 @@
   "titre": "Disparition d’Arnaud de La Mettrie, un philatéliste « classique » érudit",
   "url": "https://www.lemonde.fr/mondephilatelique/article/2026/12/20/disparition-d-arnaud-de-la-mettrie-un-philateliste-classique-erudit_6823612_5470897.html",
   "vu": "2026-12-20T04:36:43+00:00"
- },
- "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html": {
-  "anciens_titres": [],
-  "media": "lemonde",
-  "publie": "2026-12-18T02:14:16+00:00",
-  "titre": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et offre jusqu’à 100 millions de dollars pour des chercheurs prêts à les tester",
-  "url": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html",
-  "vu": "2026-12-18T03:41:50+00:00"
  },
  "https://www.lemonde.fr/pixels/article/2026/12/18/sur-facebook-et-instagram-les-publicites-pour-des-produits-bien-etre-douteux-symbole-de-la-moderation-defaillante_6822850_4408996.html": {
   "anciens_titres": [
@@ -27166,6 +27192,14 @@
   "url": "https://www.leparisien.fr/high-tech/rayons-vides-depuis-la-sortie-de-gta-6-flambee-des-prix-pourquoi-cest-quasi-impossible-de-denicher-une-ps5-pour-noel-18-12-2026-TETDVLRIARFWPKVND4E52WLOQI.php",
   "vu": "2026-12-18T08:50:12+00:00"
  },
+ "https://www.leparisien.fr/high-tech/refuser-de-participer-a-tout-comportement-illicite-en-faire-etat-a-un-humain-anthropic-resserre-les-regles-de-ses-groupes-dagents-ia-22-12-2026-NUCRSG2OB5HHTPPLWOYZRN6VJ4.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "« Refuser de participer à tout comportement illicite », « en faire état à un humain » : Anthropic resserre les règles de ses groupes d’agents IA",
+  "url": "https://www.leparisien.fr/high-tech/refuser-de-participer-a-tout-comportement-illicite-en-faire-etat-a-un-humain-anthropic-resserre-les-regles-de-ses-groupes-dagents-ia-22-12-2026-NUCRSG2OB5HHTPPLWOYZRN6VJ4.php",
+  "vu": "2026-12-22T03:46:34+00:00"
+ },
  "https://www.leparisien.fr/high-tech/vues-likes-reposts-elon-musk-annonce-des-changements-sur-son-reseau-social-x-21-12-2026-276APKZJSRHYVNJAGORF56DROY.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -27372,14 +27406,6 @@
   "url": "https://www.leparisien.fr/international/espagne/espagne-la-droite-et-lextreme-droite-signent-un-accord-pour-diriger-le-parlement-les-negociations-gouvernementales-se-poursuivent-21-12-2026-FDB3Z3AMFVH2TJ2XWZ6QN3JM6M.php",
   "vu": "2026-12-21T17:38:03+00:00"
  },
- "https://www.leparisien.fr/international/etats-unis/apres-29-ans-dans-lattente-de-son-execution-et-trois-derniers-repas-un-condamne-a-mort-finalement-libre-aux-etats-unis-18-12-2026-2LTLPDDQ4BD5VAYGH6F4QI6EJI.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "Après 29 ans dans l’attente de son exécution et trois « derniers repas », un condamné à mort finalement libre aux États-Unis",
-  "url": "https://www.leparisien.fr/international/etats-unis/apres-29-ans-dans-lattente-de-son-execution-et-trois-derniers-repas-un-condamne-a-mort-finalement-libre-aux-etats-unis-18-12-2026-2LTLPDDQ4BD5VAYGH6F4QI6EJI.php",
-  "vu": "2026-12-18T03:41:50+00:00"
- },
  "https://www.leparisien.fr/international/etats-unis/etats-unis-deja-condamne-a-la-prison-a-vie-lauteur-de-la-tuerie-raciste-de-buffalo-risque-desormais-la-peine-de-mort-21-12-2026-TN4Y6QGOUVC7FM4WHRVLX3R5AU.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -27443,6 +27469,14 @@
   "titre": "Scandale Theranos : Elizabeth Holmes demande l’annulation de sa peine de prison pour fraude",
   "url": "https://www.leparisien.fr/international/etats-unis/scandale-theranos-elizabeth-holmes-demande-lannulation-de-sa-peine-de-prison-pour-fraude-18-12-2026-YQ7GEMB5ZVHKRIL35PRSQFOX3I.php",
   "vu": "2026-12-18T12:45:51+00:00"
+ },
+ "https://www.leparisien.fr/international/etats-unis/scandaleux-donald-trump-veut-se-vendre-le-siege-de-la-croix-rouge-a-un-montant-sous-estime-pour-y-construire-son-musee-22-12-2026-CYNWZQNFB5GFRCMPXVUGHDQENQ.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "« Scandaleux » : Donald Trump veut se vendre le siège de la Croix-Rouge, à un montant sous-estimé, pour y construire son musée",
+  "url": "https://www.leparisien.fr/international/etats-unis/scandaleux-donald-trump-veut-se-vendre-le-siege-de-la-croix-rouge-a-un-montant-sous-estime-pour-y-construire-son-musee-22-12-2026-CYNWZQNFB5GFRCMPXVUGHDQENQ.php",
+  "vu": "2026-12-22T03:46:34+00:00"
  },
  "https://www.leparisien.fr/international/etats-unis/son-emprise-sur-le-parti-republicain-est-terminee-le-congres-humilie-donald-trump-sur-laffaire-epstein-18-12-2026-WNJPHZHN4NBPFGL52TIKUZNG2I.php": {
   "anciens_titres": [],
@@ -28814,14 +28848,6 @@
   "url": "https://www.leparisien.fr/societe/cest-une-mutilation-rien-dautre-la-circoncision-rituelle-une-pratique-de-plus-en-plus-contestee-20-12-2026-7D2EB67WYBGBPMMWWFLBYZNCBY.php",
   "vu": "2026-12-20T06:45:56+00:00"
  },
- "https://www.leparisien.fr/societe/chaleur-attente-interminable-au-panama-serie-de-deces-de-personnes-venues-recuperer-leur-colis-alimentaire-de-noel-18-12-2026-7WBCVTEDYJBEJJV63IFB5DVROU.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "Chaleur, attente interminable : au Panama, série de décès de personnes venues récupérer leur colis alimentaire de Noël",
-  "url": "https://www.leparisien.fr/societe/chaleur-attente-interminable-au-panama-serie-de-deces-de-personnes-venues-recuperer-leur-colis-alimentaire-de-noel-18-12-2026-7WBCVTEDYJBEJJV63IFB5DVROU.php",
-  "vu": "2026-12-18T03:41:50+00:00"
- },
  "https://www.leparisien.fr/societe/des-eleves-francais-sur-des-bases-militaires-israeliennes-le-ministre-edouard-geffray-demande-louverture-dune-enquete-administrative-18-12-2026-BORRNKS2LFGIZNWVRV4BOZ5STU.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -29145,6 +29171,14 @@
   "titre": "NBA : le couple de basketteurs stars, A’ja Wilson et Bam Adebayo attendent leur premier enfant",
   "url": "https://www.leparisien.fr/sports/basket/nba-le-couple-de-basketteurs-stars-aja-wilson-et-bam-adebayo-attendent-leur-premier-enfant-20-12-2026-B2IVOB6FUZBQJGQHYS3EF5MLRI.php",
   "vu": "2026-12-20T09:31:02+00:00"
+ },
+ "https://www.leparisien.fr/sports/basket/nba-les-75-messages-entre-joel-embiid-et-une-escort-girl-qui-embarrassent-le-basketteur-camerounais-de-philadelphie-aux-etats-unis-22-12-2026-NQM4TLJWGRHKBGYNIGL2RKKEQQ.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "NBA : les 75 messages entre Joel Embiid et une escort-girl qui embarrassent le basketteur camerounais de Philadelphie, aux États-Unis",
+  "url": "https://www.leparisien.fr/sports/basket/nba-les-75-messages-entre-joel-embiid-et-une-escort-girl-qui-embarrassent-le-basketteur-camerounais-de-philadelphie-aux-etats-unis-22-12-2026-NQM4TLJWGRHKBGYNIGL2RKKEQQ.php",
+  "vu": "2026-12-22T03:46:34+00:00"
  },
  "https://www.leparisien.fr/sports/basket/nba-les-milwaukee-bucks-lourdement-sanctionnes-pour-avoir-contourne-les-regles-salariales-20-12-2026-ULGUPKEU5VADPC6NYRNNUQ7M34.php": {
   "anciens_titres": [],
@@ -34714,14 +34748,6 @@
   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-decision-sur-les-dates-de-lelection-sera-prise-dans-les-jours-qui-viennent-annonce-laurent-nunez-d24106c6-fc75-11f1-a606-fb5dc38b9a4b",
   "vu": "2026-12-20T13:48:55+00:00"
  },
- "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6": {
-  "anciens_titres": [],
-  "media": "ouestfrance",
-  "publie": "2026-12-18T03:09:19+00:00",
-  "titre": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d’euros venir à bout de la crise de l’eau en Guadeloupe.",
-  "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6",
-  "vu": "2026-12-18T03:41:50+00:00"
- },
  "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-proposition-originale-du-centriste-herve-marseille-pour-permettre-a-tous-de-voter-si-les-dates-sont-decalees-06fa956a-fc78-11f1-ac39-07ca3283b1bc": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -34865,6 +34891,14 @@
   "titre": "Guerre en Ukraine : une frappe russe endommage une Alliance française à Dnipro",
   "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-une-frappe-russe-endommage-une-alliance-francaise-a-dnipro-c7a15c40-fbec-11f1-ac39-07ca3283b1bc",
   "vu": "2026-12-19T21:01:53+00:00"
+ },
+ "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-zaporijjia-sous-les-frappes-russes-le-pont-de-crimee-de-nouveau-vise-le-point-sur-la-nuit-ca24ed8a-fdb6-11f1-83ca-55352d6cd7ec": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-22T03:29:36+00:00",
+  "titre": "Guerre en Ukraine : Zaporijjia sous les frappes russes, le pont de Crimée de nouveau visé… Le point sur la nuit",
+  "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-zaporijjia-sous-les-frappes-russes-le-pont-de-crimee-de-nouveau-vise-le-point-sur-la-nuit-ca24ed8a-fdb6-11f1-83ca-55352d6cd7ec",
+  "vu": "2026-12-22T03:46:34+00:00"
  },
  "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-zelensky-espere-un-cessez-le-feu-grace-aux-treves-poutine-accroit-les-effectifs-de-larmee-russe-le-point-sur-la-nuit-21e5f616-fb61-11f1-ac39-07ca3283b1bc": {
   "anciens_titres": [],
@@ -35607,6 +35641,14 @@
   "titre": "Guerre au Moyen-Orient : le Sénat américain va enquêter sur la guerre en Iran, une dizaine de morts à Gaza… Les dernières infos",
   "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-le-senat-americain-va-enqueter-sur-la-guerre-en-iran-une-dizaine-de-morts-a-gaza-les-dernieres-infos-a5aa0186-fa71-11f1-8d3c-6c4c1e8f88a2",
   "vu": "2026-12-20T05:31:07+00:00"
+ },
+ "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-liran-revendique-une-attaque-au-koweit-quatre-morts-dans-une-frappe-en-irak-les-dernieres-infos-e82b58fe-fdb7-11f1-83ca-55352d6cd7ec": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-22T03:37:09+00:00",
+  "titre": "Guerre au Moyen-Orient : l’Iran revendique une attaque au Koweït, quatre morts dans une frappe en Irak… Les dernières infos",
+  "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-liran-revendique-une-attaque-au-koweit-quatre-morts-dans-une-frappe-en-irak-les-dernieres-infos-e82b58fe-fdb7-11f1-83ca-55352d6cd7ec",
+  "vu": "2026-12-22T03:46:34+00:00"
  },
  "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-navires-touches-dans-le-detroit-dormuz-un-mort-lors-du-rassemblement-du-hezbollah-au-liban-les-dernieres-infos-8a2b5c90-fc36-11f1-a606-fb5dc38b9a4b": {
   "anciens_titres": [],
@@ -40694,6 +40736,14 @@
   "titre": "France: Canal+ menace de résilier ses accords de financement avec le cinéma",
   "url": "https://www.rfi.fr/fr/culture/20261221-france-canal-menace-de-r%C3%A9silier-ses-accords-de-financement-avec-le-cin%C3%A9ma",
   "vu": "2026-12-21T21:36:45+00:00"
+ },
+ "https://www.rfi.fr/fr/en-bref/20261222-s%C3%A9n%C3%A9gal-le-conseil-d-administration-du-fmi-valide-une-aide-de-2-milliards-de-dollars": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-22T02:20:04+00:00",
+  "titre": "Sénégal: le conseil d'administration du FMI valide une aide de 2 milliards de dollars",
+  "url": "https://www.rfi.fr/fr/en-bref/20261222-s%C3%A9n%C3%A9gal-le-conseil-d-administration-du-fmi-valide-une-aide-de-2-milliards-de-dollars",
+  "vu": "2026-12-22T03:46:34+00:00"
  },
  "https://www.rfi.fr/fr/environnement/20261218-face-%C3%A0-un-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-record-les-sud-am%C3%A9ricains-appel%C3%A9s-%C3%A0-pr%C3%A9parer-des-sacs-%C3%A0-dos-d-urgence": {
   "anciens_titres": [],

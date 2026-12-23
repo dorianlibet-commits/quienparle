@@ -111,6 +111,14 @@
   "url": "https://madame.lefigaro.fr/celebrites/actu-people/la-princesse-eugenie-prevoit-de-fuir-le-royaume-uni-pour-dubai-a-cause-du-scandale-de-l-affaire-epstein-qui-tourmente-sa-famille-20261219",
   "vu": "2026-12-19T22:30:06+00:00"
  },
+ "https://madame.lefigaro.fr/celebrites/culture/mort-de-clint-eastwood-huit-enfants-deux-mariages-et-une-vie-de-passions-20261223": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-23T02:30:27+00:00",
+  "titre": "Mort de Clint Eastwood : huit enfants, deux mariages et une vie de passions",
+  "url": "https://madame.lefigaro.fr/celebrites/culture/mort-de-clint-eastwood-huit-enfants-deux-mariages-et-une-vie-de-passions-20261223",
+  "vu": "2026-12-23T02:47:06+00:00"
+ },
  "https://programmetv.ouest-france.fr/actualites/mille-millions-de-mille-sabords-christian-pelissier-voix-legendaire-du-capitaine-haddock-est-mort-9d1fed14-fd37-11f1-ac39-07ca3283b1bc": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -822,6 +830,14 @@
   "titre": "Canal+ : Suite à la hausse de la TVA, le groupe veut résilier ses accords de financement du cinéma",
   "url": "https://www.20minutes.fr/arts-stars/cinema/4271483-20261221-canal-suite-hausse-tva-groupe-veut-resilier-accords-financement-cinema",
   "vu": "2026-12-21T17:38:03+00:00"
+ },
+ "https://www.20minutes.fr/arts-stars/culture/4237063-20261223-clint-eastwood-pilier-cinema-americain-mort-age-96-ans": {
+  "anciens_titres": [],
+  "media": "20minutes",
+  "publie": "2026-12-23T02:05:13+00:00",
+  "titre": "Clint Eastwood, pilier du cinéma américain, est mort à l’âge de 96 ans",
+  "url": "https://www.20minutes.fr/arts-stars/culture/4237063-20261223-clint-eastwood-pilier-cinema-americain-mort-age-96-ans",
+  "vu": "2026-12-23T02:47:06+00:00"
  },
  "https://www.20minutes.fr/arts-stars/culture/4271147-20261220-francois-walthery-figure-bande-dessinee-createur-natacha-mort-80-ans": {
   "anciens_titres": [],
@@ -11539,14 +11555,6 @@
   "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261222-chute-des-recettes-p%C3%A9troli%C3%A8res-p%C3%A9nuries-de-gaz-l-impasse-budg%C3%A9taire-de-l-iran",
   "vu": "2026-12-22T09:18:08+00:00"
  },
- "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261218-en-c%C3%B4te-d-ivoire-la-justice-invalide-la-r%C3%A9%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda": {
-  "anciens_titres": [],
-  "media": "france24",
-  "publie": "2026-12-18T23:56:02+00:00",
-  "titre": "En Côte d’Ivoire, la justice invalide la réélection de Tidjane Thiam à la tête du PDCI-RDA",
-  "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261218-en-c%C3%B4te-d-ivoire-la-justice-invalide-la-r%C3%A9%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda",
-  "vu": "2026-12-19T02:39:35+00:00"
- },
  "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an": {
   "anciens_titres": [],
   "media": "france24",
@@ -11798,7 +11806,10 @@
   "vu": "2026-12-22T10:19:02+00:00"
  },
  "https://www.france24.com/fr/culture/20261223-cinema-hollywood-clint-eastwood-mort-deces-96-ans": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Le géant du cinéma américain Clint Eastwood est mort à l'âge de 96 ans",
+   "🔴 Le géant du cinéma américain Clint Eastwood est mort à l'âge de 96 ans"
+  ],
   "media": "france24",
   "publie": "2026-12-23T01:54:17+00:00",
   "titre": "Le géant du cinéma américain Clint Eastwood est mort à l'âge de 96 ans",
@@ -18759,10 +18770,12 @@
   "vu": "2026-12-21T08:38:42+00:00"
  },
  "https://www.lefigaro.fr/cinema/clint-eastwood-geant-de-hollywood-est-mort-a-l-age-de-96-ans-20261223": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Mort de Clint Eastwood, légende du cinéma américain, à l’âge de 96 ans"
+  ],
   "media": "lefigaro",
   "publie": "2026-12-23T01:53:33+00:00",
-  "titre": "Mort de Clint Eastwood, légende du cinéma américain, à l’âge de 96 ans",
+  "titre": "Clint Eastwood, légende du cinéma américain, est mort à l’âge de 96 ans",
   "url": "https://www.lefigaro.fr/cinema/clint-eastwood-geant-de-hollywood-est-mort-a-l-age-de-96-ans-20261223",
   "vu": "2026-12-23T01:55:52+00:00"
  },
@@ -18781,6 +18794,14 @@
   "titre": "« Je ne veux plus redevenir Harry Potter », affirme Daniel Radcliffe",
   "url": "https://www.lefigaro.fr/cinema/je-ne-veux-plus-redevenir-harry-potter-affirme-daniel-radcliffe-20261222",
   "vu": "2026-12-22T17:40:56+00:00"
+ },
+ "https://www.lefigaro.fr/cinema/michel-de-jaeghere-clint-eastwood-la-raison-du-plus-fort-20241029": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-23T02:18:50+00:00",
+  "titre": "Michel De Jaeghere : «Clint Eastwood, la raison du plus fort»",
+  "url": "https://www.lefigaro.fr/cinema/michel-de-jaeghere-clint-eastwood-la-raison-du-plus-fort-20241029",
+  "vu": "2026-12-23T02:47:06+00:00"
  },
  "https://www.lefigaro.fr/cinema/on-n-a-pas-envie-de-tous-crever-timothee-chalamet-appelle-a-la-mise-en-place-de-regles-pour-encadrer-l-ia-20261221": {
   "anciens_titres": [],
@@ -21591,6 +21612,14 @@
   "url": "https://www.lemonde.fr/disparitions/article/2026/12/22/marta-meszaros-grande-realisatrice-hongroise-est-morte_6824489_3382.html",
   "vu": "2026-12-22T11:13:37+00:00"
  },
+ "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-acteur-et-realisateur-a-la-carriere-hors-norme-est-mort_6824734_3382.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-23T02:08:32+00:00",
+  "titre": "Clint Eastwood, acteur et réalisateur à la carrière hors norme, est mort",
+  "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-acteur-et-realisateur-a-la-carriere-hors-norme-est-mort_6824734_3382.html",
+  "vu": "2026-12-23T02:47:06+00:00"
+ },
  "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html": {
   "anciens_titres": [],
   "media": "lemonde",
@@ -22539,6 +22568,14 @@
   "titre": "Washington dit mener des exercices militaires près de Cuba et annonce de nouvelles sanctions, sur fond de tensions accrues entre les deux Etats",
   "url": "https://www.lemonde.fr/international/article/2026/12/22/washington-annonce-mener-des-exercices-militaires-pres-de-cuba-sur-fond-de-tensions-accrues-entre-les-deux-etats_6824554_3210.html",
   "vu": "2026-12-22T18:43:20+00:00"
+ },
+ "https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-23T02:15:16+00:00",
+  "titre": "La Corée du Nord menace le Japon en raison du renforcement « imprudent » de ses capacités militaires",
+  "url": "https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html",
+  "vu": "2026-12-23T02:47:06+00:00"
  },
  "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html": {
   "anciens_titres": [],
@@ -32820,6 +32857,14 @@
   "url": "https://www.ouest-france.fr/cinema/budget-2027-canal-lance-une-procedure-de-resiliation-des-accords-de-financement-du-cinema-apres-une-hausse-de-la-tva-sur-la-tele-payante-423d39da-fd5d-11f1-a606-fb5dc38b9a4b",
   "vu": "2026-12-21T21:36:45+00:00"
  },
+ "https://www.ouest-france.fr/cinema/clint-eastwood-le-cow-boy-sans-nom-devenu-legende-dhollywood-est-mort-c4914080-7330-11ee-a00f-d55111ba52f2": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-23T02:23:08+00:00",
+  "titre": "Clint Eastwood, le « cow-boy sans nom » devenu légende d’Hollywood, est mort",
+  "url": "https://www.ouest-france.fr/cinema/clint-eastwood-le-cow-boy-sans-nom-devenu-legende-dhollywood-est-mort-c4914080-7330-11ee-a00f-d55111ba52f2",
+  "vu": "2026-12-23T02:47:06+00:00"
+ },
  "https://www.ouest-france.fr/culture/bande-dessinee/le-belge-francois-walthery-figure-de-la-bande-dessinee-et-createur-du-personnage-de-natacha-est-mort-a-lage-de-80-ans-24657a9e-fbe1-11f1-a606-fb5dc38b9a4b": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -34151,6 +34196,14 @@
   "titre": "Temps calme et sec, bancs de brouillard… À quelle météo faut-il s’attendre pour le réveillon et le jour de Noël ?",
   "url": "https://www.ouest-france.fr/meteo/temps-calme-et-sec-bancs-de-brouillard-a-quelle-meteo-faut-il-sattendre-pour-le-reveillon-et-le-jour-de-noel-38ad88e2-fe21-11f1-83ca-55352d6cd7ec",
   "vu": "2026-12-22T17:40:56+00:00"
+ },
+ "https://www.ouest-france.fr/monde/bresil/bresil-sao-paulo-bat-son-record-annuel-de-chaleur-avec-35-5c-9679383c-fe75-11f1-941a-fad2d65d6924": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-23T02:25:12+00:00",
+  "titre": "Brésil : São Paulo bat son record annuel de chaleur avec 35,5°C",
+  "url": "https://www.ouest-france.fr/monde/bresil/bresil-sao-paulo-bat-son-record-annuel-de-chaleur-avec-35-5c-9679383c-fe75-11f1-941a-fad2d65d6924",
+  "vu": "2026-12-23T02:47:06+00:00"
  },
  "https://www.ouest-france.fr/monde/cambodge/au-cambodge-une-figure-de-lopposition-perd-un-proces-en-diffamation-e2e2b780-fcc6-11f1-a606-fb5dc38b9a4b": {
   "anciens_titres": [],
@@ -38971,6 +39024,14 @@
   "titre": "Seizième vol d'essai du Starship: nouveau pari réussi pour SpaceX",
   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-seizi%C3%A8me-vol-d-essai-du-starship-nouveau-pari-r%C3%A9ussi-pour-l-entreprise-spacex",
   "vu": "2026-12-22T20:39:39+00:00"
+ },
+ "https://www.rfi.fr/fr/am%C3%A9riques/20261223-clint-eastwood-mort-d-un-monument-de-l-histoire-du-cin%C3%A9ma": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-23T01:51:26+00:00",
+  "titre": "Clint Eastwood: mort à 96 ans d’un monument de l’histoire du cinéma",
+  "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261223-clint-eastwood-mort-d-un-monument-de-l-histoire-du-cin%C3%A9ma",
+  "vu": "2026-12-23T02:47:06+00:00"
  },
  "https://www.rfi.fr/fr/asie-pacifique/20261219-australie-des-p%C3%A9nuries-chez-la-cha%C3%AEne-de-supermarch%C3%A9s-woolworth-apr%C3%A8s-une-cyberattaque": {
   "anciens_titres": [],

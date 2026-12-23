@@ -879,14 +879,6 @@
   "url": "https://www.20minutes.fr/arts-stars/insolite/4271444-20261221-pays-loire-sapin-noel-kidnappe-reapparait-comme-magie-guirlande-lumineuse",
   "vu": "2026-12-21T14:51:16+00:00"
  },
- "https://www.20minutes.fr/arts-stars/medias/4271052-20261218-cnews-lit-antenne-communique-arcom-pointant-propos-caractere-discriminatoire-tenus-chaine": {
-  "anciens_titres": [],
-  "media": "20minutes",
-  "publie": "2026-12-18T20:10:40+00:00",
-  "titre": "CNews lit à l’antenne un communiqué de l’Arcom pointant des « propos à caractère discriminatoire » tenus sur la chaîne",
-  "url": "https://www.20minutes.fr/arts-stars/medias/4271052-20261218-cnews-lit-antenne-communique-arcom-pointant-propos-caractere-discriminatoire-tenus-chaine",
-  "vu": "2026-12-18T23:58:06+00:00"
- },
  "https://www.20minutes.fr/arts-stars/medias/4271125-20261219-site-internet-journal-dimanche-victime-cyberattaque-depuis-plusieurs-jours": {
   "anciens_titres": [],
   "media": "20minutes",
@@ -1215,6 +1207,14 @@
   "url": "https://www.20minutes.fr/high-tech/by-the-web/4271100-20261219-marre-noel-maire-rn-saisit-education-nationale-chanson-maternelle",
   "vu": "2026-12-19T15:59:43+00:00"
  },
+ "https://www.20minutes.fr/high-tech/sciences/4271756-20261223-spacex-fusee-starship-elon-musk-reussit-retour-historique-terre": {
+  "anciens_titres": [],
+  "media": "20minutes",
+  "publie": "2026-12-22T23:48:37+00:00",
+  "titre": "SpaceX : La fusée Starship d’Elon Musk réussit un retour historique sur Terre",
+  "url": "https://www.20minutes.fr/high-tech/sciences/4271756-20261223-spacex-fusee-starship-elon-musk-reussit-retour-historique-terre",
+  "vu": "2026-12-23T00:51:26+00:00"
+ },
  "https://www.20minutes.fr/justice/4270989-20261220-periscolaire-comme-si-detruisait-preuves-immense-desarroi-familles-face-delais-justice": {
   "anciens_titres": [],
   "media": "20minutes",
@@ -1336,16 +1336,6 @@
   "titre": "Corée du Nord : Kim Jong-un annonce de nouvelles mesures de dissuasion nucléaire",
   "url": "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire",
   "vu": "2026-12-22T00:51:28+00:00"
- },
- "https://www.20minutes.fr/monde/etats-unis/4271056-20261219-etats-unis-accuse-meurtre-patron-assurance-luigi-mangione-condamne-35-ans-prison": {
-  "anciens_titres": [
-   "Etats-Unis : Accusé du meurtre d’un patron d’assurance, Luigi Mangione condamné à 35 ans de prison"
-  ],
-  "media": "20minutes",
-  "publie": "2026-12-18T23:19:52+00:00",
-  "titre": "États-Unis : Accusé du meurtre d’un patron d’assurance, Luigi Mangione condamné à 35 ans de prison",
-  "url": "https://www.20minutes.fr/monde/etats-unis/4271056-20261219-etats-unis-accuse-meurtre-patron-assurance-luigi-mangione-condamne-35-ans-prison",
-  "vu": "2026-12-18T23:58:06+00:00"
  },
  "https://www.20minutes.fr/monde/etats-unis/4271058-20261219-etats-unis-trump-annonce-rencontre-kim-jong-annee-prochaine": {
   "anciens_titres": [],
@@ -4554,14 +4544,6 @@
   "titre": "Guerre en Ukraine: d'après le Wall Street Journal, les autorités européennes affichent désormais une certaine méfiance envers les États-Unis",
   "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-guerre-en-ukraine-d-apres-le-wall-street-journal-les-autorites-europeennes-affichent-desormais-une-certaine-mefiance-envers-les-etats-unis_VN-202612200387.html",
   "vu": "2026-12-20T22:41:44+00:00"
- },
- "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-meurtre-d-un-patron-d-assurance-aux-etats-unis-luigi-mangione-condamne-a-35-ans-de-prison_VN-202612180917.html": {
-  "anciens_titres": [],
-  "media": "bfmtv",
-  "publie": "2026-12-18T23:06:12+00:00",
-  "titre": "Meurtre d'un patron d'assurance aux États-Unis: Luigi Mangione condamné à 35 ans de prison",
-  "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-meurtre-d-un-patron-d-assurance-aux-etats-unis-luigi-mangione-condamne-a-35-ans-de-prison_VN-202612180917.html",
-  "vu": "2026-12-18T23:58:06+00:00"
  },
  "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-new-york-un-gouffre-beant-se-forme-dans-les-rues-de-brooklyn_VN-202612190255.html": {
   "anciens_titres": [],
@@ -11581,14 +11563,6 @@
   "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261222-chute-des-recettes-p%C3%A9troli%C3%A8res-p%C3%A9nuries-de-gaz-l-impasse-budg%C3%A9taire-de-l-iran",
   "vu": "2026-12-22T09:18:08+00:00"
  },
- "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261218-sapins-effac%C3%A9s-march%C3%A9s-attaqu%C3%A9s-comment-la-d%C3%A9sinformation-d%C3%A9tourne-les-f%C3%AAtes-de-fin-d-ann%C3%A9e": {
-  "anciens_titres": [],
-  "media": "france24",
-  "publie": "2026-12-18T22:12:23+00:00",
-  "titre": "Sapins effacés, marchés attaqués : comment la désinformation détourne les fêtes de Noël",
-  "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261218-sapins-effac%C3%A9s-march%C3%A9s-attaqu%C3%A9s-comment-la-d%C3%A9sinformation-d%C3%A9tourne-les-f%C3%AAtes-de-fin-d-ann%C3%A9e",
-  "vu": "2026-12-18T23:58:06+00:00"
- },
  "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261218-en-c%C3%B4te-d-ivoire-la-justice-invalide-la-r%C3%A9%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda": {
   "anciens_titres": [],
   "media": "france24",
@@ -11622,14 +11596,6 @@
   "titre": "Le fils du maréchal Haftar, nouveau chef militaire de l'est de la Libye",
   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261221-le-fils-du-mar%C3%A9chal-haftar-prend-la-t%C3%AAte-de-l-arm%C3%A9e-libyenne",
   "vu": "2026-12-21T22:36:37+00:00"
- },
- "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261218-la-pr%C3%A9sidentielle-va-t-elle-g%C3%A2cher-les-f%C3%AAtes-de-fin-d-ann%C3%A9e": {
-  "anciens_titres": [],
-  "media": "france24",
-  "publie": "2026-12-18T22:51:14+00:00",
-  "titre": "La présidentielle va-t-elle gâcher les fêtes de fin d'année?",
-  "url": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261218-la-pr%C3%A9sidentielle-va-t-elle-g%C3%A2cher-les-f%C3%AAtes-de-fin-d-ann%C3%A9e",
-  "vu": "2026-12-18T23:58:06+00:00"
  },
  "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261222-l-afd-au-pouvoir-en-saxe-anhalt-un-laboratoire-pour-l-extr%C3%AAme-droite": {
   "anciens_titres": [],
@@ -12219,14 +12185,6 @@
   "titre": "Handball : l'équipe de France féminine sacrée championne d'Europe",
   "url": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin",
   "vu": "2026-12-20T19:37:08+00:00"
- },
- "https://www.france24.com/fr/vid%C3%A9o/20261218-mamane-et-michel-gohou-le-pouvoir-du-rire-en-afrique-entre-satire-et-solidarit%C3%A9": {
-  "anciens_titres": [],
-  "media": "france24",
-  "publie": "2026-12-18T22:30:20+00:00",
-  "titre": "Mamane et Michel Gohou : le pouvoir du rire en Afrique, entre satire et solidarité",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-mamane-et-michel-gohou-le-pouvoir-du-rire-en-afrique-entre-satire-et-solidarit%C3%A9",
-  "vu": "2026-12-18T23:58:06+00:00"
  },
  "https://www.france24.com/fr/vid%C3%A9o/20261219-%C3%A0-paris-des-cort%C3%A8ges-sauvages-malgr%C3%A9-les-interdictions": {
   "anciens_titres": [],
@@ -15240,16 +15198,6 @@
   "titre": "Comment les autorités comptent-elles sécuriser les centres-villes, les centres commerciaux et les gares lors de la mobilisation du 19 décembre ?",
   "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-comment-les-autorites-comptent-elles-securiser-les-centres-villes-les-centres-commerciaux-et-les-gares_8334807.html",
   "vu": "2026-12-19T06:43:23+00:00"
- },
- "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-samedi-19-decembre-la-justice-confirme-l-interdiction-du-parcours-entre-republique-et-nation-a-paris_8335875.html": {
-  "anciens_titres": [
-   "Mobilisation du samedi 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris"
-  ],
-  "media": "francetvinfo",
-  "publie": "2026-12-18T23:11:19+00:00",
-  "titre": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris",
-  "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-samedi-19-decembre-la-justice-confirme-l-interdiction-du-parcours-entre-republique-et-nation-a-paris_8335875.html",
-  "vu": "2026-12-18T23:58:06+00:00"
  },
  "https://www.franceinfo.fr/societe/manifestations/reportage-ils-sont-en-train-de-tuer-tout-le-commerce-des-commercants-parisiens-resignes-a-l-aube-d-une-nouvelle-journee-de-mobilisation_8335761.html": {
   "anciens_titres": [],
@@ -19545,6 +19493,14 @@
   "url": "https://www.lefigaro.fr/flash-actu/turquie-une-grue-de-chantier-s-ecrase-sur-un-immeuble-de-six-etages-20261222",
   "vu": "2026-12-22T16:45:21+00:00"
  },
+ "https://www.lefigaro.fr/flash-actu/washington-annonce-un-accord-avec-le-bresil-pour-mettre-fin-a-un-differend-diplomatique-20261223": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-22T23:15:45+00:00",
+  "titre": "Washington annonce un accord avec le Brésil pour mettre fin à un différend diplomatique",
+  "url": "https://www.lefigaro.fr/flash-actu/washington-annonce-un-accord-avec-le-bresil-pour-mettre-fin-a-un-differend-diplomatique-20261223",
+  "vu": "2026-12-23T00:51:26+00:00"
+ },
  "https://www.lefigaro.fr/flash-eco/le-congres-americain-adopte-des-restrictions-a-l-exportation-de-puces-avec-la-chine-dans-le-viseur-20261221": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -19744,6 +19700,14 @@
   "titre": "Gaza, Iran et aide militaire : aux États-Unis, Gadi Eisenkot va tenter d’amadouer Donald Trump",
   "url": "https://www.lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222",
   "vu": "2026-12-22T14:45:56+00:00"
+ },
+ "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-23T00:19:41+00:00",
+  "titre": "Guerre en Iran : Donald Trump assure que les États-Unis et Israël n’ont «pas de plan immédiat»",
+  "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
+  "vu": "2026-12-23T00:51:26+00:00"
  },
  "https://www.lefigaro.fr/international/guerre-en-ukraine-la-ville-de-zaporijjia-est-confrontee-a-une-situation-extremement-difficile-affirme-volodymyr-zelensky-20261222": {
   "anciens_titres": [],
@@ -20464,6 +20428,14 @@
   "titre": "Cinquante ans après le sauvetage de Ramsès II, les rayons gamma continuent à protéger le patrimoine",
   "url": "https://www.lefigaro.fr/sciences/cinquante-ans-apres-le-sauvetage-de-ramses-ii-les-rayons-gamma-continuent-a-proteger-le-patrimoine-20261220",
   "vu": "2026-12-20T21:43:54+00:00"
+ },
+ "https://www.lefigaro.fr/sciences/en-bolivie-des-crues-liees-a-el-nino-font-six-morts-et-piegent-35-personnes-dans-une-mine-20261223": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-22T23:33:55+00:00",
+  "titre": "En Bolivie, des crues liées à El Niño font six morts et piègent 35 personnes dans une mine",
+  "url": "https://www.lefigaro.fr/sciences/en-bolivie-des-crues-liees-a-el-nino-font-six-morts-et-piegent-35-personnes-dans-une-mine-20261223",
+  "vu": "2026-12-23T00:51:26+00:00"
  },
  "https://www.lefigaro.fr/secteur/high-tech/banques-multinationales-gouvernements-le-monde-submerge-par-une-deferlante-de-cyberattaques-a-l-approche-de-noel-20261221": {
   "anciens_titres": [],
@@ -21993,6 +21965,14 @@
   "url": "https://www.lemonde.fr/idees/article/2026/12/22/budget-2027-un-timide-retour-a-la-raison-s-est-empare-de-la-representation-politique-quatre-mois-avant-l-election-presidentielle_6824501_3232.html",
   "vu": "2026-12-22T15:44:16+00:00"
  },
+ "https://www.lemonde.fr/idees/article/2026/12/22/de-kant-au-code-que-font-des-philosophes-dans-les-entreprises-d-ia_6824473_3232.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-22T07:00:08+00:00",
+  "titre": "De Kant au code : que font des philosophes dans les entreprises d’IA ?",
+  "url": "https://www.lemonde.fr/idees/article/2026/12/22/de-kant-au-code-que-font-des-philosophes-dans-les-entreprises-d-ia_6824473_3232.html",
+  "vu": "2026-12-23T00:51:26+00:00"
+ },
  "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html": {
   "anciens_titres": [],
   "media": "lemonde",
@@ -22402,6 +22382,14 @@
   "url": "https://www.lemonde.fr/international/article/2026/12/22/cuba-exsangue-economiquement-vit-sous-la-menace-d-une-intervention-militaire-americaine_6824405_3210.html",
   "vu": "2026-12-22T11:13:37+00:00"
  },
+ "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-22T21:51:59+00:00",
+  "titre": "Donald Trump nomme un nouveau directeur de la communication de la Maison Blanche",
+  "url": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html",
+  "vu": "2026-12-23T00:51:26+00:00"
+ },
  "https://www.lemonde.fr/international/article/2026/12/22/en-coree-du-sud-un-professeur-cree-la-polemique-en-evoquant-les-dates-de-naissance-d-anciens-dirigeants-nord-coreens_6824533_3210.html": {
   "anciens_titres": [],
   "media": "lemonde",
@@ -22425,6 +22413,14 @@
   "titre": "En Italie, l’opposition de gauche surmonte ses divisions sur l’Ukraine en vue des élections législatives",
   "url": "https://www.lemonde.fr/international/article/2026/12/22/en-italie-l-opposition-de-gauche-surmonte-ses-divisions-sur-l-ukraine-en-vue-des-elections-legislatives_6824552_3210.html",
   "vu": "2026-12-22T20:39:39+00:00"
+ },
+ "https://www.lemonde.fr/international/article/2026/12/22/en-slovenie-l-adoption-d-une-loi-visant-les-financements-etrangers-des-ong-ravive-les-craintes-d-une-derive-autoritaire_6824563_3210.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-22T19:58:29+00:00",
+  "titre": "En Slovénie, l’adoption d’une loi visant les financements étrangers des ONG ravive les craintes d’une dérive autoritaire",
+  "url": "https://www.lemonde.fr/international/article/2026/12/22/en-slovenie-l-adoption-d-une-loi-visant-les-financements-etrangers-des-ong-ravive-les-craintes-d-une-derive-autoritaire_6824563_3210.html",
+  "vu": "2026-12-23T00:51:26+00:00"
  },
  "https://www.lemonde.fr/international/article/2026/12/22/explosion-au-port-de-beyrouth-l-ex-president-michel-aoun-accuse-la-justice-libanaise-de-brader-le-sang-des-victimes_6824518_3210.html": {
   "anciens_titres": [],
@@ -22663,6 +22659,14 @@
   "titre": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; Kiev visée par une attaque de missiles balistiques",
   "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html",
   "vu": "2026-12-22T20:39:39+00:00"
+ },
+ "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-23T00:07:19+00:00",
+  "titre": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles",
+  "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html",
+  "vu": "2026-12-23T00:51:26+00:00"
  },
  "https://www.lemonde.fr/international/video/2026/12/21/iran-l-histoire-d-arefeh-azimi-une-adolescente-de-13-ans-qui-a-fait-irruption-sur-un-terrain-de-football_6824114_3210.html": {
   "anciens_titres": [],
@@ -26400,6 +26404,14 @@
   "url": "https://www.leparisien.fr/international/espagne/espagne-la-droite-et-lextreme-droite-signent-un-accord-pour-diriger-le-parlement-les-negociations-gouvernementales-se-poursuivent-21-12-2026-FDB3Z3AMFVH2TJ2XWZ6QN3JM6M.php",
   "vu": "2026-12-21T17:38:03+00:00"
  },
+ "https://www.leparisien.fr/international/etats-unis/chutes-de-neige-importantes-vents-destructeurs-et-possibles-tornades-aux-etats-unis-les-aeroports-se-preparent-a-un-noel-tres-tempetueux-23-12-2026-5HPDQKQTM5DT3JWAFESJXBDH3I.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "« Chutes de neige importantes, vents destructeurs et possibles tornades » : aux États-Unis, les aéroports se préparent à un Noël très tempétueux",
+  "url": "https://www.leparisien.fr/international/etats-unis/chutes-de-neige-importantes-vents-destructeurs-et-possibles-tornades-aux-etats-unis-les-aeroports-se-preparent-a-un-noel-tres-tempetueux-23-12-2026-5HPDQKQTM5DT3JWAFESJXBDH3I.php",
+  "vu": "2026-12-23T00:51:26+00:00"
+ },
  "https://www.leparisien.fr/international/etats-unis/elon-musk-a-commence-a-offrir-deux-actions-de-spacex-a-chaque-enfant-des-etats-unis-en-les-versant-sur-les-comptes-trump-22-12-2026-DSP3BVVAL5BLLFL6RZY3ZBFFZE.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -28066,6 +28078,14 @@
   "titre": "NBA : Victor Wembanyama et les Spurs encaissent leur sixième défaite de la saison",
   "url": "https://www.leparisien.fr/sports/basket/nba-victor-wembanyama-et-les-spurs-encaissent-leur-sixieme-defaite-de-la-saison-19-12-2026-RCPR56HPDVD5PDLNM3HL5AJWHU.php",
   "vu": "2026-12-19T08:36:14+00:00"
+ },
+ "https://www.leparisien.fr/sports/basket/offre-a-13-milliards-de-dollars-proprietaire-heritiere-de-lempire-walmart-tout-ce-quil-faut-savoir-sur-la-nouvelle-equipe-nba-a-las-vegas-23-12-2026-4TLFY7F3HRAXFEEU3WAYE2F5OY.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Offre à 13 milliards de dollars, propriétaire héritière de l’empire Walmart : tout ce qu’il faut savoir sur la nouvelle équipe NBA à Las Vegas",
+  "url": "https://www.leparisien.fr/sports/basket/offre-a-13-milliards-de-dollars-proprietaire-heritiere-de-lempire-walmart-tout-ce-quil-faut-savoir-sur-la-nouvelle-equipe-nba-a-las-vegas-23-12-2026-4TLFY7F3HRAXFEEU3WAYE2F5OY.php",
+  "vu": "2026-12-23T00:51:26+00:00"
  },
  "https://www.leparisien.fr/sports/basket/veritable-icone-du-basket-francais-tony-parker-sera-intronise-au-hall-of-fame-de-la-federation-internationale-lete-prochain-21-12-2026-NROCNPNSUNG3PJRJ36XYL3JG6Q.php": {
   "anciens_titres": [],
@@ -39088,14 +39108,6 @@
   "url": "https://www.rfi.fr/fr/environnement/20261222-davide-faranda-climatologue-on-ne-fait-pas-le-lien-entre-le-climat-et-les-col%C3%A8res-sociales",
   "vu": "2026-12-22T08:02:12+00:00"
  },
- "https://www.rfi.fr/fr/europe/20261218-au-moins-15-migrants-tous-des-femmes-et-enfants-morts-dans-un-naufrage-%C3%A0-lampedusa": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-18T21:54:46+00:00",
-  "titre": "Au moins 15 migrants, tous des femmes et enfants, morts dans un naufrage à Lampedusa",
-  "url": "https://www.rfi.fr/fr/europe/20261218-au-moins-15-migrants-tous-des-femmes-et-enfants-morts-dans-un-naufrage-%C3%A0-lampedusa",
-  "vu": "2026-12-18T23:58:06+00:00"
- },
  "https://www.rfi.fr/fr/europe/20261219-adolescentes-manipul%C3%A9es-par-la-russie-pour-tuer-des-soldats-ukraniensdol": {
   "anciens_titres": [],
   "media": "rfi",
@@ -39290,14 +39302,6 @@
   "url": "https://www.rfi.fr/fr/europe/20261222-volodymyr-zelensky-et-donald-trump-se-sont-entretenus-avant-les-tr%C3%AAves-de-fin-d-ann%C3%A9e-en-ukraine",
   "vu": "2026-12-22T17:40:56+00:00"
  },
- "https://www.rfi.fr/fr/france/20261218-france-des-lyc%C3%A9ens-envoy%C3%A9s-en-volontariat-dans-l-arm%C3%A9e-isra%C3%A9lienne": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-18T23:04:35+00:00",
-  "titre": "France : des lycéens envoyés en volontariat dans l'armée israélienne",
-  "url": "https://www.rfi.fr/fr/france/20261218-france-des-lyc%C3%A9ens-envoy%C3%A9s-en-volontariat-dans-l-arm%C3%A9e-isra%C3%A9lienne",
-  "vu": "2026-12-18T23:58:06+00:00"
- },
  "https://www.rfi.fr/fr/france/20261219-france-magasin-embl%C3%A9matique-de-paris-le-bhv-marais-va-%C3%AAtre-plac%C3%A9-en-liquidation-judiciaire": {
   "anciens_titres": [],
   "media": "rfi",
@@ -39399,14 +39403,6 @@
   "titre": "ONU: le Conseil de sécurité recommande de nommer Catherine Pollard secrétaire générale par intérim",
   "url": "https://www.rfi.fr/fr/monde/20261221-onu-le-conseil-de-s%C3%A9curit%C3%A9-recommande-de-nommer-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
   "vu": "2026-12-21T22:36:37+00:00"
- },
- "https://www.rfi.fr/fr/moyen-orient/20261218-gaza-gadi-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-18T22:51:01+00:00",
-  "titre": "Gaza : Gadi Eisenkot exclut un retrait israélien «dans un avenir proche»",
-  "url": "https://www.rfi.fr/fr/moyen-orient/20261218-gaza-gadi-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche",
-  "vu": "2026-12-18T23:58:06+00:00"
  },
  "https://www.rfi.fr/fr/moyen-orient/20261219-%C3%A0-gaza-plus-de-6000-personnes-sont-toujours-dans-l-attente-d-une-proth%C3%A8se-alerte-l-oms": {
   "anciens_titres": [],
@@ -39625,6 +39621,14 @@
   "url": "https://www.rfi.fr/fr/moyen-orient/20261222-%C3%A9gypte-d%C3%A9couverte-d-une-tombe-li%C3%A9e-%C3%A0-la-famille-de-rams%C3%A8s-ii",
   "vu": "2026-12-22T09:18:08+00:00"
  },
+ "https://www.rfi.fr/fr/moyen-orient/20261222-en-cisjordanie-occup%C3%A9e-les-premi%C3%A8res-d%C3%A9cisions-de-gadi-eisenkot-suscitent-la-col%C3%A8re-des-colons": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-22T23:43:05+00:00",
+  "titre": "En Cisjordanie occupée, les premières décisions de Gadi Eisenkot suscitent la colère des colons",
+  "url": "https://www.rfi.fr/fr/moyen-orient/20261222-en-cisjordanie-occup%C3%A9e-les-premi%C3%A8res-d%C3%A9cisions-de-gadi-eisenkot-suscitent-la-col%C3%A8re-des-colons",
+  "vu": "2026-12-23T00:51:26+00:00"
+ },
  "https://www.rfi.fr/fr/moyen-orient/20261222-gadi-eisenkot-face-%C3%A0-donald-trump-reconstruire-la-relation-sp%C3%A9ciale-entre-isra%C3%ABl-et-washington": {
   "anciens_titres": [],
   "media": "rfi",
@@ -39681,14 +39685,6 @@
   "url": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261222-explosion-serbie-dependance-europe-explosifs-tnt",
   "vu": "2026-12-22T09:18:08+00:00"
  },
- "https://www.rfi.fr/fr/podcasts/chronique-des-m%C3%A9dias/20261218-bataille-id%C3%A9ologique-contre-l-audiovisuel-public-en-allemagne": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-18T23:02:36+00:00",
-  "titre": "Bataille idéologique contre l'audiovisuel public en Allemagne",
-  "url": "https://www.rfi.fr/fr/podcasts/chronique-des-m%C3%A9dias/20261218-bataille-id%C3%A9ologique-contre-l-audiovisuel-public-en-allemagne",
-  "vu": "2026-12-18T23:58:06+00:00"
- },
  "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261222-le-charbon-est-cher-mais-il-se-vend-toujours-tr%C3%A8s-bien": {
   "anciens_titres": [],
   "media": "rfi",
@@ -39696,22 +39692,6 @@
   "titre": "Le charbon est cher, mais il se vend toujours très bien",
   "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261222-le-charbon-est-cher-mais-il-se-vend-toujours-tr%C3%A8s-bien",
   "vu": "2026-12-22T06:55:48+00:00"
- },
- "https://www.rfi.fr/fr/podcasts/chronique-des-transports/20261218-l-ann%C3%A9e-bilan-du-transport-de-marchandises": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-18T23:41:06+00:00",
-  "titre": "L'année bilan du transport de marchandises",
-  "url": "https://www.rfi.fr/fr/podcasts/chronique-des-transports/20261218-l-ann%C3%A9e-bilan-du-transport-de-marchandises",
-  "vu": "2026-12-18T23:58:06+00:00"
- },
- "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261218-brisure-le-grand-fracas-de-g%C3%A9rard-garouste-a-la-galerie-templon-%C3%A0-paris": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-18T23:01:35+00:00",
-  "titre": "Brisure, le grand fracas de Gérard Garouste a la galerie Templon à Paris",
-  "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261218-brisure-le-grand-fracas-de-g%C3%A9rard-garouste-a-la-galerie-templon-%C3%A0-paris",
-  "vu": "2026-12-18T23:58:06+00:00"
  },
  "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261221-herv%C3%A9-bourhis-signe-ringo-une-bande-dessin%C3%A9e-sur-ringo-starr-l-%C3%A2me-des-beatles": {
   "anciens_titres": [],
@@ -39816,30 +39796,6 @@
   "titre": "Centrafrique: après la «Journée sans information», les journalistes toujours menacés",
   "url": "https://www.rfi.fr/fr/podcasts/menaces-sur-l-information/20261219-centrafrique-apr%C3%A8s-la-journ%C3%A9e-sans-information-les-journalistes-toujours-menac%C3%A9s",
   "vu": "2026-12-19T10:28:35+00:00"
- },
- "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261218-s%C3%A9n%C3%A9gal-une-r%C3%A9trospective-pour-red%C3%A9couvrir-l-%C5%93uvre-de-l-architecte-cheikh-ngom": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-18T23:39:33+00:00",
-  "titre": "Sénégal: une rétrospective pour redécouvrir l’œuvre de l’architecte Cheikh Ngom",
-  "url": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261218-s%C3%A9n%C3%A9gal-une-r%C3%A9trospective-pour-red%C3%A9couvrir-l-%C5%93uvre-de-l-architecte-cheikh-ngom",
-  "vu": "2026-12-18T23:58:06+00:00"
- },
- "https://www.rfi.fr/fr/podcasts/reportage-culture/20261218-xxx-nazisme-et-colonialisme-%C3%A0-berlin-une-exposition-explore-les-diverses-formes-du-mal": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-18T23:17:20+00:00",
-  "titre": "Nazisme et colonialisme, à Berlin, une exposition explore les diverses formes du mal",
-  "url": "https://www.rfi.fr/fr/podcasts/reportage-culture/20261218-xxx-nazisme-et-colonialisme-%C3%A0-berlin-une-exposition-explore-les-diverses-formes-du-mal",
-  "vu": "2026-12-18T23:58:06+00:00"
- },
- "https://www.rfi.fr/fr/podcasts/reportage-international/20261218-%C3%A0-cuba-la-crise-%C3%A9nerg%C3%A9tique-acc%C3%A9l%C3%A8re-la-transition-vers-le-solaire": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-18T23:03:36+00:00",
-  "titre": "À Cuba, la crise énergétique accélère la transition vers le solaire",
-  "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261218-%C3%A0-cuba-la-crise-%C3%A9nerg%C3%A9tique-acc%C3%A9l%C3%A8re-la-transition-vers-le-solaire",
-  "vu": "2026-12-18T23:58:06+00:00"
  },
  "https://www.rfi.fr/fr/podcasts/reportage-international/20261220-russie-sous-la-menace-constante-des-frappes-ukrainiennes-belgorod-ville-us%C3%A9e-et-transform%C3%A9e": {
   "anciens_titres": [],

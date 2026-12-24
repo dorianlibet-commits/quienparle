@@ -1937,14 +1937,6 @@
   "url": "https://www.20minutes.fr/societe/4270743-20261220-piscine-preferee-france-nageur-allemand-veut-tester-tous-bassins-europe",
   "vu": "2026-12-20T07:46:44+00:00"
  },
- "https://www.20minutes.fr/societe/4271140-20261220-mobilisation-19-decembre-quelques-tensions-incidents-niveau-17-octobre": {
-  "anciens_titres": [],
-  "media": "20minutes",
-  "publie": "2026-12-20T01:35:37+00:00",
-  "titre": "Mobilisation du 19 décembre : Quelques tensions mais pas d’incidents du niveau du 17 octobre",
-  "url": "https://www.20minutes.fr/societe/4271140-20261220-mobilisation-19-decembre-quelques-tensions-incidents-niveau-17-octobre",
-  "vu": "2026-12-20T01:43:16+00:00"
- },
  "https://www.20minutes.fr/societe/4271168-20261220-manifestations-commercants-perdu-40-chiffre-affaires-samedi-rapport-an-dernier": {
   "anciens_titres": [],
   "media": "20minutes",
@@ -23584,6 +23576,14 @@
   "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
   "vu": "2026-12-24T00:50:34+00:00"
  },
+ "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-23T21:04:34+00:00",
+  "titre": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
+  "url": "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html",
+  "vu": "2026-12-24T01:56:43+00:00"
+ },
  "https://www.lemonde.fr/international/article/2026/12/23/un-adolescent-tue-et-des-dizaines-de-palestiniens-arretes-lors-de-raids-israeliens-en-cisjordanie-occupee_6824668_3210.html": {
   "anciens_titres": [],
   "media": "lemonde",
@@ -23885,6 +23885,14 @@
   "titre": "« Quel livre aimez-vous le plus offrir en 2026 ? » Seize journalistes du « Monde » dévoilent l’ouvrage qu’ils adorent partager",
   "url": "https://www.lemonde.fr/livres/article/2026/12/21/quel-livre-aimez-vous-le-plus-offrir-en-2026-seize-journalistes-du-monde-devoilent-l-ouvrage-qu-ils-adorent-partager_6823877_3260.html",
   "vu": "2026-12-21T12:52:50+00:00"
+ },
+ "https://www.lemonde.fr/livres/article/2026/12/23/dans-le-maillon-fort-l-ecrivain-et-resistant-nuto-revelli-redonne-voix-au-ch-ur-des-paysannes-du-piemont_6824912_3260.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-23T18:00:09+00:00",
+  "titre": "Dans « Le Maillon fort », l’écrivain et résistant Nuto Revelli redonne voix au chœur des paysannes du Piémont",
+  "url": "https://www.lemonde.fr/livres/article/2026/12/23/dans-le-maillon-fort-l-ecrivain-et-resistant-nuto-revelli-redonne-voix-au-ch-ur-des-paysannes-du-piemont_6824912_3260.html",
+  "vu": "2026-12-24T01:56:43+00:00"
  },
  "https://www.lemonde.fr/m-le-mag/article/2026/12/20/pres-de-nantes-un-diner-pour-sensibiliser-des-patrons-a-la-reinsertion-d-anciens-detenus-les-entreprises-sont-le-dernier-lieu-qui-fait-societe_6823680_4500055.html": {
   "anciens_titres": [],
@@ -28278,6 +28286,14 @@
   "titre": "Guerre en Ukraine : « Sinon il n’y aura plus aucun F-16 en vol », les Pays-Bas vont réparer des chasseurs de Kiev à la place de la Belgique",
   "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-sinon-il-ny-aura-plus-aucun-f-16-en-vol-les-pays-bas-vont-reparer-des-chasseurs-de-kiev-a-la-place-de-la-belgique-22-12-2026-5MNADL5E5RDGLMKIVGIBJLYD7Q.php",
   "vu": "2026-12-22T04:47:31+00:00"
+ },
+ "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-spacex-reconnait-avoir-limite-lacces-a-starlink-mais-assouplit-ses-restrictions-24-12-2026-3EOB5X7665HI5GPC4FNVLETSCQ.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Guerre en Ukraine : SpaceX reconnaît avoir limité l’accès à Starlink mais assouplit ses restrictions",
+  "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-spacex-reconnait-avoir-limite-lacces-a-starlink-mais-assouplit-ses-restrictions-24-12-2026-3EOB5X7665HI5GPC4FNVLETSCQ.php",
+  "vu": "2026-12-24T01:56:43+00:00"
  },
  "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-un-budget-record-pour-repondre-a-poutine-zelensky-approuve-100-milliards-deuros-de-depenses-militaires-pour-2027-23-12-2026-CPFAFLY2B5EUDNZHH4VXVADE6M.php": {
   "anciens_titres": [],
@@ -40000,13 +40016,13 @@
   "url": "https://www.radiofrance.fr/franceinter/podcasts/la-planete-des-sciences/la-planete-des-sciences-du-dimanche-20-decembre-2026-1978260",
   "vu": "2026-12-20T06:45:56+00:00"
  },
- "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-dimanche-20-decembre-2026-6002153": {
+ "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-jeudi-24-decembre-2026-3314840": {
   "anciens_titres": [],
   "media": "franceinter",
-  "publie": "2026-12-20T01:03:00+00:00",
-  "titre": "La playlist soundsystem de Valentine Chédebois",
-  "url": "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-dimanche-20-decembre-2026-6002153",
-  "vu": "2026-12-20T01:43:16+00:00"
+  "publie": "2026-12-24T01:03:00+00:00",
+  "titre": "La playlist soundsystem de Thierry Dupin",
+  "url": "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-jeudi-24-decembre-2026-3314840",
+  "vu": "2026-12-24T01:56:43+00:00"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-lundi-21-decembre-2026-6717898": {
   "anciens_titres": [],

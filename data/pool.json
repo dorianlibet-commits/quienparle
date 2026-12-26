@@ -11604,14 +11604,6 @@
   "url": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-militaire",
   "vu": "2026-12-25T09:15:23+00:00"
  },
- "https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord": {
-  "anciens_titres": [],
-  "media": "france24",
-  "publie": "2026-12-22T00:39:46+00:00",
-  "titre": "Kim Jong-un promet de renforcer les forces nucléaires de la Corée du Nord",
-  "url": "https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord",
-  "vu": "2026-12-22T02:51:13+00:00"
- },
  "https://www.france24.com/fr/asie-pacifique/20261223-inde-mineurs-paient-prix-fort-essor-charbon-chinakuri-catastrophe-explosion-travail": {
   "anciens_titres": [],
   "media": "france24",
@@ -20662,10 +20654,12 @@
   "vu": "2026-12-23T06:55:10+00:00"
  },
  "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "En Equateur, au moins huit morts après des inondations et des glissements de terrain liés à El Niño"
+  ],
   "media": "lemonde",
   "publie": "2026-12-25T23:04:39+00:00",
-  "titre": "En Equateur, au moins huit morts après des inondations et des glissements de terrain liés à El Niño",
+  "titre": "En Equateur, au moins dix-sept morts après des inondations et des glissements de terrain liés à El Niño",
   "url": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
   "vu": "2026-12-25T23:59:15+00:00"
  },
@@ -37517,6 +37511,14 @@
   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-le-documentaire-you-can-see-everything-sur-elizabeth-holmes-fait-sensation",
   "vu": "2026-12-25T12:07:09+00:00"
  },
+ "https://www.rfi.fr/fr/am%C3%A9riques/20261226-en-%C3%A9quateur-des-glissements-de-terrain-caus%C3%A9s-par-des-pluies-diluviennes-font-plusieurs-morts": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-26T03:26:22+00:00",
+  "titre": "En Équateur, des glissements de terrain causés par des pluies diluviennes font plusieurs morts",
+  "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-en-%C3%A9quateur-des-glissements-de-terrain-caus%C3%A9s-par-des-pluies-diluviennes-font-plusieurs-morts",
+  "vu": "2026-12-26T03:40:26+00:00"
+ },
  "https://www.rfi.fr/fr/asie-pacifique/20261222-cyberattaques-en-australie-des-criminels-opportunistes-en-cause-selon-le-renseignement": {
   "anciens_titres": [],
   "media": "rfi",
@@ -37917,11 +37919,12 @@
    "EN DIRECT - Guerre en Ukraine: Moscou accuse Kiev d'avoir violé la trêve de Noël plus de 3 000 fois",
    "EN DIRECT - Guerre en Ukraine: Moscou et Kiev dénoncent des violations à l'approche de la fin de la trêve de Noël",
    "EN DIRECT - Guerre en Ukraine: la trêve de Noël s'achève entre Moscou et Kiev",
-   "EN DIRECT - Fin de la trêve de Noël entre Moscou et Kiev, des explosions dans la capitale ukrainienne"
+   "EN DIRECT - Fin de la trêve de Noël entre Moscou et Kiev, des explosions dans la capitale ukrainienne",
+   "EN DIRECT - Fin de la trêve de Noël entre la Russie et l’Ukraine, Kiev visée par une attaque de missiles"
   ],
   "media": "rfi",
   "publie": "2026-12-25T06:15:13+00:00",
-  "titre": "EN DIRECT - Fin de la trêve de Noël entre la Russie et l’Ukraine, Kiev visée par une attaque de missiles",
+  "titre": "Guerre en Ukraine: fin de la trêve de Noël, Kiev visée par une «attaque de missiles balistiques»",
   "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
   "vu": "2026-12-25T06:57:42+00:00"
  },

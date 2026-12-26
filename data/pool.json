@@ -21786,10 +21786,12 @@
   "vu": "2026-12-25T19:17:21+00:00"
  },
  "https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Un groupe irakien pro-Iran revendique l’attaque menée jeudi au Koweït"
+  ],
   "media": "lemonde",
-  "publie": "2026-12-25T22:12:25+00:00",
-  "titre": "Un groupe irakien pro-Iran revendique l’attaque menée jeudi au Koweït",
+  "publie": "2026-12-25T22:12:24+00:00",
+  "titre": "Un groupe irakien pro-Iran revendique une attaque menée jeudi au Koweït",
   "url": "https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html",
   "vu": "2026-12-25T23:59:15+00:00"
  },
@@ -36623,6 +36625,14 @@
   "url": "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-mercredi-23-decembre-2026-4917526",
   "vu": "2026-12-23T01:55:52+00:00"
  },
+ "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-samedi-26-decembre-2026-7107663": {
+  "anciens_titres": [],
+  "media": "franceinter",
+  "publie": "2026-12-26T01:03:00+00:00",
+  "titre": "La playlist soundsystem de Jean-Baptiste Audibert",
+  "url": "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-samedi-26-decembre-2026-7107663",
+  "vu": "2026-12-26T01:55:37+00:00"
+ },
  "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-vendredi-25-decembre-2026-1844372": {
   "anciens_titres": [],
   "media": "franceinter",
@@ -37384,6 +37394,14 @@
   "titre": "Sénégal: Ousmane Sonko réagit à l’ouverture de l'enquête anti-corruption à son encontre",
   "url": "https://www.rfi.fr/fr/afrique/20261225-s%C3%A9n%C3%A9gal-ousmane-sonko-r%C3%A9agit-%C3%A0-l-ouverture-de-l-enqu%C3%AAte-anti-corruption-%C3%A0-son-encontre",
   "vu": "2026-12-25T08:07:15+00:00"
+ },
+ "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-26T01:09:24+00:00",
+  "titre": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
+  "url": "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
+  "vu": "2026-12-26T01:55:37+00:00"
  },
  "https://www.rfi.fr/fr/am%C3%A9riques/20261222-%C3%A9tats-unis-%C3%A0-l-americafest-john-mcentee-se-pose-en-rel%C3%A8ve-du-trumpisme": {
   "anciens_titres": [],

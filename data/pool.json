@@ -920,6 +920,14 @@
   "url": "https://www.20minutes.fr/arts-stars/culture/musique/4271601-20261222-dix-ans-apres-mort-george-michael-inspire-toujours-pop-stars",
   "vu": "2026-12-26T18:00:28+00:00"
  },
+ "https://www.20minutes.fr/arts-stars/culture/musique/4271742-20261222-vraiment-formule-magique-angele-peut-amener-carriere-vers-international": {
+  "anciens_titres": [],
+  "media": "20minutes",
+  "publie": "2026-12-22T18:27:52+00:00",
+  "titre": "« Il n’y a vraiment pas de formule magique »… Angèle peut-elle amener sa carrière vers l’international ?",
+  "url": "https://www.20minutes.fr/arts-stars/culture/musique/4271742-20261222-vraiment-formule-magique-angele-peut-amener-carriere-vers-international",
+  "vu": "2026-12-26T20:36:42+00:00"
+ },
  "https://www.20minutes.fr/arts-stars/insolite/4271607-20261225-apres-alsace-bretagne-veut-aussi-couple-playmobil-costume-traditionnel": {
   "anciens_titres": [],
   "media": "20minutes",
@@ -9205,6 +9213,14 @@
   "url": "https://www.cnews.fr/france/2026-12-26/presidentielle-voici-combien-danciens-premiers-ministres-ont-deja-ete-candidats",
   "vu": "2026-12-26T06:47:40+00:00"
  },
+ "https://www.cnews.fr/france/2026-12-26/rer-b-la-circulation-toujours-interrompue-au-sud-de-paris-la-reprise-encore": {
+  "anciens_titres": [],
+  "media": "cnews",
+  "publie": "2026-12-26T19:52:51+00:00",
+  "titre": "RER B : la circulation toujours interrompue au sud de Paris, la reprise encore incertaine",
+  "url": "https://www.cnews.fr/france/2026-12-26/rer-b-la-circulation-toujours-interrompue-au-sud-de-paris-la-reprise-encore",
+  "vu": "2026-12-26T20:36:42+00:00"
+ },
  "https://www.cnews.fr/france/2026-12-26/vagues-submersion-voici-les-quatre-departements-places-en-vigilance-jaune-ce": {
   "anciens_titres": [],
   "media": "cnews",
@@ -10639,6 +10655,14 @@
   "titre": "Guerre au Moyen-Orient : Bethléem fête Noël dans l'espoir de jours meilleurs",
   "url": "https://www.france24.com/fr/moyen-orient/20261224-violences-en-cisjordanie-bethl%C3%A9em-f%C3%AAte-no%C3%ABl-dans-l-espoir-de-jours-meilleurs",
   "vu": "2026-12-24T14:45:29+00:00"
+ },
+ "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-26T20:04:02+00:00",
+  "titre": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
+  "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
+  "vu": "2026-12-26T20:36:42+00:00"
  },
  "https://www.france24.com/fr/sciences/20261224-en-images-mexique-%C3%A9tats-unis-turquie-ph%C3%A9nom%C3%A8ne-super-lune-observ%C3%A9e-monde": {
   "anciens_titres": [],
@@ -12929,6 +12953,14 @@
   "titre": "Le nouveau Premier ministre israélien Gadi Eisenkot rencontre Donald Trump pour un premier échange",
   "url": "https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-rencontre-donald-trump-pour-un-premier-echange_8340749.html",
   "vu": "2026-12-22T23:32:06+00:00"
+ },
+ "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html": {
+  "anciens_titres": [],
+  "media": "francetvinfo",
+  "publie": "2026-12-26T20:07:12+00:00",
+  "titre": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
+  "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html",
+  "vu": "2026-12-26T20:36:42+00:00"
  },
  "https://www.franceinfo.fr/monde/onu/la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-de-l-onu-par-interim_8342042.html": {
   "anciens_titres": [],
@@ -17563,10 +17595,12 @@
   "vu": "2026-12-23T19:43:07+00:00"
  },
  "https://www.lefigaro.fr/meteo/de-250c-a-noel-a-de-la-neige-pour-le-nouvel-an-un-changement-de-temps-se-prepare-en-france-20261226": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "De 25°C à Noël à de la neige pour le Nouvel An… Un changement de temps se prépare en France"
+  ],
   "media": "lefigaro",
   "publie": "2026-12-26T18:11:45+00:00",
-  "titre": "De 25°C à Noël à de la neige pour le Nouvel An… Un changement de temps se prépare en France",
+  "titre": "De 25°C à Noël à de la neige pour le Nouvel An… Un changement de climat se prépare en France",
   "url": "https://www.lefigaro.fr/meteo/de-250c-a-noel-a-de-la-neige-pour-le-nouvel-an-un-changement-de-temps-se-prepare-en-france-20261226",
   "vu": "2026-12-26T19:13:47+00:00"
  },
@@ -23535,6 +23569,14 @@
   "url": "https://www.leparisien.fr/international/vague-de-chaleur-au-bresil-sao-paulo-bat-son-record-de-lannee-avec-355-c-jusqua-44-c-redoutes-a-rio-23-12-2026-XTG5VU7XKJABJO3ZRKUJJF7R2A.php",
   "vu": "2026-12-23T08:00:47+00:00"
  },
+ "https://www.leparisien.fr/intime/dans-le-lit-de-pauline-et-son-conjoint-le-desir-a-lepreuve-dun-parcours-pma-les-rapports-programmes-nous-ont-uses-26-12-2026-ROBYL2YVGJBDXNN347HXHDJK5M.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Dans le lit de Pauline et son conjoint, le désir à l’épreuve d’un parcours PMA : « Les rapports programmés nous ont usés »",
+  "url": "https://www.leparisien.fr/intime/dans-le-lit-de-pauline-et-son-conjoint-le-desir-a-lepreuve-dun-parcours-pma-les-rapports-programmes-nous-ont-uses-26-12-2026-ROBYL2YVGJBDXNN347HXHDJK5M.php",
+  "vu": "2026-12-26T20:36:42+00:00"
+ },
  "https://www.leparisien.fr/loire-atlantique-44/toute-la-france-de-la-dedeuche-a-la-recherche-de-la-2cv-volee-de-brigitte-26-12-2026-UA6VNXFDSFBTNFEAWPT7JELXUI.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -24333,6 +24375,14 @@
   "titre": "« La société va mal, les gens ont besoin de jouer » : pourquoi les Franciliens se passionnent tant pour les Lego",
   "url": "https://www.leparisien.fr/societe/la-societe-va-mal-les-gens-ont-besoin-de-jouer-pourquoi-les-franciliens-se-passionnent-tant-pour-les-lego-23-12-2026-3PDFE6CMA5CZNEIOTZQAGIE2CA.php",
   "vu": "2026-12-24T11:18:53+00:00"
+ },
+ "https://www.leparisien.fr/societe/le-lanceur-dalerte-cedric-gouagout-qui-denoncait-les-poussieres-cancerogenes-dans-une-carriere-bretonne-est-mort-a-44-ans-le-jour-de-noel-26-12-2026-QJT43DVEEZEJDMT6W6UYOREMJM.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Le lanceur d’alerte Cédric Gouagout, qui dénonçait les poussières cancérogènes dans une carrière bretonne, est mort à 44 ans le jour de Noël",
+  "url": "https://www.leparisien.fr/societe/le-lanceur-dalerte-cedric-gouagout-qui-denoncait-les-poussieres-cancerogenes-dans-une-carriere-bretonne-est-mort-a-44-ans-le-jour-de-noel-26-12-2026-QJT43DVEEZEJDMT6W6UYOREMJM.php",
+  "vu": "2026-12-26T20:36:42+00:00"
  },
  "https://www.leparisien.fr/societe/lhomosexualite-est-un-complot-des-nazis-de-lotan-les-derives-de-sylvain-durif-le-christ-cosmique-23-12-2026-MEDNBBKWHNCRRH2734R2B2QG7U.php": {
   "anciens_titres": [],
@@ -29718,6 +29768,14 @@
   "url": "https://www.ouest-france.fr/monde/israel/israel-premiere-rencontre-entre-gadi-eisenkot-et-donald-trump-en-floride-358090d8-fe58-11f1-83ca-55352d6cd7ec",
   "vu": "2026-12-22T23:32:06+00:00"
  },
+ "https://www.ouest-france.fr/monde/israel/larmee-israelienne-affirme-avoir-vise-un-haut-responsable-militaire-du-hezbollah-dans-le-centre-du-liban-8398d4fa-0165-11f2-a58a-82dd8596aa49": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-26T20:07:49+00:00",
+  "titre": "L’armée israélienne affirme avoir visé un haut responsable militaire du Hezbollah, dans le centre du Liban",
+  "url": "https://www.ouest-france.fr/monde/israel/larmee-israelienne-affirme-avoir-vise-un-haut-responsable-militaire-du-hezbollah-dans-le-centre-du-liban-8398d4fa-0165-11f2-a58a-82dd8596aa49",
+  "vu": "2026-12-26T20:36:42+00:00"
+ },
  "https://www.ouest-france.fr/monde/japon/japon-cinq-blesses-dans-le-deraillement-dun-train-a-lheure-de-pointe-a-tokyo-fcaa4060-fe84-11f1-83ca-55352d6cd7ec": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -30791,6 +30849,14 @@
   "titre": "Cyclisme. « Je le referais sans hésiter » : ancien vainqueur d’étape sur le Tour de France, il assume s’être dopé",
   "url": "https://www.ouest-france.fr/sport/cyclisme/cyclisme-je-le-referais-sans-hesiter-ancien-vainqueur-detape-sur-le-tour-de-france-il-assume-setre-dope-49c67dc8-0079-11f2-8655-5e6c9321deed",
   "vu": "2026-12-25T17:11:01+00:00"
+ },
+ "https://www.ouest-france.fr/sport/cyclisme/cyclisme-kevin-geniets-coureur-de-la-groupama-fdj-united-agresse-physiquement-lors-dune-sortie-dentrainement-5cced848-0164-11f2-8655-5e6c9321deed": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-26T20:28:57+00:00",
+  "titre": "« Un conducteur s’est arrêté et m’a agressé »: le cycliste de la Groupama-FDJ United Kevin Geniets violenté lors d’une sortie d’entraînement",
+  "url": "https://www.ouest-france.fr/sport/cyclisme/cyclisme-kevin-geniets-coureur-de-la-groupama-fdj-united-agresse-physiquement-lors-dune-sortie-dentrainement-5cced848-0164-11f2-8655-5e6c9321deed",
+  "vu": "2026-12-26T20:36:42+00:00"
  },
  "https://www.ouest-france.fr/sport/cyclisme/cyclisme-les-dix-moments-qui-ont-fait-la-saison-2026-julian-alaphilippe-dit-stop-un-monument-du-cyclisme-francais-prend-sa-retraite-b8a551ae-fbc1-11f1-ac39-07ca3283b1bc": {
   "anciens_titres": [],
@@ -31977,6 +32043,14 @@
   "titre": "Esprit sport du vendredi 25 décembre 2026",
   "url": "https://www.radiofrance.fr/franceinter/podcasts/esprit-sport/esprit-sport-du-vendredi-25-decembre-2026-9457179",
   "vu": "2026-12-25T05:49:56+00:00"
+ },
+ "https://www.radiofrance.fr/franceinter/podcasts/et-je-remets-l-album/l-homme-a-tete-de-chou-l-album-moitie-legume-moitie-mec-de-serge-gainsbourg-9017014": {
+  "anciens_titres": [],
+  "media": "franceinter",
+  "publie": "2026-12-26T20:04:40+00:00",
+  "titre": "« L’homme à tête de chou » l’album moitié légume, moitié mec de Serge Gainsbourg",
+  "url": "https://www.radiofrance.fr/franceinter/podcasts/et-je-remets-l-album/l-homme-a-tete-de-chou-l-album-moitie-legume-moitie-mec-de-serge-gainsbourg-9017014",
+  "vu": "2026-12-26T20:36:42+00:00"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/france-inter-sur-le-terrain/sur-le-terrain-du-jeudi-24-decembre-2026-7556680": {
   "anciens_titres": [

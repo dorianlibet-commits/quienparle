@@ -12338,6 +12338,14 @@
   "url": "https://www.la-croix.com/a-vif/le-choix-de-la-fraternite-20261227",
   "vu": "2026-12-27T17:59:14+00:00"
  },
+ "https://www.la-croix.com/a-vif/mon-vou-numero-un-pour-l-annee-2027-20261227": {
+  "anciens_titres": [],
+  "media": "lacroix",
+  "publie": "2026-12-28T03:00:16+00:00",
+  "titre": "Mon vœu numéro un pour l’année 2027",
+  "url": "https://www.la-croix.com/a-vif/mon-vou-numero-un-pour-l-annee-2027-20261227",
+  "vu": "2026-12-28T03:20:16+00:00"
+ },
  "https://www.la-croix.com/a-vif/petit-papa-noel-entre-magie-et-desillusion-20261224": {
   "anciens_titres": [],
   "media": "lacroix",
@@ -16528,7 +16536,7 @@
  "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html": {
   "anciens_titres": [],
   "media": "lemonde",
-  "publie": "2026-12-27T21:19:04+00:00",
+  "publie": "2026-12-27T21:19:00+00:00",
   "titre": "En Serbie, Radomir Saicic, le candidat des étudiants, élu président, selon des résultats préliminaires",
   "url": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
   "vu": "2026-12-27T22:01:55+00:00"
@@ -16603,10 +16611,12 @@
   "vu": "2026-12-28T02:24:14+00:00"
  },
  "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba, tandis que Donald Trump entretient le doute sur une possible opération"
+  ],
   "media": "lemonde",
   "publie": "2026-12-27T23:15:02+00:00",
-  "titre": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba, tandis que Donald Trump entretient le doute sur une possible opération",
+  "titre": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba ; Donald Trump entretient le doute sur une possible opération",
   "url": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html",
   "vu": "2026-12-27T23:59:33+00:00"
  },
@@ -19571,6 +19581,14 @@
   "titre": "« Il faut bien que l’usine continue à tourner ! » : avec les ouvriers Michelin d’Aranda de Duero, ville au jackpot de Noël de 808 millions",
   "url": "https://www.leparisien.fr/international/espagne/on-narrive-pas-a-y-croire-lincroyable-histoire-des-ouvriers-michelin-daranda-de-duero-ville-au-jackpot-de-noel-de-808-millions-deuros-25-12-2026-6Q34YQ37OZBZLBU4BFAHCD7UVI.php",
   "vu": "2026-12-25T16:11:03+00:00"
+ },
+ "https://www.leparisien.fr/international/etats-unis/a-new-york-psychose-autour-de-la-presence-dun-serial-killer-autour-des-clubs-techno-de-la-ville-apres-le-deces-de-quatre-hommes-28-12-2026-YIZH67WLRFEEJB4VIEXLYTXIAM.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "À New York, psychose autour de la présence d’un serial killer autour des clubs techno de la ville, après le décès de quatre hommes",
+  "url": "https://www.leparisien.fr/international/etats-unis/a-new-york-psychose-autour-de-la-presence-dun-serial-killer-autour-des-clubs-techno-de-la-ville-apres-le-deces-de-quatre-hommes-28-12-2026-YIZH67WLRFEEJB4VIEXLYTXIAM.php",
+  "vu": "2026-12-28T03:20:16+00:00"
  },
  "https://www.leparisien.fr/international/etats-unis/camembert-brie-coulommiers-parmesan-une-loi-americaine-promulguee-par-trump-vise-les-appellations-europeennes-protegees-24-12-2026-OTCFIB3APRCJVHB5SWLPCDXLPY.php": {
   "anciens_titres": [],
@@ -25596,6 +25614,14 @@
   "titre": "REPORTAGE. « C’est le grand vide désormais » : le repli des Casques bleus inquiète un sud Liban sous perfusion",
   "url": "https://www.ouest-france.fr/monde/liban/le-repli-des-casques-bleus-inquiete-un-sud-liban-sous-perfusion-8b0309d0-0044-11f2-a58a-82dd8596aa49",
   "vu": "2026-12-27T11:35:57+00:00"
+ },
+ "https://www.ouest-france.fr/monde/liban/liban-trois-explosions-ebranlent-la-banlieue-sud-de-beyrouth-le-hezbollah-evoque-un-accident-industriel-06af859a-026b-11f2-8655-5e6c9321deed": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-28T03:16:43+00:00",
+  "titre": "Liban : trois explosions ébranlent la banlieue sud de Beyrouth, le Hezbollah évoque un accident industriel",
+  "url": "https://www.ouest-france.fr/monde/liban/liban-trois-explosions-ebranlent-la-banlieue-sud-de-beyrouth-le-hezbollah-evoque-un-accident-industriel-06af859a-026b-11f2-8655-5e6c9321deed",
+  "vu": "2026-12-28T03:20:16+00:00"
  },
  "https://www.ouest-france.fr/monde/migrants/prives-dasile-et-parfois-vises-par-une-oqtf-ces-benevoles-sans-papiers-continuent-de-cultiver-la-solidarite-pres-de-rennes-0d59539c-feb7-11f1-83ca-55352d6cd7ec": {
   "anciens_titres": [],

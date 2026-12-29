@@ -179,14 +179,6 @@
   "url": "https://immobilier.lefigaro.fr/article/ils-ont-casse-le-thermometre-pourquoi-les-dpe-de-classe-c-vont-devenir-la-norme-meme-sans-travaux-dans-les-logements-20261226",
   "vu": "2026-12-26T07:50:27+00:00"
  },
- "https://immobilier.lefigaro.fr/article/mediterranee-notre-palmares-2027-des-villes-ou-s-installer-a-la-retraite-en-bord-de-mer-20261128": {
-  "anciens_titres": [],
-  "media": "lefigaro",
-  "publie": "2026-12-15T15:01:39+00:00",
-  "titre": "Méditerranée : notre palmarès 2027 des villes où s’installer à la retraite en bord de mer",
-  "url": "https://immobilier.lefigaro.fr/article/mediterranee-notre-palmares-2027-des-villes-ou-s-installer-a-la-retraite-en-bord-de-mer-20261128",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://la1ere.franceinfo.fr/guadeloupe/vie-chere-eau-insecurite-au-programme-de-la-visite-de-teddy-riner-en-guadeloupe-ce-week-end-1770848.html": {
   "anciens_titres": [],
   "media": "francetvinfo",
@@ -234,6 +226,14 @@
   "titre": "«L’intuition repose sur notre capacité à décoder des signaux faibles» : ce que l’IA ne pourra jamais faire à notre place",
   "url": "https://madame.lefigaro.fr/bien-etre/psycho/l-intuition-repose-sur-notre-capacite-a-decoder-des-signaux-faibles-ce-que-l-ia-ne-pourra-jamais-faire-a-notre-place-20261226",
   "vu": "2026-12-26T09:32:25+00:00"
+ },
+ "https://madame.lefigaro.fr/societe/de-cuba-sous-embargo-au-soleil-de-la-floride-l-incroyable-destin-d-alina-fernandez-la-fille-illegitime-et-rebelle-de-fidel-castro-20261229": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-29T15:13:25+00:00",
+  "titre": "De Cuba sous embargo au soleil de la Floride, l’incroyable destin d’Alina Fernández, la fille illégitime et rebelle de Fidel Castro",
+  "url": "https://madame.lefigaro.fr/societe/de-cuba-sous-embargo-au-soleil-de-la-floride-l-incroyable-destin-d-alina-fernandez-la-fille-illegitime-et-rebelle-de-fidel-castro-20261229",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://madame.lefigaro.fr/societe/karma-battles-d-aura-retour-a-l-eglise-comment-la-gen-z-reinvente-la-spiritualite-20261227": {
   "anciens_titres": [],
@@ -897,14 +897,6 @@
   "url": "https://www.20minutes.fr/economie/4272409-20261229-carte-principaux-sites-medicaments-fabriques-france",
   "vu": "2026-12-29T09:27:28+00:00"
  },
- "https://www.20minutes.fr/faits_divers/4272100-20261225-val-marne-mort-blesse-balle-pleine-rue-villejuif": {
-  "anciens_titres": [],
-  "media": "20minutes",
-  "publie": "2026-12-25T14:30:11+00:00",
-  "titre": "Val-de-Marne : Un mort et un blessé par balle en pleine rue à Villejuif",
-  "url": "https://www.20minutes.fr/faits_divers/4272100-20261225-val-marne-mort-blesse-balle-pleine-rue-villejuif",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.20minutes.fr/faits_divers/4272112-20261225-eure-enfant-six-ans-mere-grievement-blesses-apres-avoir-heurtes-deux-trains": {
   "anciens_titres": [],
   "media": "20minutes",
@@ -1037,6 +1029,14 @@
   "titre": "Cyberattaque : Bercy annonce un vol de données au service de consultation du plan cadastral",
   "url": "https://www.20minutes.fr/high-tech/4272483-20261228-cyberattaque-bercy-annonce-vol-donnees-service-consultation-plan-cadastral",
   "vu": "2026-12-28T20:36:52+00:00"
+ },
+ "https://www.20minutes.fr/high-tech/4272546-20261229-armageddon-hackers-profitent-fetes-fin-annee-multiplier-cyberattaques": {
+  "anciens_titres": [],
+  "media": "20minutes",
+  "publie": "2026-12-29T15:10:25+00:00",
+  "titre": "« C’est l’Armageddon »… Les hackers profitent-ils des fêtes de fin d’année pour multiplier les cyberattaques ?",
+  "url": "https://www.20minutes.fr/high-tech/4272546-20261229-armageddon-hackers-profitent-fetes-fin-annee-multiplier-cyberattaques",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.20minutes.fr/high-tech/sciences/4272208-20261227-deux-astronautes-iss-reprennent-chantier-reparation-espace": {
   "anciens_titres": [],
@@ -1356,11 +1356,12 @@
    "EN DIRECT Attaque contre Cuba : Réunion du Conseil de sécurité ce mardi, agression « injustifiée et inacceptable » pour La Havane…",
    "EN DIRECT Attaque contre Cuba : Réunion du Conseil de sécurité ce mardi, les frappes risquent de « saper la paix » s'inquiète Pékin...",
    "EN DIRECT Attaque contre Cuba : Un responsable de l'opposition emprisonné après l'attaque américaine...",
-   "EN DIRECT Attaque contre Cuba : Un responsable de l'opposition emprisonné après la frappe américaine..."
+   "EN DIRECT Attaque contre Cuba : Un responsable de l'opposition emprisonné après la frappe américaine...",
+   "EN DIRECT Attaque contre Cuba : Un responsable de l’opposition emprisonné après la frappe, les vols américains survolant l’île interdits…"
   ],
   "media": "20minutes",
   "publie": "2026-12-29T06:11:49+00:00",
-  "titre": "EN DIRECT Attaque contre Cuba : Un responsable de l’opposition emprisonné après la frappe, les vols américains survolant l’île interdits…",
+  "titre": "EN DIRECT Attaque contre Cuba : L’ONU appelle à renoncer à toute nouvelle action militaire américaine, Poutine se dit solidaire avec La Havane…",
   "url": "https://www.20minutes.fr/monde/etats-unis/4272491-20261229-direct-attaque-contre-cuba-reunion-conseil-securite-mardi-agression-injustifiee-inacceptable-havane",
   "vu": "2026-12-29T07:11:24+00:00"
  },
@@ -1389,6 +1390,14 @@
   "titre": "Attaque contre Cuba : Qui est Alina Fernandez, fille de Fidel Castro et farouche opposante au régime ?",
   "url": "https://www.20minutes.fr/monde/etats-unis/4272576-20261229-attaque-contre-cuba-alina-fernandez-fille-fidel-castro-farouche-opposante-regime",
   "vu": "2026-12-29T14:45:42+00:00"
+ },
+ "https://www.20minutes.fr/monde/etats-unis/4272597-20261229-attaque-cuba-conseil-securite-onu-utile-droit-international-droit-faible": {
+  "anciens_titres": [],
+  "media": "20minutes",
+  "publie": "2026-12-29T14:40:26+00:00",
+  "titre": "Attaque à Cuba : Le Conseil de sécurité de l’ONU est-il utile ? « C’est le droit international qui est un droit faible »",
+  "url": "https://www.20minutes.fr/monde/etats-unis/4272597-20261229-attaque-cuba-conseil-securite-onu-utile-droit-international-droit-faible",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.20minutes.fr/monde/israel/4265388-20261226-israel-energie-intense-emane-memoriel-festival-nova-hissent-sourires-figes-victimes": {
   "anciens_titres": [],
@@ -1469,11 +1478,12 @@
  },
  "https://www.20minutes.fr/monde/ukraine/4272469-20261229-direct-guerre-ukraine-kiev-redoute-bombardements-massifs-juste-avant-nouvel-an": {
   "anciens_titres": [
-   "EN DIRECT Guerre en Ukraine : Kiev redoute des bombardements massifs juste avant le Nouvel an…"
+   "EN DIRECT Guerre en Ukraine : Kiev redoute des bombardements massifs juste avant le Nouvel an…",
+   "EN DIRECT Guerre en Ukraine : Trois morts et plusieurs blessés dans une attaque russe à Zaporijjia…"
   ],
   "media": "20minutes",
   "publie": "2026-12-29T06:30:31+00:00",
-  "titre": "EN DIRECT Guerre en Ukraine : Trois morts et plusieurs blessés dans une attaque russe à Zaporijjia…",
+  "titre": "EN DIRECT Guerre en Ukraine : Au moins quatre morts dans des attaques russes à Zaporijjia, un nouvel échange de prisonniers se prépare…",
   "url": "https://www.20minutes.fr/monde/ukraine/4272469-20261229-direct-guerre-ukraine-kiev-redoute-bombardements-massifs-juste-avant-nouvel-an",
   "vu": "2026-12-29T07:11:24+00:00"
  },
@@ -1788,6 +1798,14 @@
   "url": "https://www.20minutes.fr/sport/cyclisme/paris-roubaix/4272468-20261228-enfer-vs-remco-si-evenepoel-decouvrait-finalement-paris-roubaix-2027",
   "vu": "2026-12-28T17:42:54+00:00"
  },
+ "https://www.20minutes.fr/sport/cyclisme/tour-france-femmes/4272604-20261229-regles-pendant-sept-ans-confie-triple-championne-monde-cyclo-cross-fem-van-empel": {
+  "anciens_titres": [],
+  "media": "20minutes",
+  "publie": "2026-12-29T14:45:16+00:00",
+  "titre": "« Je n’ai pas eu mes règles pendant sept ans », confie la triple championne du monde de cyclo-cross Fem van Empel",
+  "url": "https://www.20minutes.fr/sport/cyclisme/tour-france-femmes/4272604-20261229-regles-pendant-sept-ans-confie-triple-championne-monde-cyclo-cross-fem-van-empel",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.20minutes.fr/sport/football/4272484-20261228-gens-besoin-paix-cristiano-ronaldo-lance-appel-dirigeants-monde": {
   "anciens_titres": [],
   "media": "20minutes",
@@ -1861,6 +1879,14 @@
   "titre": "Pourquoi le 26 décembre est-il férié en Alsace et en Moselle?",
   "url": "https://www.bfmtv.com/alsace/pourquoi-le-26-decembre-est-il-ferie-en-alsace-et-en-moselle_AN-202612260117.html",
   "vu": "2026-12-26T11:28:11+00:00"
+ },
+ "https://www.bfmtv.com/animaux/apres-la-naissance-d-un-bebe-hippopotame-nain-un-zoo-americain-lance-un-appel-a-idees-pour-lui-trouver-un-prenom_AN-202612290328.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-29T14:46:19+00:00",
+  "titre": "Après la naissance d'un bébé hippopotame nain, un zoo américain lance un appel à idées pour lui trouver un prénom",
+  "url": "https://www.bfmtv.com/animaux/apres-la-naissance-d-un-bebe-hippopotame-nain-un-zoo-americain-lance-un-appel-a-idees-pour-lui-trouver-un-prenom_AN-202612290328.html",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.bfmtv.com/animaux/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd-son-statut-indemne_AD-202612280298.html": {
   "anciens_titres": [],
@@ -2342,6 +2368,14 @@
   "url": "https://www.bfmtv.com/economie/entreprises/transports/les-etats-unis-l-union-europeenne-et-le-royaume-uni-interdissent-a-leurs-compagnies-aeriennes-de-survoler-cuba-apres-les-frappes-americaines_AD-202612280379.html",
   "vu": "2026-12-28T16:47:15+00:00"
  },
+ "https://www.bfmtv.com/economie/entreprises/transports/les-etats-unis-prolongent-l-interdiction-de-survol-de-cuba-pour-leurs-compagnies-aeriennes_AD-202612290339.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-29T15:15:53+00:00",
+  "titre": "Les États-Unis prolongent l’interdiction de survol de Cuba pour leurs compagnies aériennes",
+  "url": "https://www.bfmtv.com/economie/entreprises/transports/les-etats-unis-prolongent-l-interdiction-de-survol-de-cuba-pour-leurs-compagnies-aeriennes_AD-202612290339.html",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.bfmtv.com/economie/entreprises/transports/plus-de-20-euros-l-aller-retour-sur-une-portion-d-une-cinquantaine-de-kilometres-moins-de-deux-mois-apres-son-ouverture-l-autoroute-a69-est-boudee-par-les-automobilistes_AV-202612280213.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -2365,14 +2399,6 @@
   "titre": "À 5%, le taux de chômage du Brésil est au plus bas depuis 2012, à quelques jours de l'investiture de Lula",
   "url": "https://www.bfmtv.com/economie/international/a-5-le-taux-de-chomage-du-bresil-est-au-plus-bas-depuis-2012-a-quelques-jours-de-l-investiture-de-lula_AD-202612290327.html",
   "vu": "2026-12-29T14:45:42+00:00"
- },
- "https://www.bfmtv.com/economie/international/apres-les-nouvelles-restrictions-americaines-sur-les-exportations-de-puces-la-chine-predit-un-chaos-et-promet-de-riposter_AD-202612250220.html": {
-  "anciens_titres": [],
-  "media": "bfmtv",
-  "publie": "2026-12-25T14:20:00+00:00",
-  "titre": "Après les nouvelles restrictions américaines sur les exportations de puces, la Chine prédit un \"chaos\" et promet de riposter",
-  "url": "https://www.bfmtv.com/economie/international/apres-les-nouvelles-restrictions-americaines-sur-les-exportations-de-puces-la-chine-predit-un-chaos-et-promet-de-riposter_AD-202612250220.html",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.bfmtv.com/economie/international/argentine-javier-milei-predit-une-fin-inevitable-de-l-inflation-et-defend-son-bilan-economique-a-dix-mois-des-elections-presidentielles-de-2027_AD-202612250275.html": {
   "anciens_titres": [],
@@ -2766,14 +2792,6 @@
   "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-volkswagen-les-salaries-pret-a-la-greve_VN-202612280114.html",
   "vu": "2026-12-28T08:43:30+00:00"
  },
- "https://www.bfmtv.com/economie/replay-emissions/la-france-a-tout-pour-reussir/video-emission-du-25-decembre-2026_VN-202612250221.html": {
-  "anciens_titres": [],
-  "media": "bfmtv",
-  "publie": "2026-12-25T14:30:00+00:00",
-  "titre": "Émission du 25 décembre 2026",
-  "url": "https://www.bfmtv.com/economie/replay-emissions/la-france-a-tout-pour-reussir/video-emission-du-25-decembre-2026_VN-202612250221.html",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.bfmtv.com/economie/replay-emissions/le-18h-eco/video-cuba-les-etats-unis-passent-a-l-acte_VN-202612280398.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -3107,11 +3125,12 @@
    "DIRECT. Cuba: la Chine affirme que les frappes américaines risquent de “saper” la paix en Amérique latine et dans les Caraïbes",
    "DIRECT. Cuba: le gouvernement britannique \"ne peut pas soutenir\" les frappes américaines",
    "DIRECT. Cuba: LFI, Les Écologistes et le PCF écrivent à Emmanuel Macron pour demander une réaction de la France “à la hauteur de la gravité des faits”",
-   "DIRECT. Frappes américaines sur Cuba: 33 Français de passage sur l'île se sont signalés aux autorités françaises"
+   "DIRECT. Frappes américaines sur Cuba: 33 Français de passage sur l'île se sont signalés aux autorités françaises",
+   "DIRECT. Frappes américaines sur Cuba: les États-Unis prolongent jusqu'à 20h l'interdiction pour leurs compagnies aériennes de survoler l'île"
   ],
   "media": "bfmtv",
   "publie": "2026-12-29T05:11:26+00:00",
-  "titre": "DIRECT. Frappes américaines sur Cuba: les États-Unis prolongent jusqu'à 20h l'interdiction pour leurs compagnies aériennes de survoler l'île",
+  "titre": "DIRECT. Frappes américaines sur Cuba: le Conseil de sécurité de l'ONU se réunit, son secrétaire général appelle à \"régler les différends par des moyens pacifiques\"",
   "url": "https://www.bfmtv.com/international/amerique-latine/direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-l-onu-tient-une-reunion-d-urgence-ce-mardi_LN-202612290024.html",
   "vu": "2026-12-29T05:51:13+00:00"
  },
@@ -3566,6 +3585,14 @@
   "titre": "Cuba: \"Le gouvernement révolutionnaire répondra avec force à toute forme d'agression\", assure le ministre des Affaires étrangères de la République de Cuba",
   "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-le-gouvernement-revolutionnaire-repondra-avec-force-a-toute-forme-d-agression-assure-le-ministre-des-affaires-etrangeres-de-la-republique-de-cuba_VN-202612280322.html",
   "vu": "2026-12-28T14:54:38+00:00"
+ },
+ "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-le-premier-ministre-britannique-declare-que-son-pays-ne-peut-pas-soutenir-les-frappes-americaines_VN-202612290331.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-29T14:58:17+00:00",
+  "titre": "Cuba: le Premier ministre britannique déclare que son pays “ne peut pas soutenir” les frappes américaines",
+  "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-le-premier-ministre-britannique-declare-que-son-pays-ne-peut-pas-soutenir-les-frappes-americaines_VN-202612290331.html",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-les-autorites-promettent-de-se-defendre-en-cas-d-intervention-americaine_VN-202612270146.html": {
   "anciens_titres": [],
@@ -4631,6 +4658,14 @@
   "url": "https://www.bfmtv.com/international/europe/suisse/document-bfmtv-comme-si-c-etait-hier-un-an-apres-victoria-et-albane-rescapees-de-l-incendie-de-crans-montana-temoignent_AV-202612280122.html",
   "vu": "2026-12-28T08:43:30+00:00"
  },
+ "https://www.bfmtv.com/international/europe/ukraine/donald-trump-confirme-que-pres-de-1-400-prisonniers-russes-et-ukrainiens-seront-echanges-les-30-et-31-decembre_AD-202612290335.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-29T15:04:02+00:00",
+  "titre": "Donald Trump confirme que près de 1.400 prisonniers russes et ukrainiens seront échangés les 30 et 31 décembre",
+  "url": "https://www.bfmtv.com/international/europe/ukraine/donald-trump-confirme-que-pres-de-1-400-prisonniers-russes-et-ukrainiens-seront-echanges-les-30-et-31-decembre_AD-202612290335.html",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_AD-202612290054.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -4686,14 +4721,6 @@
   "titre": "Une nouvelle attaque russe fait un mort en plein jour à Kiev",
   "url": "https://www.bfmtv.com/international/europe/ukraine/une-nouvelle-attaque-russe-fait-un-mort-en-plein-jour-a-kiev_AD-202612270283.html",
   "vu": "2026-12-27T22:01:55+00:00"
- },
- "https://www.bfmtv.com/international/moyen-orient/iran/des-mesures-speciales-l-iran-a-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_AD-202612250227.html": {
-  "anciens_titres": [],
-  "media": "bfmtv",
-  "publie": "2026-12-25T15:12:16+00:00",
-  "titre": "\"Des mesures spéciales\": l'Iran a autorisé le passage de navires chinois par le détroit d'Ormuz malgré le blocus américain",
-  "url": "https://www.bfmtv.com/international/moyen-orient/iran/des-mesures-speciales-l-iran-a-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_AD-202612250227.html",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.bfmtv.com/international/moyen-orient/iran/l-iran-dit-avoir-recu-un-message-des-etats-unis-pour-des-negociations-il-y-a-environ-trois-semaines_AD-202612280152.html": {
   "anciens_titres": [],
@@ -5065,14 +5092,6 @@
   "url": "https://www.bfmtv.com/meteo/video-le-temps-sera-calme-sur-la-majeure-partie-du-pays-le-soleil-sera-au-rendez-vous-en-montagne-et-pres-de-la-mediterranee-et-les-temperatures-plutot-douces-la-meteo-du-samedi-26-decembre_VN-202612260017.html",
   "vu": "2026-12-26T05:37:40+00:00"
  },
- "https://www.bfmtv.com/meteo/video-previsions-de-ce-soir-et-du-26-decembre-2026_VN-202612250209.html": {
-  "anciens_titres": [],
-  "media": "bfmtv",
-  "publie": "2026-12-25T14:50:00+00:00",
-  "titre": "Prévisions de ce soir et du 26 décembre 2026",
-  "url": "https://www.bfmtv.com/meteo/video-previsions-de-ce-soir-et-du-26-decembre-2026_VN-202612250209.html",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.bfmtv.com/meteo/video-previsions-de-ce-soir-et-du-27-decembre-2026_VN-202612260159.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -5088,6 +5107,14 @@
   "titre": "Prévisions de ce soir et du 28 décembre 2026",
   "url": "https://www.bfmtv.com/meteo/video-previsions-de-ce-soir-et-du-28-decembre-2026_VN-202612270153.html",
   "vu": "2026-12-27T15:07:08+00:00"
+ },
+ "https://www.bfmtv.com/meteo/video-previsions-de-ce-soir-et-du-30-decembre-2026_VN-202612290321.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-29T14:50:00+00:00",
+  "titre": "Prévisions de ce soir et du 30 décembre 2026",
+  "url": "https://www.bfmtv.com/meteo/video-previsions-de-ce-soir-et-du-30-decembre-2026_VN-202612290321.html",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.bfmtv.com/meteo/video-previsions-du-26-decembre-2026_VN-202612260018.html": {
   "anciens_titres": [],
@@ -5160,6 +5187,14 @@
   "titre": "Eure: un enfant de six ans et sa mère grièvement blessés, percutés par deux trains",
   "url": "https://www.bfmtv.com/normandie/eure/eure-un-enfant-de-six-ans-et-sa-mere-grievement-blesses-percutes-par-deux-trains_AD-202612250302.html",
   "vu": "2026-12-25T22:05:20+00:00"
+ },
+ "https://www.bfmtv.com/normandie/faits-divers/sept-membres-d-un-reseau-international-de-narcotrafic-condamnes-a-lille-des-peines-de-3-a-9-ans-de-prison_AN-202612290333.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-29T15:02:12+00:00",
+  "titre": "Sept membres d'un réseau international de narcotrafic condamnés à Lille des peines de 3 à 9 ans de prison",
+  "url": "https://www.bfmtv.com/normandie/faits-divers/sept-membres-d-un-reseau-international-de-narcotrafic-condamnes-a-lille-des-peines-de-3-a-9-ans-de-prison_AN-202612290333.html",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.bfmtv.com/outre-mer/le-corps-de-la-victime-avait-ete-retrouve-leste-au-fond-de-la-piscine-du-domicile-familial-un-homme-suspecte-de-l-assassinat-de-son-ex-compagne-ecroue-a-la-reunion_AD-202612260158.html": {
   "anciens_titres": [],
@@ -6175,6 +6210,14 @@
   "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-frappes-americaines-a-cuba-il-n-y-a-aucune-raison-militaire-d-attaquer-cuba-lance-jean-luc-melenchon_VN-202612280446.html",
   "vu": "2026-12-28T18:44:48+00:00"
  },
+ "https://www.bfmtv.com/politique/video-cuba-le-chef-de-l-onu-appelle-les-etats-unis-et-cuba-a-utiliser-toutes-les-voies-diplomatiques_VN-202612290341.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-29T15:26:53+00:00",
+  "titre": "Cuba: le chef de l'ONU appelle les États-Unis et Cuba \"à utiliser toutes les voies diplomatiques\"",
+  "url": "https://www.bfmtv.com/politique/video-cuba-le-chef-de-l-onu-appelle-les-etats-unis-et-cuba-a-utiliser-toutes-les-voies-diplomatiques_VN-202612290341.html",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.bfmtv.com/politique/video-donald-trump-affirme-que-32-bombes-ont-ete-larguees-sur-cuba_VN-202612280194.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -6543,14 +6586,6 @@
   "url": "https://www.bfmtv.com/replay-emissions/premiere-edition-6h-8h30/video-l-edito-international-alors-que-washington-accentue-la-pression-sur-cuba-des-desaccords-subsistent-a-la-maison-blanche-sur-la-marche-a-suivre_VN-202612280033.html",
   "vu": "2026-12-28T05:56:54+00:00"
  },
- "https://www.bfmtv.com/sante/le-plus-beau-jour-de-ma-vie-valerie-paecht-atteinte-d-un-cancer-du-pancreas-salue-l-acces-accelere-au-medicament-rasaonque-en-france_AD-202612250224.html": {
-  "anciens_titres": [],
-  "media": "bfmtv",
-  "publie": "2026-12-25T14:43:30+00:00",
-  "titre": "\"Le plus beau jour de ma vie\": Valérie Paecht, atteinte d'un cancer du pancréas, salue l'accès accéléré au médicament Rasonque en France",
-  "url": "https://www.bfmtv.com/sante/le-plus-beau-jour-de-ma-vie-valerie-paecht-atteinte-d-un-cancer-du-pancreas-salue-l-acces-accelere-au-medicament-rasaonque-en-france_AD-202612250224.html",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.bfmtv.com/sante/video-acces-au-rasonque-pour-le-cancer-du-pancreas-c-est-une-grande-satisfaction-declare-philippe-francois-steininger-fondateur-de-l-association-espoir-pancreas_VN-202612250257.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -6607,6 +6642,14 @@
   "url": "https://www.bfmtv.com/sante/video-noel-que-faire-si-mon-enfant-avale-une-pile-bouton_VN-202612260041.html",
   "vu": "2026-12-26T06:47:40+00:00"
  },
+ "https://www.bfmtv.com/sante/video-paracetamol-made-in-france-une-annonce-symbolique_VN-202612290336.html": {
+  "anciens_titres": [],
+  "media": "bfmtv",
+  "publie": "2026-12-29T15:01:38+00:00",
+  "titre": "Paracétamol Made in France: une annonce symbolique ?",
+  "url": "https://www.bfmtv.com/sante/video-paracetamol-made-in-france-une-annonce-symbolique_VN-202612290336.html",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.bfmtv.com/sciences/panne-d-un-systeme-de-refroidissement-sur-l-iss-nouvelle-sortie-spatiale-pour-deux-astronautes-dimanche_AD-202612260188.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -6640,10 +6683,12 @@
   "vu": "2026-12-27T06:47:50+00:00"
  },
  "https://www.bfmtv.com/societe/religions/pontifex-maximus-le-vatican-publie-des-photos-du-chiot-du-pape-un-chow-chow-baptise-max_AD-202612290302.html": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "\"Pontifex Maximus\": le Vatican publie des photos du chiot du Pape, un Chow-Chow baptisé Max"
+  ],
   "media": "bfmtv",
   "publie": "2026-12-29T13:29:43+00:00",
-  "titre": "\"Pontifex Maximus\": le Vatican publie des photos du chiot du Pape, un Chow-Chow baptisé Max",
+  "titre": "\"Pontifex Maximus\": le Vatican publie des photos du chiot offert au Pape, un Chow-Chow baptisé Max",
   "url": "https://www.bfmtv.com/societe/religions/pontifex-maximus-le-vatican-publie-des-photos-du-chiot-du-pape-un-chow-chow-baptise-max_AD-202612290302.html",
   "vu": "2026-12-29T13:35:36+00:00"
  },
@@ -7215,6 +7260,14 @@
   "url": "https://www.cnews.fr/faits-divers/2026-12-28/disparition-de-mathis-en-2011-le-pere-de-lenfant-sera-juge-pour-meurtre",
   "vu": "2026-12-29T14:45:42+00:00"
  },
+ "https://www.cnews.fr/faits-divers/2026-12-29/disparition-de-joy-valentin-lautopsie-confirme-lorigine-accidentelle-de-sa": {
+  "anciens_titres": [],
+  "media": "cnews",
+  "publie": "2026-12-29T14:07:18+00:00",
+  "titre": "Disparition de Joy Valentin : l'autopsie confirme l'origine accidentelle de sa mort",
+  "url": "https://www.cnews.fr/faits-divers/2026-12-29/disparition-de-joy-valentin-lautopsie-confirme-lorigine-accidentelle-de-sa",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.cnews.fr/faits-divers/2026-12-29/val-doise-un-quinquagenaire-mortellement-intoxique-dans-son-sommeil-par-une": {
   "anciens_titres": [],
   "media": "cnews",
@@ -7230,14 +7283,6 @@
   "titre": "Allocation de rentrée scolaire : quels seront les nouveaux plafonds de revenus en 2027 ?",
   "url": "https://www.cnews.fr/france/2026-12-25/allocation-de-rentree-scolaire-quels-seront-les-nouveaux-plafonds-de-revenus-en",
   "vu": "2026-12-25T19:17:21+00:00"
- },
- "https://www.cnews.fr/france/2026-12-25/bas-rhin-un-homme-interpelle-pour-un-matricide-presume-1978726": {
-  "anciens_titres": [],
-  "media": "cnews",
-  "publie": "2026-12-25T14:12:32+00:00",
-  "titre": "Bas-Rhin : un homme interpellé pour un matricide présumé",
-  "url": "https://www.cnews.fr/france/2026-12-25/bas-rhin-un-homme-interpelle-pour-un-matricide-presume-1978726",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.cnews.fr/france/2026-12-25/bebes-defenestres-pantin-le-suspect-presente-samedi-un-juge-dinstruction-en-vue": {
   "anciens_titres": [],
@@ -7279,14 +7324,6 @@
   "url": "https://www.cnews.fr/france/2026-12-25/lille-condamne-pour-viols-un-homme-retrouve-apres-deux-ans-de-cavale-1978765",
   "vu": "2026-12-25T17:11:01+00:00"
  },
- "https://www.cnews.fr/france/2026-12-25/teddy-riner-saint-ouen-le-candidat-la-presidentielle-joue-les-arbitres-entre-deux": {
-  "anciens_titres": [],
-  "media": "cnews",
-  "publie": "2026-12-25T14:59:45+00:00",
-  "titre": "Teddy Riner : à Saint-Ouen, le candidat à la Présidentielle joue les arbitres entre deux hommes en pleine rue",
-  "url": "https://www.cnews.fr/france/2026-12-25/teddy-riner-saint-ouen-le-candidat-la-presidentielle-joue-les-arbitres-entre-deux",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.cnews.fr/france/2026-12-25/teddy-riner-saint-ouen-le-candidat-la-presidentielle-separe-deux-hommes-lors-dune": {
   "anciens_titres": [],
   "media": "cnews",
@@ -7302,14 +7339,6 @@
   "titre": "Vents violents : voici les 6 départements placés en vigilance jaune ce samedi",
   "url": "https://www.cnews.fr/france/2026-12-25/vents-violents-voici-les-6-departements-places-en-vigilance-jaune-ce-samedi",
   "vu": "2026-12-25T18:02:18+00:00"
- },
- "https://www.cnews.fr/france/2026-12-25/villejuif-un-mort-et-un-blesse-dans-une-fusillade-trois-individus-recherches": {
-  "anciens_titres": [],
-  "media": "cnews",
-  "publie": "2026-12-25T14:48:01+00:00",
-  "titre": "Villejuif : un mort et un blessé dans une fusillade, trois individus recherchés",
-  "url": "https://www.cnews.fr/france/2026-12-25/villejuif-un-mort-et-un-blesse-dans-une-fusillade-trois-individus-recherches",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.cnews.fr/france/2026-12-26/avalanches-voici-les-deux-departements-places-en-vigilance-jaune-ce-dimanche": {
   "anciens_titres": [],
@@ -7875,6 +7904,14 @@
   "url": "https://www.cnews.fr/france/2026-12-29/nouvel-2027-quelles-lignes-et-stations-restent-ouvertes-paris-toute-la-nuit",
   "vu": "2026-12-29T07:11:24+00:00"
  },
+ "https://www.cnews.fr/france/2026-12-29/orages-voici-les-2-departements-places-en-vigilance-jaune-ce-mercredi-1980535": {
+  "anciens_titres": [],
+  "media": "cnews",
+  "publie": "2026-12-29T15:29:40+00:00",
+  "titre": "Orages : voici les 2 départements placés en vigilance jaune ce mercredi",
+  "url": "https://www.cnews.fr/france/2026-12-29/orages-voici-les-2-departements-places-en-vigilance-jaune-ce-mercredi-1980535",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.cnews.fr/france/2026-12-29/sncf-les-prix-des-billets-geles-en-2027-sur-les-lignes-paris-clermont-ferrand-et": {
   "anciens_titres": [],
   "media": "cnews",
@@ -7882,6 +7919,14 @@
   "titre": "SNCF : les prix des billets gelés en 2027 sur les lignes Paris-Clermont-Ferrand et Paris-Orléans-Limoges-Toulouse",
   "url": "https://www.cnews.fr/france/2026-12-29/sncf-les-prix-des-billets-geles-en-2027-sur-les-lignes-paris-clermont-ferrand-et",
   "vu": "2026-12-29T11:20:39+00:00"
+ },
+ "https://www.cnews.fr/france/2026-12-29/vents-violents-voici-les-4-departements-places-en-vigilance-jaune-ce-mercredi": {
+  "anciens_titres": [],
+  "media": "cnews",
+  "publie": "2026-12-29T15:26:51+00:00",
+  "titre": "Vents violents : voici les 4 départements placés en vigilance jaune ce mercredi",
+  "url": "https://www.cnews.fr/france/2026-12-29/vents-violents-voici-les-4-departements-places-en-vigilance-jaune-ce-mercredi",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.cnews.fr/france/2026-12-29/voici-les-departements-ou-la-neige-pourrait-blanchir-les-routes-ce-samedi-1980325": {
   "anciens_titres": [],
@@ -7906,6 +7951,14 @@
   "titre": "Galettes des Rois : cette fève pourrait vous faire remporter de l'or",
   "url": "https://www.cnews.fr/insolite/2026-12-26/galettes-des-rois-cette-feve-pourrait-vous-faire-remporter-de-lor-1979113",
   "vu": "2026-12-26T16:00:10+00:00"
+ },
+ "https://www.cnews.fr/jeux-video/2026-12-29/gta-vi-est-une-perte-de-temps-pour-michael-jai-white-linterprete-du": {
+  "anciens_titres": [],
+  "media": "cnews",
+  "publie": "2026-12-29T15:38:38+00:00",
+  "titre": "GTA VI est «une perte de temps» pour Michael Jai White, l'interprète du charismatique personnage de Kordell dans le jeu",
+  "url": "https://www.cnews.fr/jeux-video/2026-12-29/gta-vi-est-une-perte-de-temps-pour-michael-jai-white-linterprete-du",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.cnews.fr/lifestyle/2026-12-26/coiffure-voici-la-couleur-de-cheveux-qui-rajeunit-vraiment-apres-45-ans": {
   "anciens_titres": [],
@@ -7954,14 +8007,6 @@
   "titre": "Intelligence artificielle : des agents autonomes échappent au contrôle d'Anthropic",
   "url": "https://www.cnews.fr/monde/2026-12-25/intelligence-artificielle-des-agents-autonomes-echappent-au-controle-danthropic",
   "vu": "2026-12-25T20:04:58+00:00"
- },
- "https://www.cnews.fr/monde/2026-12-25/quels-sont-les-cinq-pays-ou-les-chretiens-sont-les-plus-persecutes-1978714": {
-  "anciens_titres": [],
-  "media": "cnews",
-  "publie": "2026-12-25T14:06:49+00:00",
-  "titre": "Quels sont les cinq pays où les chrétiens sont les plus persécutés ?",
-  "url": "https://www.cnews.fr/monde/2026-12-25/quels-sont-les-cinq-pays-ou-les-chretiens-sont-les-plus-persecutes-1978714",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.cnews.fr/monde/2026-12-26/allemagne-quand-le-social-democrate-gerhard-schroder-se-tournait-vers-le": {
   "anciens_titres": [],
@@ -8337,6 +8382,22 @@
   "url": "https://www.cnews.fr/monde/2026-12-28/pourquoi-les-etats-unis-ont-ils-frappe-cuba-1979845",
   "vu": "2026-12-28T10:50:11+00:00"
  },
+ "https://www.cnews.fr/monde/2026-12-29/cuba-ce-que-la-dictature-communiste-interdit-aux-cubains-qui-nadherent-pas-au": {
+  "anciens_titres": [],
+  "media": "cnews",
+  "publie": "2026-12-29T14:45:46+00:00",
+  "titre": "Cuba : ce que la dictature communiste interdit aux Cubains qui n'adhèrent pas au parti",
+  "url": "https://www.cnews.fr/monde/2026-12-29/cuba-ce-que-la-dictature-communiste-interdit-aux-cubains-qui-nadherent-pas-au",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
+ "https://www.cnews.fr/monde/2026-12-29/exode-de-mariel-periode-speciale-ces-crises-qui-ont-faconne-le-cuba-daujourdhui": {
+  "anciens_titres": [],
+  "media": "cnews",
+  "publie": "2026-12-29T15:18:36+00:00",
+  "titre": "Exode de Mariel, « période spéciale »… Ces crises qui ont façonné le Cuba d'aujourd'hui",
+  "url": "https://www.cnews.fr/monde/2026-12-29/exode-de-mariel-periode-speciale-ces-crises-qui-ont-faconne-le-cuba-daujourdhui",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.cnews.fr/monde/2026-12-29/frappes-americaines-contre-cuba-donald-trump-tacle-emmanuel-macron-et-lui": {
   "anciens_titres": [],
   "media": "cnews",
@@ -8409,14 +8470,6 @@
   "url": "https://www.cnews.fr/monde/2026-12-29/voici-les-dix-personnalites-qui-ont-marque-lannee-2026-au-vatican-1980034",
   "vu": "2026-12-29T05:51:13+00:00"
  },
- "https://www.cnews.fr/people/2026-12-25/royaume-uni-pourquoi-la-reine-camilla-va-t-elle-manquer-loffice-de-noel-1978738": {
-  "anciens_titres": [],
-  "media": "cnews",
-  "publie": "2026-12-25T14:37:05+00:00",
-  "titre": "Royaume-Uni : pourquoi la reine Camilla va-t-elle manquer l'office de Noël ?",
-  "url": "https://www.cnews.fr/people/2026-12-25/royaume-uni-pourquoi-la-reine-camilla-va-t-elle-manquer-loffice-de-noel-1978738",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.cnews.fr/people/2026-12-28/bernard-dormale-veuf-de-brigitte-bardot-presente-ses-excuses-apres-son": {
   "anciens_titres": [],
   "media": "cnews",
@@ -8480,6 +8533,14 @@
   "titre": "Mort de Clint Eastwood : Morgan, la plus jeune fille de l'acteur disparu, lui rend un hommage touchant",
   "url": "https://www.cnews.fr/people/2026-12-28/mort-de-clint-eastwood-morgan-la-plus-jeune-fille-de-lacteur-disparu-lui-rend-un",
   "vu": "2026-12-28T08:43:30+00:00"
+ },
+ "https://www.cnews.fr/people/2026-12-29/bresil-un-influenceur-de-24-ans-meurt-dans-un-accident-de-moto-apres-avoir": {
+  "anciens_titres": [],
+  "media": "cnews",
+  "publie": "2026-12-29T14:55:03+00:00",
+  "titre": "Brésil : un influenceur de 24 ans meurt dans un accident de moto après avoir annoncé qu’il roulerait sans casque",
+  "url": "https://www.cnews.fr/people/2026-12-29/bresil-un-influenceur-de-24-ans-meurt-dans-un-accident-de-moto-apres-avoir",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.cnews.fr/people/2026-12-29/harry-potter-lacteur-jason-isaacs-est-revenu-sur-la-performance-de-johnny-flynn": {
   "anciens_titres": [],
@@ -9197,14 +9258,6 @@
   "url": "https://www.france24.com/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-l-apparition-d-hasina-%C3%A0-la-fronti%C3%A8re",
   "vu": "2026-12-29T07:11:24+00:00"
  },
- "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine": {
-  "anciens_titres": [],
-  "media": "france24",
-  "publie": "2026-12-25T14:30:33+00:00",
-  "titre": "La Finlande convoque l'ambassadeur russe après une \"grave violation\" de son espace aérien",
-  "url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.france24.com/fr/europe/20261226-serbie-le-candidat-des-%C3%A9tudiants-favori-de-la-pr%C3%A9sidentielle-apr%C3%A8s-le-choc-de-l-explosion-%C3%A0-baric": {
   "anciens_titres": [],
   "media": "france24",
@@ -9297,14 +9350,6 @@
   "url": "https://www.france24.com/fr/europe/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine",
   "vu": "2026-12-29T07:11:24+00:00"
  },
- "https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo": {
-  "anciens_titres": [],
-  "media": "france24",
-  "publie": "2026-12-25T14:24:54+00:00",
-  "titre": "Présidentielle 2027 : l'élection avancée d'une semaine, projet d'attentat contre LFI, le récap hebdo",
-  "url": "https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon": {
   "anciens_titres": [],
   "media": "france24",
@@ -9352,6 +9397,14 @@
   "titre": "Plusieurs rassemblements en France pour dénoncer l'attaque américaine à Cuba",
   "url": "https://www.france24.com/fr/france/20261228-plusieurs-rassemblements-en-france-pour-d%C3%A9noncer-l-attaque-am%C3%A9ricaine-%C3%A0-cuba",
   "vu": "2026-12-28T22:36:01+00:00"
+ },
+ "https://www.france24.com/fr/france/20261229-animaux-sauvages-coraux-ivoire-des-trafics-en-expansion-selon-les-douanes-fran%C3%A7aises": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-29T10:20:16+00:00",
+  "titre": "Animaux sauvages, coraux, ivoire : des trafics en expansion, selon les douanes françaises",
+  "url": "https://www.france24.com/fr/france/20261229-animaux-sauvages-coraux-ivoire-des-trafics-en-expansion-selon-les-douanes-fran%C3%A7aises",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.france24.com/fr/info-en-continu/20261226-serbie-les-%C3%A9tudiants-favoris-d-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res": {
   "anciens_titres": [],
@@ -9479,22 +9532,6 @@
   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-deux-fr%C3%A8res-sauvent-des-skieurs-emport%C3%A9s-par-une-avalanche-en-savoie",
   "vu": "2026-12-25T16:11:03+00:00"
  },
- "https://www.france24.com/fr/vid%C3%A9o/20261225-en-ukraine-les-48-heures-de-tr%C3%AAve-pour-no%C3%ABl-touchent-%C3%A0-leur-fin": {
-  "anciens_titres": [],
-  "media": "france24",
-  "publie": "2026-12-25T14:30:40+00:00",
-  "titre": "En Ukraine, les 48 heures de trêve pour Noël touchent à leur fin",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-en-ukraine-les-48-heures-de-tr%C3%AAve-pour-no%C3%ABl-touchent-%C3%A0-leur-fin",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
- "https://www.france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs": {
-  "anciens_titres": [],
-  "media": "france24",
-  "publie": "2026-12-25T14:32:24+00:00",
-  "titre": "Finlande : l'engin volant abattu \"probablement\" un missile russe chargé d'explosifs",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.france24.com/fr/vid%C3%A9o/20261225-madagascar-une-task-force-mise-en-place-pour-f%C3%AAter-no%C3%ABl-en-s%C3%A9curit%C3%A9": {
   "anciens_titres": [],
   "media": "france24",
@@ -9502,22 +9539,6 @@
   "titre": "Madagascar : une task force mise en place pour fêter Noël en sécurité",
   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-madagascar-une-task-force-mise-en-place-pour-f%C3%AAter-no%C3%ABl-en-s%C3%A9curit%C3%A9",
   "vu": "2026-12-25T21:07:32+00:00"
- },
- "https://www.france24.com/fr/vid%C3%A9o/20261225-no%C3%ABl-au-c%C5%93ur-de-la-junte-birmane-une-tr%C3%AAve-de-36-heures-pour-les-chr%C3%A9tiens": {
-  "anciens_titres": [],
-  "media": "france24",
-  "publie": "2026-12-25T14:33:34+00:00",
-  "titre": "Noël au cœur de la junte birmane : une trêve de 36 heures pour les chrétiens",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-no%C3%ABl-au-c%C5%93ur-de-la-junte-birmane-une-tr%C3%AAve-de-36-heures-pour-les-chr%C3%A9tiens",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
- "https://www.france24.com/fr/vid%C3%A9o/20261225-rd-congo-un-p%C3%A8re-no%C3%ABl-redonne-le-sourire-aux-enfants-de-goma-malgr%C3%A9-la-guerre": {
-  "anciens_titres": [],
-  "media": "france24",
-  "publie": "2026-12-25T14:48:43+00:00",
-  "titre": "RD Congo : un Père Noël redonne le sourire aux enfants de Goma malgré la guerre",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-rd-congo-un-p%C3%A8re-no%C3%ABl-redonne-le-sourire-aux-enfants-de-goma-malgr%C3%A9-la-guerre",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba": {
   "anciens_titres": [],
@@ -10109,6 +10130,14 @@
   "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-%C3%A0-miami-la-diaspora-cubaine-se-r%C3%A9jouit",
   "vu": "2026-12-29T05:51:13+00:00"
  },
+ "https://www.france24.com/fr/vid%C3%A9o/20261229-arr%C3%AAtez-les-guerres-le-message-de-paix-de-cristiano-ronaldo": {
+  "anciens_titres": [],
+  "media": "france24",
+  "publie": "2026-12-29T15:12:04+00:00",
+  "titre": "\"Arrêtez les guerres\" : le message de paix de Cristiano Ronaldo",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-arr%C3%AAtez-les-guerres-le-message-de-paix-de-cristiano-ronaldo",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.france24.com/fr/vid%C3%A9o/20261229-cameroun-les-organisateurs-du-concert-de-tiakola-interpell%C3%A9s": {
   "anciens_titres": [],
   "media": "france24",
@@ -10285,14 +10314,6 @@
   "url": "https://www.franceinfo.fr/culture/bd/la-voix-du-diable-le-roman-graphique-qui-raconte-la-genese-et-la-fabrication-de-l-exorciste-un-film-qui-a-terrorise-le-monde_8342090.html",
   "vu": "2026-12-26T16:38:27+00:00"
  },
- "https://www.franceinfo.fr/culture/cinema/comment-rester-dans-l-ambiance-rocky-apres-la-sortie-du-film-i-play-rocky_8343308.html": {
-  "anciens_titres": [],
-  "media": "francetvinfo",
-  "publie": "2026-12-25T14:55:02+00:00",
-  "titre": "Comment rester dans l'ambiance \"Rocky\" après la sortie du film \"I Play Rocky\"",
-  "url": "https://www.franceinfo.fr/culture/cinema/comment-rester-dans-l-ambiance-rocky-apres-la-sortie-du-film-i-play-rocky_8343308.html",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.franceinfo.fr/culture/cinema/l-homme-qui-s-envola-charlotte-gainsbourg-yvan-attal-et-pierre-deladonchamps-dans-un-thriller-a-tiroirs-autour-d-une-disparition-enigmatique_8322087.html": {
   "anciens_titres": [],
   "media": "francetvinfo",
@@ -10395,14 +10416,6 @@
   "url": "https://www.franceinfo.fr/culture/patrimoine/l-ancienne-maison-du-general-de-gaulle-classee-monument-historique_8345969.html",
   "vu": "2026-12-27T12:43:09+00:00"
  },
- "https://www.franceinfo.fr/culture/patrimoine/reportage-cette-uvre-unique-aura-un-protocole-unique-l-operation-de-restauration-de-la-tenture-de-l-apocalypse-commence_8344238.html": {
-  "anciens_titres": [],
-  "media": "francetvinfo",
-  "publie": "2026-12-25T13:42:47+00:00",
-  "titre": "\"Cette œuvre unique aura un protocole unique\" : l'opération de restauration de la tenture de l'Apocalypse commence",
-  "url": "https://www.franceinfo.fr/culture/patrimoine/reportage-cette-uvre-unique-aura-un-protocole-unique-l-operation-de-restauration-de-la-tenture-de-l-apocalypse-commence_8344238.html",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.franceinfo.fr/culture/patrimoine/un-rocher-prehistorique-classe-monument-historique-partiellement-detruit-en-dordogne-une-enquete-ouverte_8347040.html": {
   "anciens_titres": [],
   "media": "francetvinfo",
@@ -10410,14 +10423,6 @@
   "titre": "Un rocher préhistorique classé monument historique partiellement détruit en Dordogne, une enquête ouverte",
   "url": "https://www.franceinfo.fr/culture/patrimoine/un-rocher-prehistorique-classe-monument-historique-partiellement-detruit-en-dordogne-une-enquete-ouverte_8347040.html",
   "vu": "2026-12-28T16:47:15+00:00"
- },
- "https://www.franceinfo.fr/culture/series/harry-potter-un-retour-a-l-ecole-des-sorciers-qui-tient-toutes-ses-promesses_8344229.html": {
-  "anciens_titres": [],
-  "media": "francetvinfo",
-  "publie": "2026-12-25T13:54:19+00:00",
-  "titre": "\"Harry Potter\" : un retour à l'école des sorciers qui tient toutes ses promesses",
-  "url": "https://www.franceinfo.fr/culture/series/harry-potter-un-retour-a-l-ecole-des-sorciers-qui-tient-toutes-ses-promesses_8344229.html",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.franceinfo.fr/culture/series/la-serie-harry-potter-a-l-ecole-des-sorciers-bat-tous-les-records-d-audience-sur-hbo-max_8348552.html": {
   "anciens_titres": [],
@@ -10575,6 +10580,14 @@
   "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/une-jeune-baleine-morte-s-est-echouee-sur-la-plage-de-bidart-dans-les-pyrenees-atlantiques_8346596.html",
   "vu": "2026-12-28T05:56:54+00:00"
  },
+ "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/treize-chiens-de-chasse-empoisonnes-a-la-mort-aux-rats-lors-d-une-battue-dans-le-gard_8348648.html": {
+  "anciens_titres": [],
+  "media": "francetvinfo",
+  "publie": "2026-12-29T13:54:35+00:00",
+  "titre": "Treize chiens de chasse empoisonnés à la mort-aux-rats lors d'une battue dans le Gard",
+  "url": "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/treize-chiens-de-chasse-empoisonnes-a-la-mort-aux-rats-lors-d-une-battue-dans-le-gard_8348648.html",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.franceinfo.fr/environnement/catastrophes-naturelles/les-catastrophes-climatiques-ont-coute-plus-de-125-milliards-d-euros-de-degats-partout-dans-le-monde-en-2026_8347271.html": {
   "anciens_titres": [
    "Les catastrophes climatiques ont coûté plus de 125 milliards d'euros de dégâts partout dans le monde en 2026",
@@ -10681,6 +10694,14 @@
   "titre": "Pneus neige : pour la première fois, des automobilistes mal équipés peuvent être verbalisés dans deux départements des Alpes",
   "url": "https://www.franceinfo.fr/environnement/meteo/neige/pneus-neige-pour-la-premiere-fois-des-automobilistes-mal-equipes-peuvent-etre-verbalises-dans-deux-departements-des-alpes_8344976.html",
   "vu": "2026-12-26T10:30:41+00:00"
+ },
+ "https://www.franceinfo.fr/environnement/plusieurs-projets-de-centres-de-donnees-contestes-a-marseille-et-en-ile-de-france-on-a-le-meme-probleme-partout-deplore-france-nature-environnement_8348609.html": {
+  "anciens_titres": [],
+  "media": "francetvinfo",
+  "publie": "2026-12-29T13:50:25+00:00",
+  "titre": "\"On a le même problème partout\" : France nature environnement s'indigne face à la multiplication des projets de centres de données, contestés en Ile-de-France et à Marseille",
+  "url": "https://www.franceinfo.fr/environnement/plusieurs-projets-de-centres-de-donnees-contestes-a-marseille-et-en-ile-de-france-on-a-le-meme-probleme-partout-deplore-france-nature-environnement_8348609.html",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.franceinfo.fr/environnement/reportage-il-faut-plusieurs-semaines-pour-eloigner-le-nuage-d-oiseaux-a-rome-l-arrivee-de-centaines-de-milliers-d-etourneaux-pour-l-hiver-exaspere-les-habitants_8345840.html": {
   "anciens_titres": [],
@@ -10943,14 +10964,6 @@
   "url": "https://www.franceinfo.fr/faits-divers/un-homme-en-garde-a-vue-a-lisieux-pour-avoir-fait-des-saluts-nazis-et-profere-des-menaces-d-attentat_8346116.html",
   "vu": "2026-12-27T16:01:38+00:00"
  },
- "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html": {
-  "anciens_titres": [],
-  "media": "francetvinfo",
-  "publie": "2026-12-25T15:03:04+00:00",
-  "titre": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris",
-  "url": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html": {
   "anciens_titres": [
    "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée avec l'aide de centaines de bénévoles"
@@ -11181,15 +11194,24 @@
   "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-ne-represente-aucune-menace-pour-aucun-pays-du-monde-et-n-a-pas-les-armements-pour-riposter-aux-etats-unis-affirme-l-ambassadrice-de-cuba-en-france_8348264.html",
   "vu": "2026-12-29T07:11:24+00:00"
  },
+ "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/de-quels-moyens-militaires-dispose-reellement-cuba-face-aux-frappes-americaines_8348597.html": {
+  "anciens_titres": [],
+  "media": "francetvinfo",
+  "publie": "2026-12-29T15:25:01+00:00",
+  "titre": "De quels moyens militaires dispose réellement Cuba face aux frappes américaines ?",
+  "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/de-quels-moyens-militaires-dispose-reellement-cuba-face-aux-frappes-americaines_8348597.html",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html": {
   "anciens_titres": [
    "Frappes américaines à Cuba : le Conseil de sécurité de l'ONU se réunit mardi après-midi",
    "Frappes américaines à Cuba : la Chine estime que l'opération des Etats-Unis risque de \"saper\" la paix en Amérique latine et dans les Caraïbes",
-   "Frappes américaines à Cuba : au moins deux bâtiments détruits, selon l'analyse d'images satellite"
+   "Frappes américaines à Cuba : au moins deux bâtiments détruits, selon l'analyse d'images satellite",
+   "Frappes américaines à Cuba : les États-Unis prolongent l'interdiction de survoler l'île pour leurs compagnies aériennes"
   ],
   "media": "francetvinfo",
   "publie": "2026-12-29T05:39:22+00:00",
-  "titre": "Frappes américaines à Cuba : les États-Unis prolongent l'interdiction de survoler l'île pour leurs compagnies aériennes",
+  "titre": "Frappes américaines à Cuba : Vladimir Poutine exprime sa \"solidarité\" auprès du président Miguel Diaz-Canel",
   "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
   "vu": "2026-12-29T05:51:13+00:00"
  },
@@ -11480,10 +11502,12 @@
   "vu": "2026-12-27T20:29:55+00:00"
  },
  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-et-la-russie-annoncent-un-echange-de-700-prisonniers-fin-decembre_8348213.html": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "L'Ukraine et la Russie annoncent un échange de 700 prisonniers fin décembre"
+  ],
   "media": "francetvinfo",
   "publie": "2026-12-29T06:16:17+00:00",
-  "titre": "L'Ukraine et la Russie annoncent un échange de 700 prisonniers fin décembre",
+  "titre": "Donald Trump confirme un échange de 1 400 prisonniers russes et ukrainiens les 30 et 31 décembre, dans le cadre de la trêve du Nouvel An entre les deux pays",
   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-et-la-russie-annoncent-un-echange-de-700-prisonniers-fin-decembre_8348213.html",
   "vu": "2026-12-29T07:11:24+00:00"
  },
@@ -11534,16 +11558,6 @@
   "titre": "Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7",
   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html",
   "vu": "2026-12-27T16:01:38+00:00"
- },
- "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/l-iran-affirme-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_8344418.html": {
-  "anciens_titres": [
-   "L'Iran affirme avoir autorisé le passage de navires chinois par le détroit d'Ormuz malgré le blocus américain"
-  ],
-  "media": "francetvinfo",
-  "publie": "2026-12-25T14:57:26+00:00",
-  "titre": "L'Iran affirme avoir autorisé le passage de navires chinois par le détroit d'Ormuz, malgré le blocus américain",
-  "url": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/l-iran-affirme-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_8344418.html",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/apres-10-mois-de-guerre-l-iran-confirme-avoir-recu-un-message-du-vice-president-americain-j-d-vance-pour-des-negociations-directes_8347100.html": {
   "anciens_titres": [],
@@ -11791,6 +11805,14 @@
   "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/des-heures-et-des-heures-sans-la-clim-sans-les-toilettes-des-passagers-bloques-toute-la-nuit-dans-un-tgv_8348561.html",
   "vu": "2026-12-29T13:35:36+00:00"
  },
+ "https://www.franceinfo.fr/replay-jt/france-2/13-heures/filtrage-aux-urgences-les-patients-desempares-face-a-la-mesure-prise-pour-desengorger-le-service-dans-le-lot-et-garonne_8348636.html": {
+  "anciens_titres": [],
+  "media": "francetvinfo",
+  "publie": "2026-12-29T15:28:39+00:00",
+  "titre": "Filtrage aux urgences : les patients désemparés face à la mesure prise pour désengorger le service dans le Lot-et-Garonne",
+  "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/filtrage-aux-urgences-les-patients-desempares-face-a-la-mesure-prise-pour-desengorger-le-service-dans-le-lot-et-garonne_8348636.html",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.franceinfo.fr/replay-jt/france-2/13-heures/je-ne-m-attendais-pas-a-un-tel-accueil-teddy-riner-en-campagne-sur-ses-terres-en-guadeloupe_8346059.html": {
   "anciens_titres": [],
   "media": "francetvinfo",
@@ -11806,6 +11828,14 @@
   "titre": "\"La France n'est pas si divisée que ça\" : la marche contre le racisme arrive à son terme après 800 km",
   "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/la-france-n-est-pas-si-divisee-que-ca-la-marche-contre-le-racisme-arrive-a-son-terme-apres-800-km_8346032.html",
   "vu": "2026-12-27T13:42:52+00:00"
+ },
+ "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-stationnement-devient-interdit-a-proximite-des-passages-pietons_8348669.html": {
+  "anciens_titres": [],
+  "media": "francetvinfo",
+  "publie": "2026-12-29T15:29:10+00:00",
+  "titre": "A partir du 1er janvier, le stationnement devient interdit à proximité des passages piétons pour améliorer la visibilité",
+  "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-stationnement-devient-interdit-a-proximite-des-passages-pietons_8348669.html",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-15-ans-le-canal-de-bauzemont-partiellement-vide-pour-retrouver-l-adolescente_8346296.html": {
   "anciens_titres": [],
@@ -11936,14 +11966,6 @@
   "titre": "Colliers GPS, distributeurs de croquettes intelligents... les objets connectés à la conquête de nos animaux de compagnie",
   "url": "https://www.franceinfo.fr/replay-radio/nouveau-monde/colliers-gps-distributeurs-de-croquettes-intelligents-les-objets-connectes-a-la-conquete-de-nos-animaux-de-compagnie_8314311.html",
   "vu": "2026-12-26T17:28:49+00:00"
- },
- "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-une-avancee-majeure-souligne-une-oncologue_8344424.html": {
-  "anciens_titres": [],
-  "media": "francetvinfo",
-  "publie": "2026-12-25T14:47:58+00:00",
-  "titre": "L'accès accéléré au nouveau traitement contre le cancer du pancréas est une \"avancée majeure\", souligne une oncologue",
-  "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-une-avancee-majeure-souligne-une-oncologue_8344424.html",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html": {
   "anciens_titres": [],
@@ -12528,6 +12550,14 @@
   "url": "https://www.humanite.fr/-/-/la-chine-condamne-fermement-le-bombardement-de-cuba",
   "vu": "2026-12-28T12:51:56+00:00"
  },
+ "https://www.humanite.fr/-/-/la-force-de-la-loi-doit-prevaloir-sur-la-loi-de-la-force-antonio-guterres-secretaire-general-de-lonu": {
+  "anciens_titres": [],
+  "media": "humanite",
+  "publie": "2026-12-29T15:17:22+00:00",
+  "titre": "« La force de la loi doit prévaloir sur la loi de la force » (Antonio Guterres, secrétaire général de l’ONU)",
+  "url": "https://www.humanite.fr/-/-/la-force-de-la-loi-doit-prevaloir-sur-la-loi-de-la-force-antonio-guterres-secretaire-general-de-lonu",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.humanite.fr/-/-/la-mission-cubaine-a-lonu-denonce-une-atteinte-inacceptable-a-la-souverainete-de-lile-communiste": {
   "anciens_titres": [],
   "media": "humanite",
@@ -12599,6 +12629,14 @@
   "titre": "Le Congrès états-unien n’a pas été prévenu avant l’agression de Cuba",
   "url": "https://www.humanite.fr/-/-/le-congres-etats-unien-na-pas-ete-prevenu-avant-lagression-de-cuba",
   "vu": "2026-12-28T13:59:40+00:00"
+ },
+ "https://www.humanite.fr/-/-/le-conseil-de-securite-de-lonu-demarre-sa-reunion-durgence": {
+  "anciens_titres": [],
+  "media": "humanite",
+  "publie": "2026-12-29T15:00:00+00:00",
+  "titre": "Le Conseil de sécurité de l’ONU démarre sa réunion d’urgence",
+  "url": "https://www.humanite.fr/-/-/le-conseil-de-securite-de-lonu-demarre-sa-reunion-durgence",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.humanite.fr/-/-/le-conseil-de-securite-des-nations-unies-se-reunira-en-urgence-ce-mardi": {
   "anciens_titres": [],
@@ -12695,6 +12733,14 @@
   "titre": "Les organisations de masse appellent à une manifestation à 15 heures à Cuba",
   "url": "https://www.humanite.fr/-/-/les-organisations-de-masse-appellent-a-une-manifestation-a-15-heures-a-cuba",
   "vu": "2026-12-28T13:59:40+00:00"
+ },
+ "https://www.humanite.fr/-/-/les-pays-du-monde-qui-condamnent-lattaque-contre-cuba": {
+  "anciens_titres": [],
+  "media": "humanite",
+  "publie": "2026-12-29T15:30:00+00:00",
+  "titre": "Les pays du monde qui condamnent l’attaque contre Cuba",
+  "url": "https://www.humanite.fr/-/-/les-pays-du-monde-qui-condamnent-lattaque-contre-cuba",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.humanite.fr/-/-/les-trois-oeuvres-a-visionner-pour-mieux-comprendre-lhistoire-cubaine": {
   "anciens_titres": [],
@@ -13218,6 +13264,14 @@
   "url": "https://www.humanite.fr/monde/election-presidentielle/avec-lelection-de-son-nouveau-president-la-serbie-confirme-la-vague-mouvement-etudiant-de-novembre",
   "vu": "2026-12-28T16:47:15+00:00"
  },
+ "https://www.humanite.fr/monde/espagne/ilarina-querub-la-maricarmen-portugaise-ne-sera-pas-expulsee-de-son-logement": {
+  "anciens_titres": [],
+  "media": "humanite",
+  "publie": "2026-12-29T15:04:47+00:00",
+  "titre": "Ilarina Querub, la « Maricarmen portugaise », ne sera pas expulsée de son logement",
+  "url": "https://www.humanite.fr/monde/espagne/ilarina-querub-la-maricarmen-portugaise-ne-sera-pas-expulsee-de-son-logement",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.humanite.fr/monde/ethiopie/au-moins-75-000-morts-a-gaza-desescalade-entre-la-russie-et-la-finlande-des-milliers-de-deplaces-dans-lest-du-soudan-notre-recap-de-lactu-internationale": {
   "anciens_titres": [],
   "media": "humanite",
@@ -13428,14 +13482,6 @@
   "url": "https://www.humanite.fr/social-et-economie/bhv/le-bhv-ferme-definitivement-ses-portes-florine-biais-la-deleguee-cgt-qui-demande-des-comptes-aux-responsables-de-ce-naufrage",
   "vu": "2026-12-27T17:03:57+00:00"
  },
- "https://www.humanite.fr/social-et-economie/cfdt/baptiste-giraud-beaucoup-de-syndicalistes-ne-croient-plus-au-dialogue-social": {
-  "anciens_titres": [],
-  "media": "humanite",
-  "publie": "2026-12-25T14:30:00+00:00",
-  "titre": "Baptiste Giraud : « Beaucoup de syndicalistes ne croient plus au dialogue social »",
-  "url": "https://www.humanite.fr/social-et-economie/cfdt/baptiste-giraud-beaucoup-de-syndicalistes-ne-croient-plus-au-dialogue-social",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.humanite.fr/social-et-economie/jets-prives/chefs-detats-oligarques-patrons-milliardaires-a-saint-marin-un-aerodrome-prise-par-les-riches-en-quete-de-discretion": {
   "anciens_titres": [],
   "media": "humanite",
@@ -13537,6 +13583,14 @@
   "titre": "Football : le Boxing Day, l’instrumentalisation d’une tradition populaire à des fins sportives et commerciales",
   "url": "https://www.humanite.fr/sports/clubs-de-football/football-le-boxing-day-linstrumentalisation-dune-tradition-populaire-a-des-fins-sportives-et-commerciales",
   "vu": "2026-12-25T19:17:21+00:00"
+ },
+ "https://www.humanite.fr/sports/sports/la-france-deuxieme-nation-sportive-mondiale-en-2026": {
+  "anciens_titres": [],
+  "media": "humanite",
+  "publie": "2026-12-29T15:19:54+00:00",
+  "titre": "La France deuxième nation sportive mondiale en 2026",
+  "url": "https://www.humanite.fr/sports/sports/la-france-deuxieme-nation-sportive-mondiale-en-2026",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.la-croix.com/a-vif/attendez-vous-toujours-le-messie-20261228": {
   "anciens_titres": [],
@@ -13649,6 +13703,14 @@
   "titre": "Cameroun : bousculade mortelle avant un concert du rappeur français Tiakola",
   "url": "https://www.la-croix.com/cameroun-21-morts-et-31-blesses-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-20261227",
   "vu": "2026-12-27T17:59:14+00:00"
+ },
+ "https://www.la-croix.com/culture/centenaire-de-la-mort-de-rilke-retraduits-les-sonnets-a-orphee-retrouvent-leur-puissance-poetique-20261229": {
+  "anciens_titres": [],
+  "media": "lacroix",
+  "publie": "2026-12-29T15:10:50+00:00",
+  "titre": "Centenaire de la mort de Rilke : retraduits, les « Sonnets à Orphée » retrouvent leur puissance poétique",
+  "url": "https://www.la-croix.com/culture/centenaire-de-la-mort-de-rilke-retraduits-les-sonnets-a-orphee-retrouvent-leur-puissance-poetique-20261229",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.la-croix.com/culture/cinema-3-chiffres-d-une-annee-2026-record-pour-les-salles-20261228": {
   "anciens_titres": [],
@@ -13788,14 +13850,6 @@
   "url": "https://www.la-croix.com/international/attaques-americaines-sur-cuba-de-platt-a-trump-plus-d-un-siecle-dingerences-20261228",
   "vu": "2026-12-28T18:44:48+00:00"
  },
- "https://www.la-croix.com/international/aux-pays-bas-les-lunettes-connectees-de-meta-interdites-a-la-vente-20261225": {
-  "anciens_titres": [],
-  "media": "lacroix",
-  "publie": "2026-12-25T14:35:08+00:00",
-  "titre": "Aux Pays-Bas, les lunettes connectées de Meta interdites à la vente",
-  "url": "https://www.la-croix.com/international/aux-pays-bas-les-lunettes-connectees-de-meta-interdites-a-la-vente-20261225",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.la-croix.com/international/bombardements-americains-sur-cuba-trump-attaque-la-havane-le-monde-s-indigne-20261228": {
   "anciens_titres": [],
   "media": "lacroix",
@@ -13841,11 +13895,12 @@
   "anciens_titres": [
    "DIRECT. Attaques américaines sur Cuba : suivez les dernières infos après les frappes de Trump",
    "DIRECT. Frappes américaines sur Cuba : après l’attaque de Trump, réunion d’urgence de l’ONU à 16h",
-   "DIRECT. Frappes américaines sur Cuba : réunion d’urgence de l’ONU à 16 h... Le point à la mi-journée"
+   "DIRECT. Frappes américaines sur Cuba : réunion d’urgence de l’ONU à 16 h... Le point à la mi-journée",
+   "DIRECT. Frappes américaines sur Cuba : réunion d’urgence de l’ONU ; deux bâtiments détruits à La Havane"
   ],
   "media": "lacroix",
   "publie": "2026-12-29T07:04:01+00:00",
-  "titre": "DIRECT. Frappes américaines sur Cuba : réunion d’urgence de l’ONU ; deux bâtiments détruits à La Havane",
+  "titre": "DIRECT. Frappes américaines sur Cuba : l’ONU appelle à s’abstenir de toute nouvelle action militaire",
   "url": "https://www.la-croix.com/international/direct-attaques-americaines-trump-cuba-usa-attaque-info-aujourdhui-20261229",
   "vu": "2026-12-29T07:11:24+00:00"
  },
@@ -14157,14 +14212,6 @@
   "url": "https://www.la-croix.com/religion/la-messe-au-cour-de-nos-vies-de-gaspard-craplet-une-plongee-dans-le-sens-de-l-eucharistie-20261225",
   "vu": "2026-12-27T07:49:40+00:00"
  },
- "https://www.la-croix.com/religion/la-messe-offre-un-horizon-d-esperance-a-trappes-la-joie-de-noel-dune-paroisse-qui-refuse-le-repli-20261225": {
-  "anciens_titres": [],
-  "media": "lacroix",
-  "publie": "2026-12-25T15:07:08+00:00",
-  "titre": "« La messe offre un horizon d’espérance » : à Trappes, la joie de Noël d’une paroisse qui refuse le repli",
-  "url": "https://www.la-croix.com/religion/la-messe-offre-un-horizon-d-esperance-a-trappes-la-joie-de-noel-dune-paroisse-qui-refuse-le-repli-20261225",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.la-croix.com/religion/la-ou-surgit-la-lumiere-l-obscurite-peut-encore-demeurer-commentaire-de-levangile-du-mardi-29-decembre-20261222": {
   "anciens_titres": [],
   "media": "lacroix",
@@ -14220,6 +14267,14 @@
   "titre": "Vatican : trois femmes face à la Curie",
   "url": "https://www.la-croix.com/religion/vatican-trois-femmes-face-a-la-curie-20261225",
   "vu": "2026-12-26T05:37:40+00:00"
+ },
+ "https://www.la-croix.com/religion/vous-etes-les-fils-bien-aimes-du-pere-leon-xiv-salue-les-jeunes-de-taize-reunis-en-pologne-20261229": {
+  "anciens_titres": [],
+  "media": "lacroix",
+  "publie": "2026-12-29T15:17:25+00:00",
+  "titre": "« Vous êtes les fils bien-aimés du Père » : Léon XIV salue les jeunes de Taizé réunis en Pologne",
+  "url": "https://www.la-croix.com/religion/vous-etes-les-fils-bien-aimes-du-pere-leon-xiv-salue-les-jeunes-de-taize-reunis-en-pologne-20261229",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.la-croix.com/sante/covid-long-lancement-de-la-plateforme-permettant-l-information-et-le-suivi-des-malades-20261229": {
   "anciens_titres": [],
@@ -14319,14 +14374,6 @@
   "url": "https://www.la-croix.com/societe/sequelles-a-vie-deces-a-l-approche-du-nouvel-an-les-autorites-rappellent-les-dangers-du-protoxyde-dazote-20261228",
   "vu": "2026-12-29T07:11:24+00:00"
  },
- "https://www.la-croix.com/societe/val-de-marne-un-mort-et-un-blesse-par-balle-en-pleine-rue-a-villejuif-20261225": {
-  "anciens_titres": [],
-  "media": "lacroix",
-  "publie": "2026-12-25T14:25:48+00:00",
-  "titre": "Val-de-Marne : un mort et un blessé par balle en pleine rue à Villejuif",
-  "url": "https://www.la-croix.com/societe/val-de-marne-un-mort-et-un-blesse-par-balle-en-pleine-rue-a-villejuif-20261225",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.la-croix.com/sport/fanny-schmutz-guide-de-haute-montagne-et-modele-malgre-elle-20261229": {
   "anciens_titres": [],
   "media": "lacroix",
@@ -14390,14 +14437,6 @@
   "titre": "Shein, rachat par les Galeries Lafayette, redressement judiciaire... Quelles sont les grandes dates qui ont marqué l'histoire du BHV ?",
   "url": "https://www.latribune.fr/article/economie/21132617559697/shein-rachat-par-les-galeries-lafayette-redressement-judiciaire-quelles-sont-les-grandes-dates-qui-ont-marque-lhistoire-du-bhv",
   "vu": "2026-12-27T15:07:08+00:00"
- },
- "https://www.latribune.fr/article/economie/agroconso/1087316036993/argent-recu-a-noel-faut-il-declarer-les-cadeaux-de-ses-proches-aux-impots": {
-  "anciens_titres": [],
-  "media": "latribune",
-  "publie": "2026-12-25T15:00:00+00:00",
-  "titre": "Argent reçu à Noël : faut-il déclarer les cadeaux de ses proches aux impôts ?",
-  "url": "https://www.latribune.fr/article/economie/agroconso/1087316036993/argent-recu-a-noel-faut-il-declarer-les-cadeaux-de-ses-proches-aux-impots",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.latribune.fr/article/economie/agroconso/1594993236598414/revendre-ses-cadeaux-de-noel-une-necessite-pour-retrouver-du-pouvoir-dachat": {
   "anciens_titres": [],
@@ -14870,6 +14909,22 @@
   "titre": "Un an après la disparition de Brigitte Bardot, la guerre fait rage entre son compagnon et sa fondation",
   "url": "https://www.lefigaro.fr/cinema/un-an-apres-la-disparition-de-brigitte-bardot-la-guerre-fait-rage-entre-son-compagnon-et-sa-fondation-20261227",
   "vu": "2026-12-27T13:42:52+00:00"
+ },
+ "https://www.lefigaro.fr/cinema/you-can-see-everything-le-jeu-troublant-entre-l-arnaqueuse-de-la-tech-et-un-maitre-du-malaise-20261229": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-29T15:00:00+00:00",
+  "titre": "You Can See Everything, le jeu troublant entre l’arnaqueuse de la tech et un maître du malaise",
+  "url": "https://www.lefigaro.fr/cinema/you-can-see-everything-le-jeu-troublant-entre-l-arnaqueuse-de-la-tech-et-un-maitre-du-malaise-20261229",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
+ "https://www.lefigaro.fr/cinema/you-can-see-everything-qui-est-nathan-fielder-le-vrai-personnage-du-docu-fiction-sur-l-arnaqueuse-elizabeth-holmes-20261229": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-29T10:30:00+00:00",
+  "titre": "You Can See Everything : qui est Nathan Fielder, le vrai personnage du docu-fiction sur l’arnaqueuse Elizabeth Holmes ?",
+  "url": "https://www.lefigaro.fr/cinema/you-can-see-everything-qui-est-nathan-fielder-le-vrai-personnage-du-docu-fiction-sur-l-arnaqueuse-elizabeth-holmes-20261229",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.lefigaro.fr/conjoncture/brie-camembert-gorgonzola-parmesan-la-france-et-l-italie-sous-la-menace-du-farm-bill-de-trump-20261226": {
   "anciens_titres": [
@@ -15780,11 +15835,12 @@
    "EN DIRECT - «Cuba ne représente aucune menace pour aucun pays du monde», affirme l’ambassadrice de l’île communiste en France",
    "EN DIRECT - Frappes américaines sur: l’île communiste sous la menace de nouvelles frappes, un conseil de sécurité de l’ONU se réunit cet après-midi",
    "EN DIRECT - Frappes américaines sur Cuba : Manuel Cuesta, figure de la dissidence, emprisonnée après l’attaque",
-   "EN DIRECT - Frappes américaines sur Cuba : Manuel Cuesta, figure de la dissidence, emprisonné après l’attaque"
+   "EN DIRECT - Frappes américaines sur Cuba : Manuel Cuesta, figure de la dissidence, emprisonné après l’attaque",
+   "EN DIRECT - Frappes américaines sur Cuba : Londres «ne peut pas soutenir» ces attaques, affirme Andy Burnham"
   ],
   "media": "lefigaro",
   "publie": "2026-12-29T05:45:23+00:00",
-  "titre": "EN DIRECT - Frappes américaines sur Cuba : Londres «ne peut pas soutenir» ces attaques, affirme Andy Burnham",
+  "titre": "EN DIRECT - Frappes américaines sur Cuba : le chef de l’ONU appelle à s’abstenir de toute nouvelle action militaire sur l’île",
   "url": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
   "vu": "2026-12-29T05:51:13+00:00"
  },
@@ -15863,6 +15919,14 @@
   "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-reunion-d-urgence-du-conseil-de-securite-de-l-onu-ce-mardi-20261229",
   "vu": "2026-12-29T07:11:24+00:00"
  },
+ "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-vladimir-poutine-affiche-sa-ferme-solidarite-avec-la-havane-20261229": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-29T15:25:44+00:00",
+  "titre": "Frappes américaines à Cuba : Vladimir Poutine affiche sa «ferme solidarité» avec La Havane",
+  "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-vladimir-poutine-affiche-sa-ferme-solidarite-avec-la-havane-20261229",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.lefigaro.fr/international/frappes-israeliennes-au-liban-le-president-denonce-une-dangereuse-escalade-20261227": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -15878,6 +15942,14 @@
   "titre": "Guerre au Moyen-Orient : un haut responsable militaire du Hezbollah visé par l’armée israélienne",
   "url": "https://www.lefigaro.fr/international/guerre-au-moyen-orient-un-haut-responsable-militaire-du-hezbollah-vise-par-l-armee-israelienne-20261226",
   "vu": "2026-12-26T22:04:48+00:00"
+ },
+ "https://www.lefigaro.fr/international/guerre-en-ukraine-des-frappes-russes-font-au-moins-quatre-morts-a-zaporijjia-20261229": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-29T15:40:38+00:00",
+  "titre": "Guerre en Ukraine : des frappes russes font au moins quatre morts à Zaporijjia",
+  "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-des-frappes-russes-font-au-moins-quatre-morts-a-zaporijjia-20261229",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225": {
   "anciens_titres": [
@@ -16060,14 +16132,6 @@
   "url": "https://www.lefigaro.fr/international/nous-passons-a-cote-d-un-navire-de-guerre-un-batiment-americain-repere-au-large-de-cuba-20261226",
   "vu": "2026-12-26T12:03:27+00:00"
  },
- "https://www.lefigaro.fr/international/pluies-diluviennes-en-rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-20261225": {
-  "anciens_titres": [],
-  "media": "lefigaro",
-  "publie": "2026-12-25T15:05:20+00:00",
-  "titre": "Pluies diluviennes en RDC : au moins 115 morts et 12 disparus à Kinshasa",
-  "url": "https://www.lefigaro.fr/international/pluies-diluviennes-en-rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-20261225",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.lefigaro.fr/international/pour-la-premiere-fois-en-six-mois-israel-bombarde-le-sud-de-beyrouth-20261227": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -16083,6 +16147,14 @@
   "titre": "Pourquoi les États-Unis ont toujours été obsédés par Cuba",
   "url": "https://www.lefigaro.fr/international/pourquoi-les-etats-unis-ont-toujours-ete-obsedes-par-cuba-20261228",
   "vu": "2026-12-28T20:36:52+00:00"
+ },
+ "https://www.lefigaro.fr/international/qui-est-miguel-diaz-canel-le-president-cubain-propulse-au-premier-plan-apres-les-frappes-americaines-20261229": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-29T15:13:13+00:00",
+  "titre": "Qui est Miguel Diaz-Canel, le président cubain propulsé au premier plan après les frappes américaines ?",
+  "url": "https://www.lefigaro.fr/international/qui-est-miguel-diaz-canel-le-president-cubain-propulse-au-premier-plan-apres-les-frappes-americaines-20261229",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.lefigaro.fr/international/radomir-saicic-le-nationaliste-orthodoxe-porte-a-la-presidence-par-les-etudiants-serbes-20261227": {
   "anciens_titres": [],
@@ -16369,14 +16441,6 @@
   "url": "https://www.lefigaro.fr/politique/attaques-americaines-a-cuba-emmanuel-macron-deplore-une-violation-du-droit-international-et-appelle-washington-a-la-retenue-20261228",
   "vu": "2026-12-28T12:51:56+00:00"
  },
- "https://www.lefigaro.fr/politique/cigares-chaussettes-et-places-pour-un-concert-d-indochine-ces-cadeaux-insolites-recus-en-2026-par-les-parlementaires-20261225": {
-  "anciens_titres": [],
-  "media": "lefigaro",
-  "publie": "2026-12-25T14:48:20+00:00",
-  "titre": "Cigares, chaussettes et places pour un concert d’Indochine : ces cadeaux insolites reçus en 2026 par les parlementaires",
-  "url": "https://www.lefigaro.fr/politique/cigares-chaussettes-et-places-pour-un-concert-d-indochine-ces-cadeaux-insolites-recus-en-2026-par-les-parlementaires-20261225",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.lefigaro.fr/politique/cuba-jean-luc-melenchon-accuse-les-etats-unis-de-preparer-une-invasion-violente-et-destructrice-de-l-ile-20261227": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -16416,16 +16480,6 @@
   "titre": "Sébastien Lecornu se rendra en Guyane le 31 décembre auprès des militaires qui luttent contre l'orpaillage illégal",
   "url": "https://www.lefigaro.fr/politique/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-20261227",
   "vu": "2026-12-27T11:35:57+00:00"
- },
- "https://www.lefigaro.fr/sciences/ces-16-decouvertes-scientifiques-qui-nous-ont-le-plus-surpris-en-2026-20261225": {
-  "anciens_titres": [
-   "Ces 16 découvertes scientifiques qui nous ont le plus surpris en 2026"
-  ],
-  "media": "lefigaro",
-  "publie": "2026-12-25T15:00:00+00:00",
-  "titre": "Mégatsunami, satellites miroirs, guerre civile de singes… Ces 16 découvertes scientifiques qui nous ont le plus surpris en 2026",
-  "url": "https://www.lefigaro.fr/sciences/ces-16-decouvertes-scientifiques-qui-nous-ont-le-plus-surpris-en-2026-20261225",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.lefigaro.fr/sciences/le-palmares-des-100-meilleurs-films-de-science-fiction-de-tous-les-temps-selon-des-scientifiques-de-renom-20261229": {
   "anciens_titres": [],
@@ -16722,6 +16776,14 @@
   "titre": "Formule 1 : Ferrari rêve de Christian Horner pour remplacer Vasseur, mais sa nomination divise déjà en interne",
   "url": "https://www.lefigaro.fr/sports/formule-1/formule-1-ferrari-reve-de-christian-horner-pour-remplacer-vasseur-mais-sa-nomination-divise-deja-en-interne-20261229",
   "vu": "2026-12-29T11:20:39+00:00"
+ },
+ "https://www.lefigaro.fr/sports/formule-1/michael-nous-a-toujours-proteges-et-maintenant-c-est-nous-qui-le-protegeons-l-epouse-de-schumacher-livre-des-confidences-bouleversantes-20261229": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2026-12-29T15:35:22+00:00",
+  "titre": "«Michael nous a toujours protégés, et maintenant, c’est nous qui le protégeons» : l’épouse de Schumacher livre des confidences bouleversantes",
+  "url": "https://www.lefigaro.fr/sports/formule-1/michael-nous-a-toujours-proteges-et-maintenant-c-est-nous-qui-le-protegeons-l-epouse-de-schumacher-livre-des-confidences-bouleversantes-20261229",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.lefigaro.fr/sports/rugby/live/top-14/2027/952560/racing-st-francais": {
   "anciens_titres": [],
@@ -17105,7 +17167,7 @@
  "https://www.lemonde.fr/afrique/article/2026/12/29/adji-sarr-poussee-a-fuir-le-senegal-apres-avoir-accuse-ousmane-sonko-de-viol-poursuit-son-combat-en-exil-les-juges-m-ont-sacrifiee-pour-que-la-paix-revienne_6826260_3212.html": {
   "anciens_titres": [],
   "media": "lemonde",
-  "publie": "2026-12-29T14:00:20+00:00",
+  "publie": "2026-12-29T14:00:15+00:00",
   "titre": "Adji Sarr, poussée à fuir le Sénégal après avoir accusé Ousmane Sonko de viol, poursuit son combat en exil : « Les juges m’ont sacrifiée pour que la paix revienne »",
   "url": "https://www.lemonde.fr/afrique/article/2026/12/29/adji-sarr-poussee-a-fuir-le-senegal-apres-avoir-accuse-ousmane-sonko-de-viol-poursuit-son-combat-en-exil-les-juges-m-ont-sacrifiee-pour-que-la-paix-revienne_6826260_3212.html",
   "vu": "2026-12-29T14:45:42+00:00"
@@ -17423,6 +17485,14 @@
   "url": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
   "vu": "2026-12-29T13:35:36+00:00"
  },
+ "https://www.lemonde.fr/economie/article/2026/12/29/en-chine-l-effondrement-du-marche-automobile-deroute-les-experts_6826257_3234.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-29T14:00:03+00:00",
+  "titre": "En Chine, l’effondrement du marché automobile déroute les experts",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/29/en-chine-l-effondrement-du-marche-automobile-deroute-les-experts_6826257_3234.html",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.lemonde.fr/economie/article/2026/12/29/l-extreme-droite-bresilienne-seduite-par-le-modele-paraguayen-ici-c-est-la-loi-de-l-entrepreneur_6826228_3234.html": {
   "anciens_titres": [],
   "media": "lemonde",
@@ -17438,6 +17508,14 @@
   "titre": "Le conseil de la simplification pour les entreprises sera instauré en janvier, avec pour mission d’évaluer l’impact « technique, administratif ou financier » des futurs textes législatifs et réglementaires",
   "url": "https://www.lemonde.fr/economie/article/2026/12/29/le-conseil-de-la-simplification-pour-les-entreprises-sera-instaure-en-janvier-avec-pour-mission-d-evaluer-l-impact-technique-administratif-ou-financier-des-futurs-textes-reglementaires-et-lois_6826230_3234.html",
   "vu": "2026-12-29T09:27:28+00:00"
+ },
+ "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-29T15:15:07+00:00",
+  "titre": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.lemonde.fr/economie/article/2026/12/29/sncf-des-retards-de-tgv-vers-le-sud-est-en-raison-de-la-panne-d-un-train-entre-le-creusot-et-macon_6826237_3234.html": {
   "anciens_titres": [],
@@ -17622,6 +17700,14 @@
   "titre": "Matthias Brunn, psychiatre : « Il faudrait pouvoir mesurer les effets d’une politique du logement sur la santé mentale »",
   "url": "https://www.lemonde.fr/idees/article/2026/12/28/matthias-brunn-psychiatre-il-faudrait-pouvoir-mesurer-les-effets-d-une-politique-du-logement-sur-la-sante-mentale_6826042_3232.html",
   "vu": "2026-12-28T09:54:55+00:00"
+ },
+ "https://www.lemonde.fr/idees/article/2026/12/29/apple-represente-aux-yeux-des-marches-la-valeur-refuge-a-l-ere-de-l-ia-qui-charrie-autant-de-promesses-que-d-inquietudes_6826258_3232.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-29T14:00:07+00:00",
+  "titre": "« Apple représente aux yeux des marchés la valeur refuge à l’ère de l’IA, qui charrie autant de promesses que d’inquiétudes »",
+  "url": "https://www.lemonde.fr/idees/article/2026/12/29/apple-represente-aux-yeux-des-marches-la-valeur-refuge-a-l-ere-de-l-ia-qui-charrie-autant-de-promesses-que-d-inquietudes_6826258_3232.html",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.lemonde.fr/idees/article/2026/12/29/cannabis-a-usage-medical-nous-refusons-qu-une-loi-votee-demeure-lettre-morte-au-detriment-des-malades_6826189_3232.html": {
   "anciens_titres": [],
@@ -18204,10 +18290,12 @@
   "vu": "2026-12-28T09:54:55+00:00"
  },
  "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-le-dialogue-entre-la-russie-et-les-etats-unis-se-poursuivra-malgre-l-attaque-a-la-havane-dit-le-porte-parole-du-kremlin_6826037_3210.html": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "EN DIRECT, Cuba : « La situation humanitaire est réellement catastrophique. Les habitants manquent de tout : d’électricité, d’essence, de médicaments, d’aliments, d’eau »"
+  ],
   "media": "lemonde",
   "publie": "2026-12-29T12:11:27+00:00",
-  "titre": "EN DIRECT, Cuba : « La situation humanitaire est réellement catastrophique. Les habitants manquent de tout : d’électricité, d’essence, de médicaments, d’aliments, d’eau »",
+  "titre": "EN DIRECT, Cuba : L’armée cubaine, « avec une dizaine d’avions de chasse dont on ne sait pas combien sont en état, n’est pas en capacité d’attaquer qui que ce soit »",
   "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-le-dialogue-entre-la-russie-et-les-etats-unis-se-poursuivra-malgre-l-attaque-a-la-havane-dit-le-porte-parole-du-kremlin_6826037_3210.html",
   "vu": "2026-12-29T14:45:42+00:00"
  },
@@ -18469,6 +18557,14 @@
   "url": "https://www.lemonde.fr/m-styles/article/2026/12/27/est-ce-bien-raisonnable-de-trainer-en-pyjama-entre-noel-et-le-jour-de-l-an_6825860_4497319.html",
   "vu": "2026-12-27T10:30:16+00:00"
  },
+ "https://www.lemonde.fr/m-styles/article/2026/12/29/dix-bons-vins-a-offrir-ou-s-offrir-pour-les-repas-de-fetes_6826155_4497319.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-29T04:00:19+00:00",
+  "titre": "Dix bons vins à offrir (ou s’offrir) pour les repas de fêtes",
+  "url": "https://www.lemonde.fr/m-styles/article/2026/12/29/dix-bons-vins-a-offrir-ou-s-offrir-pour-les-repas-de-fetes_6826155_4497319.html",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html": {
   "anciens_titres": [],
   "media": "lemonde",
@@ -18630,6 +18726,14 @@
   "titre": "Renforcement des pouvoirs des préfets : la réforme validée par le Conseil d’Etat",
   "url": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html",
   "vu": "2026-12-28T20:36:52+00:00"
+ },
+ "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-29T05:00:27+00:00",
+  "titre": "Après l’attentat de Trappes, l’antiracisme divise plus qu’il ne rassemble à gauche",
+  "url": "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.lemonde.fr/sciences/article/2026/12/27/comment-les-chercheurs-parviennent-a-dater-l-histoire-du-vivant-avec-l-adn_6825890_1650684.html": {
   "anciens_titres": [],
@@ -18841,11 +18945,21 @@
   "url": "https://www.lemonde.fr/societe/article/2026/12/29/pourquoi-l-acces-au-cannabis-medical-est-toujours-bloque-trois-ans-apres-son-inscription-dans-le-droit-commun_6826225_3224.html",
   "vu": "2026-12-29T09:27:28+00:00"
  },
- "https://www.lemonde.fr/societe/article/2026/12/29/un-habitant-d-une-commune-en-alsace-recoit-un-courrier-raciste-aurore-berge-saisit-la-justice_6826261_3224.html": {
+ "https://www.lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html": {
   "anciens_titres": [],
   "media": "lemonde",
-  "publie": "2026-12-29T14:08:56+00:00",
-  "titre": "Un habitant d’une commune en Alsace reçoit un courrier raciste ; Aurore Bergé saisit la justice",
+  "publie": "2026-12-29T14:59:18+00:00",
+  "titre": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d’une erreur de procédure, est visé par un mandat d’arrêt",
+  "url": "https://www.lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
+ "https://www.lemonde.fr/societe/article/2026/12/29/un-habitant-d-une-commune-en-alsace-recoit-un-courrier-raciste-aurore-berge-saisit-la-justice_6826261_3224.html": {
+  "anciens_titres": [
+   "Un habitant d’une commune en Alsace reçoit un courrier raciste ; Aurore Bergé saisit la justice"
+  ],
+  "media": "lemonde",
+  "publie": "2026-12-29T14:08:52+00:00",
+  "titre": "« Erstein aux Ersteinois » : après un courrier raciste envoyé à un habitant d’une commune d’Alsace, le gouvernement saisit la justice à la suite",
   "url": "https://www.lemonde.fr/societe/article/2026/12/29/un-habitant-d-une-commune-en-alsace-recoit-un-courrier-raciste-aurore-berge-saisit-la-justice_6826261_3224.html",
   "vu": "2026-12-29T14:45:42+00:00"
  },
@@ -18892,7 +19006,7 @@
  "https://www.lemonde.fr/sport/article/2026/12/29/le-sport-a-l-epreuve-des-influenceurs-ces-acteurs-ni-athletes-ni-journalistes-qui-montent-en-puissance-en-dopant-les-audiences_6826232_3242.html": {
   "anciens_titres": [],
   "media": "lemonde",
-  "publie": "2026-12-29T10:00:08+00:00",
+  "publie": "2026-12-29T10:00:07+00:00",
   "titre": "Le sport à l’épreuve des influenceurs, ces acteurs ni athlètes ni journalistes qui montent en puissance en dopant les audiences",
   "url": "https://www.lemonde.fr/sport/article/2026/12/29/le-sport-a-l-epreuve-des-influenceurs-ces-acteurs-ni-athletes-ni-journalistes-qui-montent-en-puissance-en-dopant-les-audiences_6826232_3242.html",
   "vu": "2026-12-29T13:35:36+00:00"
@@ -19033,6 +19147,14 @@
   "url": "https://www.leparisien.fr/culture-loisirs/brigitte-bardot-vive-altercation-entre-son-dernier-compagnon-bernard-dormale-et-le-president-de-la-fondation-max-guazzini-28-12-2026-7EO7DU2ZTBCZVNF5RJDQ7JGMCQ.php",
   "vu": "2026-12-28T08:43:30+00:00"
  },
+ "https://www.leparisien.fr/culture-loisirs/cinema/dans-avis-de-tempete-christian-clavier-ecope-mais-nevite-pas-le-naufrage-29-12-2026-Q2UBOG2DOFBFPDGJM7WMSXU3TA.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Dans « Avis de tempête », Christian Clavier écope… mais n’évite pas le naufrage",
+  "url": "https://www.leparisien.fr/culture-loisirs/cinema/dans-avis-de-tempete-christian-clavier-ecope-mais-nevite-pas-le-naufrage-29-12-2026-Q2UBOG2DOFBFPDGJM7WMSXU3TA.php",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.leparisien.fr/culture-loisirs/cinema/lactrice-hilary-swank-52-ans-annonce-la-naissance-de-son-troisieme-enfant-le-meilleur-cadeau-de-noel-26-12-2026-C46ZBHZVVNHLRLOQCABU4GTF7A.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -19048,6 +19170,22 @@
   "titre": "« L’Homme qui s’envola » au cinéma : chef d’entreprise, écrivain, recenseur du monde entier… Les trois vies d’Antoine Bello",
   "url": "https://www.leparisien.fr/culture-loisirs/cinema/lhomme-qui-senvola-au-cinema-chef-dentreprise-ecrivain-recenseur-du-monde-entier-les-trois-vies-dantoine-bello-28-12-2026-K2T5PGJC7JDWPKRHAZT7SQ4D4Y.php",
   "vu": "2026-12-28T16:47:15+00:00"
+ },
+ "https://www.leparisien.fr/culture-loisirs/cinema/nous-ne-nous-sommes-jamais-dit-adieu-la-fille-de-clint-eastwood-publie-sa-derniere-photo-de-son-pere-29-12-2026-ZWM64IUITNG35EIASQ4JZO4WFI.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "« Nous ne nous sommes jamais dit adieu » : la fille de Clint Eastwood publie sa dernière photo de son père",
+  "url": "https://www.leparisien.fr/culture-loisirs/cinema/nous-ne-nous-sommes-jamais-dit-adieu-la-fille-de-clint-eastwood-publie-sa-derniere-photo-de-son-pere-29-12-2026-ZWM64IUITNG35EIASQ4JZO4WFI.php",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
+ "https://www.leparisien.fr/culture-loisirs/cinema/sorties-cinema-du-30-decembre-you-can-see-everything-les-filles-dabraham-les-films-a-voir-ou-pas-29-12-2026-SIC74SCKIBFA7PTXB3LCLGGMAU.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Sorties cinéma du 30 décembre : « You Can See Everything », « Les Filles d’Abraham »… Les films à voir (ou pas)",
+  "url": "https://www.leparisien.fr/culture-loisirs/cinema/sorties-cinema-du-30-decembre-you-can-see-everything-les-filles-dabraham-les-films-a-voir-ou-pas-29-12-2026-SIC74SCKIBFA7PTXB3LCLGGMAU.php",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.leparisien.fr/culture-loisirs/concert-de-tiakola-au-cameroun-le-bilan-du-mouvement-de-foule-salourdit-a-21-morts-et-31-blesses-27-12-2026-JULPD4LQHJECBGBCBIWOQK3VIA.php": {
   "anciens_titres": [],
@@ -19196,6 +19334,14 @@
   "titre": "« Incroyable », « magique » ou « pathétique »… Les débuts de la série « Harry Potter » salués et (un peu) conspués",
   "url": "https://www.leparisien.fr/culture-loisirs/series/incroyable-magique-ou-pathetique-les-debuts-de-la-serie-harry-potter-saluee-et-un-peu-conspuee-25-12-2026-7HQMSK4PTVE2FG6IGYWB4QSTK4.php",
   "vu": "2026-12-25T18:02:18+00:00"
+ },
+ "https://www.leparisien.fr/culture-loisirs/series/la-nouvelle-serie-harry-potter-pulverise-les-records-et-signe-le-meilleur-lancement-de-lhistoire-de-hbo-max-29-12-2026-BFVZH7MGBBDM7DAIVITKW5YYGM.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "La nouvelle série « Harry Potter » pulvérise les records et signe le meilleur lancement de l’histoire de HBO Max",
+  "url": "https://www.leparisien.fr/culture-loisirs/series/la-nouvelle-serie-harry-potter-pulverise-les-records-et-signe-le-meilleur-lancement-de-lhistoire-de-hbo-max-29-12-2026-BFVZH7MGBBDM7DAIVITKW5YYGM.php",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.leparisien.fr/culture-loisirs/series/serie-harry-potter-sur-hbo-max-cette-fois-on-a-fait-les-choses-bien-lache-jk-rowling-26-12-2026-CIDJLKB6HBCPLJJ253YOWFJCPQ.php": {
   "anciens_titres": [],
@@ -19375,11 +19521,12 @@
  "https://www.leparisien.fr/economie/consommation/carburants-dans-les-yvelines-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-29-decembre-29-12-2026-ZDIGIIUQ2NGWBNUHRLAH3YIWVI.php": {
   "anciens_titres": [
    "Carburants dans les Yvelines : où faire le plein d'essence ou de gazole au meilleur prix ce mardi 29 décembre ?",
-   "Prix des carburants dans les Yvelines : voici les stations les moins chères ce mardi 29 décembre"
+   "Prix des carburants dans les Yvelines : voici les stations les moins chères ce mardi 29 décembre",
+   "Prix des carburants dans les Yvelines : où trouver les stations les moins chères ce mardi 29 décembre ?"
   ],
   "media": "leparisien",
   "publie": null,
-  "titre": "Prix des carburants dans les Yvelines : où trouver les stations les moins chères ce mardi 29 décembre ?",
+  "titre": "Carburants dans les Yvelines : où faire le plein d'essence ou de gazole au meilleur prix ce mardi 29 décembre ?",
   "url": "https://www.leparisien.fr/economie/consommation/carburants-dans-les-yvelines-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-29-decembre-29-12-2026-ZDIGIIUQ2NGWBNUHRLAH3YIWVI.php",
   "vu": "2026-12-29T05:51:13+00:00"
  },
@@ -19706,11 +19853,12 @@
  "https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-seine-et-marne-ou-trouver-les-stations-les-moins-cheres-ce-mardi-29-decembre-29-12-2026-HNZ3ZGPWKFF6PI3DZXT5JNDQ2I.php": {
   "anciens_titres": [
    "Prix des carburants en Seine-et-Marne : où trouver les stations les moins chères ce mardi 29 décembre ?",
-   "Carburants en Seine-et-Marne : où faire le plein d'essence ou de gazole au meilleur prix ce mardi 29 décembre ?"
+   "Carburants en Seine-et-Marne : où faire le plein d'essence ou de gazole au meilleur prix ce mardi 29 décembre ?",
+   "Prix des carburants en Seine-et-Marne : voici les stations les moins chères ce mardi 29 décembre"
   ],
   "media": "leparisien",
   "publie": null,
-  "titre": "Prix des carburants en Seine-et-Marne : voici les stations les moins chères ce mardi 29 décembre",
+  "titre": "Prix des carburants en Seine-et-Marne : où trouver les stations les moins chères ce mardi 29 décembre ?",
   "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-seine-et-marne-ou-trouver-les-stations-les-moins-cheres-ce-mardi-29-decembre-29-12-2026-HNZ3ZGPWKFF6PI3DZXT5JNDQ2I.php",
   "vu": "2026-12-29T05:51:13+00:00"
  },
@@ -19759,6 +19907,14 @@
   "titre": "Carburants en Seine-Saint-Denis : où faire le plein d'essence ou de gazole au meilleur prix ce mardi 29 décembre ?",
   "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-seine-saint-denis-ou-trouver-les-stations-les-moins-cheres-ce-mardi-29-decembre-29-12-2026-HS7GEH5IXNA3FHNPW3P4UY3KTU.php",
   "vu": "2026-12-29T05:51:13+00:00"
+ },
+ "https://www.leparisien.fr/economie/consommation/risque-de-listeriose-du-saumon-fume-vendu-dans-tous-les-intermarche-rappele-en-pleine-periode-des-fetes-29-12-2026-AJGJ5VEYGJEFZHWUKKZVEV7OKA.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Risque de listériose : du saumon fumé vendu dans tous les Intermarché rappelé en pleine période des fêtes",
+  "url": "https://www.leparisien.fr/economie/consommation/risque-de-listeriose-du-saumon-fume-vendu-dans-tous-les-intermarche-rappele-en-pleine-periode-des-fetes-29-12-2026-AJGJ5VEYGJEFZHWUKKZVEV7OKA.php",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.leparisien.fr/economie/consommation/ventilateurs-gps-pour-chats-squishies-ces-produits-qui-ont-cartonne-cette-annee-29-12-2026-KJP2A4K2HNAJ7N2NQSOUT7HYYI.php": {
   "anciens_titres": [],
@@ -19872,13 +20028,13 @@
   "url": "https://www.leparisien.fr/elections/presidentielle/frappes-americaines-sur-cuba-la-classe-politique-francaise-a-lunisson-pour-condamner-une-action-en-violation-du-droit-international-28-12-2026-CLNWPDD3JVGKXC36QGPNRXO6KA.php",
   "vu": "2026-12-28T18:44:48+00:00"
  },
- "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-apres-une-ascension-spectaculaire-david-lisnard-voit-son-influence-en-ligne-reculer-25-12-2026-S37YNIYJCNBX7D4RHFSB4K6HNM.php": {
+ "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-nest-pas-la-solution-a-un-duel-entre-le-pen-et-melenchon-estime-le-modem-29-12-2026-H37WOXYZ5FCDJLE3KPX5YSX4TI.php": {
   "anciens_titres": [],
   "media": "leparisien",
   "publie": null,
-  "titre": "Présidentielle 2027 : après une ascension spectaculaire, David Lisnard voit son influence en ligne reculer",
-  "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-apres-une-ascension-spectaculaire-david-lisnard-voit-son-influence-en-ligne-reculer-25-12-2026-S37YNIYJCNBX7D4RHFSB4K6HNM.php",
-  "vu": "2026-12-25T15:13:56+00:00"
+  "titre": "Présidentielle 2027 : « David Lisnard n’est pas la solution » à un duel entre Le Pen et Mélenchon, estime le Modem",
+  "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-nest-pas-la-solution-a-un-duel-entre-le-pen-et-melenchon-estime-le-modem-29-12-2026-H37WOXYZ5FCDJLE3KPX5YSX4TI.php",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-dit-pour-retablir-le-septennat-et-promet-de-recourir-largement-aux-ordonnances-28-12-2026-YNLXBFLQNBGNRJTP4O3VVPZM7Y.php": {
   "anciens_titres": [],
@@ -20608,6 +20764,14 @@
   "url": "https://www.leparisien.fr/faits-divers/telephone-retrouve-recherches-enquete-ce-que-lon-sait-de-la-disparition-de-joy-valentin-15-ans-en-meurthe-et-moselle-26-12-2026-5EBNMBSZDNAVJNZ7GM6QAEGGK4.php",
   "vu": "2026-12-26T19:13:47+00:00"
  },
+ "https://www.leparisien.fr/faits-divers/tombee-a-moto-a-cause-dun-trou-sur-la-chaussee-a-nimes-elle-reclame-plus-de-800-000-euros-de-dommages-et-interets-29-12-2026-GQPK7RJ7CRAV3I3HJVFJZXZ3LU.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Tombée à moto à cause d’un trou sur la chaussée à Nîmes, elle réclame plus de 800 000 euros de dommages et intérêts",
+  "url": "https://www.leparisien.fr/faits-divers/tombee-a-moto-a-cause-dun-trou-sur-la-chaussee-a-nimes-elle-reclame-plus-de-800-000-euros-de-dommages-et-interets-29-12-2026-GQPK7RJ7CRAV3I3HJVFJZXZ3LU.php",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.leparisien.fr/faits-divers/trafic-despeces-protegees-28-geckos-vivants-trouves-caches-dans-les-chaussettes-de-passagers-a-orly-29-12-2026-X3AME2JJZZGERKK4XMQFQJQWWY.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -20649,6 +20813,14 @@
   "titre": "« Une volonté d’anéantir » : derrière le drame des jumelles de 3 mois défenestrées à Pantin, l’enfer des « violences vicariantes »",
   "url": "https://www.leparisien.fr/faits-divers/une-volonte-daneantir-derriere-le-drame-des-jumelles-de-3-mois-defenestrees-a-pantin-le-concept-de-violences-vicariantes-26-12-2026-3ASMSWYDZFAB3N5SAWOQPLZII4.php",
   "vu": "2026-12-26T16:38:27+00:00"
+ },
+ "https://www.leparisien.fr/faits-divers/val-de-marne-la-course-poursuite-avec-un-homme-a-trottinette-se-termine-par-la-saisie-de-30-kg-de-cannabis-et-dun-fusil-dassaut-30-12-2026-R7XKBPA4EZF2PHFO37YMT5N77M.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Val-de-Marne : la course-poursuite avec un homme à trottinette se termine par la saisie de 30 kg de cannabis et d’un fusil d’assaut",
+  "url": "https://www.leparisien.fr/faits-divers/val-de-marne-la-course-poursuite-avec-un-homme-a-trottinette-se-termine-par-la-saisie-de-30-kg-de-cannabis-et-dun-fusil-dassaut-30-12-2026-R7XKBPA4EZF2PHFO37YMT5N77M.php",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.leparisien.fr/faits-divers/valence-un-homme-de-51-ans-tue-par-balles-dans-le-quartier-de-fontbarlettes-trois-suspects-places-en-garde-a-vue-28-12-2026-EKQYXYT5CRBVFNV47ZOMV62JF4.php": {
   "anciens_titres": [],
@@ -20933,11 +21105,12 @@
    "DIRECT. Frappes américaines à Cuba : Pékin alerte sur une situation sur l’île qui risque de devenir « encore plus dangereuse »",
    "DIRECT. Frappes américaines à Cuba : le gouvernement britannique « ne peut pas soutenir » l’action militaire des États-Unis contre l’île",
    "DIRECT. Frappes américaines sur Cuba : une dizaine d’avions militaires des États-Unis dans le ciel près de l’île cette nuit",
-   "DIRECT. Frappes américaines sur Cuba : figure de la dissidence, l’opposant Manuel Cuesta emprisonné après l’attaque des États-Unis"
+   "DIRECT. Frappes américaines sur Cuba : figure de la dissidence, l’opposant Manuel Cuesta emprisonné après l’attaque des États-Unis",
+   "DIRECT. Frappes à Cuba : les compagnies aériennes américaines toujours interdites de survol, réunion imminente du Conseil de sécurité"
   ],
   "media": "leparisien",
   "publie": null,
-  "titre": "DIRECT. Frappes à Cuba : les compagnies aériennes américaines toujours interdites de survol, réunion imminente du Conseil de sécurité",
+  "titre": "DIRECT. Frappes américaines à Cuba : pour António Guterres, le chef de l’ONU, « la force du droit doit prévaloir sur le droit de la force »",
   "url": "https://www.leparisien.fr/international/cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-lonu-se-reunit-en-urgence-ce-mardi-la-chine-condamne-un-usage-arbitraire-de-la-force-29-12-2026-WXR7RLHHWJHL7KA6DVEETE3RUU.php",
   "vu": "2026-12-29T05:51:13+00:00"
  },
@@ -21549,6 +21722,14 @@
   "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-lunion-europeenne-a-besoin-de-la-russie-vladimir-poutine-recoit-un-dirigeant-europeen-pour-une-visite-polemique-28-12-2026-Y4PAWIHDIRE3ZGGSSRHXQL2TLI.php",
   "vu": "2026-12-28T15:45:28+00:00"
  },
+ "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-moscou-et-kiev-vont-proceder-a-un-nouvel-echange-de-1-400-prisonniers-annonce-donald-trump-29-12-2026-3AHJKLOOPND3VERCN6KP4ODJNA.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Guerre en Ukraine : Moscou et Kiev vont procéder à un nouvel échange de 1 400 prisonniers, annonce Donald Trump",
+  "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-moscou-et-kiev-vont-proceder-a-un-nouvel-echange-de-1-400-prisonniers-annonce-donald-trump-29-12-2026-3AHJKLOOPND3VERCN6KP4ODJNA.php",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-trois-personnes-meurent-dans-une-nouvelle-frappe-russe-a-zaporijjia-28-12-2026-U7ISUOOKWBBRFH2IJQWPNEJJ44.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -21711,6 +21892,14 @@
   "url": "https://www.leparisien.fr/manche-50/coquilles-saint-jacques-a-granville-un-pecheur-amateur-controle-avec-211-mollusques-sept-fois-le-quota-autorise-27-12-2026-XDB5AFKSFZE4BGMAHEMPBJJKKU.php",
   "vu": "2026-12-27T11:35:57+00:00"
  },
+ "https://www.leparisien.fr/manche-50/le-bulot-est-sans-doute-en-train-de-disparaitre-definitivement-dans-la-manche-la-detresse-de-pecheurs-normands-29-12-2026-M2ZIDECLVNDCNAGNAT33QXMUWM.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "« Le bulot est sans doute en train de disparaître définitivement » : dans la Manche, la détresse de pêcheurs normands",
+  "url": "https://www.leparisien.fr/manche-50/le-bulot-est-sans-doute-en-train-de-disparaitre-definitivement-dans-la-manche-la-detresse-de-pecheurs-normands-29-12-2026-M2ZIDECLVNDCNAGNAT33QXMUWM.php",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.leparisien.fr/marne-51/ca-ne-se-resume-pas-a-un-bilan-comptable-un-passionne-lance-une-petition-pour-sauver-laeroport-de-vatry-28-12-2026-Q7Y23YG72RFNFMISALB5N2JOPA.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -21777,6 +21966,14 @@
   "url": "https://www.leparisien.fr/oise-60/il-ne-faudrait-pas-que-trop-de-monde-arrive-pourquoi-ce-village-de-loise-attire-autant-de-nouveaux-habitants-29-12-2026-3C3PBUTXWFHBTH3EN4NHP3UVXE.php",
   "vu": "2026-12-29T05:51:13+00:00"
  },
+ "https://www.leparisien.fr/paris-75/apres-les-sandwichs-les-cookies-subway-inaugure-a-paris-un-concept-inedit-une-premiere-mondiale-29-12-2026-V33MNPHRD5HCPOJBGNLY6X2HLM.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Après les sandwichs, les cookies : Subway inaugure à Paris un concept inédit, une « première mondiale »",
+  "url": "https://www.leparisien.fr/paris-75/apres-les-sandwichs-les-cookies-subway-inaugure-a-paris-un-concept-inedit-une-premiere-mondiale-29-12-2026-V33MNPHRD5HCPOJBGNLY6X2HLM.php",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.leparisien.fr/paris-75/cela-commence-a-5-heures-du-matin-a-paris-cette-petite-rue-residentielle-a-ete-transformee-en-autoroute-urbaine-28-12-2026-NABHVKI6W5A23AFQSODP6VPG3M.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -21808,6 +22005,14 @@
   "titre": "Dans le Paris de l’acteur Johann Dionnet : « Au-dessus de la Seine, on a l’impression d’être dans un film »",
   "url": "https://www.leparisien.fr/paris-75/dans-le-paris-de-lacteur-johann-dionnet-au-dessus-de-la-seine-on-a-limpression-detre-dans-un-film-26-12-2026-I3ZBWUQMWVA3VJLCLCNMI6X7BE.php",
   "vu": "2026-12-26T11:28:11+00:00"
+ },
+ "https://www.leparisien.fr/paris-75/fin-d-emily-in-paris-les-226-lieux-des-six-saisons-reunis-sur-une-carte-interactive-gratuite-29-12-2026-X25TFET6WFBH7G7PRIIXVZ7GLQ.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Fin d’« Emily in Paris » : les 226 lieux des six saisons réunis sur une carte interactive gratuite",
+  "url": "https://www.leparisien.fr/paris-75/fin-d-emily-in-paris-les-226-lieux-des-six-saisons-reunis-sur-une-carte-interactive-gratuite-29-12-2026-X25TFET6WFBH7G7PRIIXVZ7GLQ.php",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.leparisien.fr/paris-75/galettes-des-rois-ou-tenter-de-gagner-de-lor-en-ile-de-france-et-dans-loise-28-12-2026-YDHIHVTPZBGTDPIC5MZWLKNYUQ.php": {
   "anciens_titres": [],
@@ -21907,6 +22112,14 @@
   "url": "https://www.leparisien.fr/paris-75/paris-infini-a-quoi-va-ressembler-le-feu-dartifice-du-31-decembre-sur-les-champs-elysees-26-12-2026-7JPBEKFSYVB75AZXFYFAWEYXYU.php",
   "vu": "2026-12-26T08:39:01+00:00"
  },
+ "https://www.leparisien.fr/paris-75/paris-le-president-du-bhv-karl-stephane-cottendin-sera-juge-le-20-septembre-pour-travail-dissimule-29-12-2026-OTYXQLUO2VHKVNV4FYIUSSLOSE.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Paris : le président du BHV Karl-Stéphane Cottendin sera jugé le 20 septembre pour « travail dissimulé »",
+  "url": "https://www.leparisien.fr/paris-75/paris-le-president-du-bhv-karl-stephane-cottendin-sera-juge-le-20-septembre-pour-travail-dissimule-29-12-2026-OTYXQLUO2VHKVNV4FYIUSSLOSE.php",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.leparisien.fr/paris-75/paris-un-incendie-dans-un-immeuble-du-xviiie-arrondissement-un-couple-de-personnes-agees-secouru-en-nacelle-par-les-pompiers-28-12-2026-YLKJXK43NJDRLJ2OD3IOURG5CA.php": {
   "anciens_titres": [
    "Paris: un incendie dans un immeuble du XVIIIe arrondissement, un couple de personnes âgées secouru en nacelle par les pompiers",
@@ -21983,16 +22196,6 @@
   "titre": "Menace américaine contre Cuba : Jean-Luc Mélenchon, Fabien Roussel, les Écologistes et le PS exhortent la France à agir",
   "url": "https://www.leparisien.fr/politique/menace-americaine-contre-cuba-jean-luc-melenchon-fabien-roussel-les-ecologistes-et-le-ps-exhortent-la-france-agir-27-12-2026-V4QA2WILARG3DNXXFVWRCVPU6Q.php",
   "vu": "2026-12-27T22:01:55+00:00"
- },
- "https://www.leparisien.fr/politique/presidentielle-2027-qui-est-amine-kessaci-lecologiste-qui-soutient-raphael-glucksmann-25-12-2026-VC6EBZRUEZFEBO4CMXCKOZGMTQ.php": {
-  "anciens_titres": [
-   "Présidentielle 2027 : qui est Amine Kessaci, l’écologiste qui soutient Raphaël Glucksmann ?"
-  ],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "Présidentielle 2027 : qui est Amine Kessaci, figure de la lutte contre le narcotrafic, qui soutient Raphaël Glucksmann ?",
-  "url": "https://www.leparisien.fr/politique/presidentielle-2027-qui-est-amine-kessaci-lecologiste-qui-soutient-raphael-glucksmann-25-12-2026-VC6EBZRUEZFEBO4CMXCKOZGMTQ.php",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.leparisien.fr/puy-de-dome-63/on-a-devance-lappel-quatre-communes-disent-adieu-aux-cheques-dans-le-puy-de-dome-27-12-2026-YPWVGJRGCZCKPJDWGEQCYI4MM4.php": {
   "anciens_titres": [],
@@ -22082,14 +22285,6 @@
   "url": "https://www.leparisien.fr/seine-et-marne-77/jai-perdu-tout-mon-foin-un-incendie-ravage-un-hangar-du-haras-des-blanpins-la-gerante-lance-une-cagnotte-pour-nourrir-ses-chevaux-26-12-2026-5KWTKYBMVREAPLOXSMD7T7MYME.php",
   "vu": "2026-12-26T16:00:10+00:00"
  },
- "https://www.leparisien.fr/seine-et-marne-77/je-ne-fais-aucun-benefice-a-meaux-cinq-hommes-juges-pour-trafic-de-drogue-multiplient-les-justifications-25-12-2026-U24AIBLR75HHXOW7L54NFB3KFI.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "« Je ne fais aucun bénéfice » : à Meaux, cinq hommes jugés pour trafic de drogue multiplient les justifications",
-  "url": "https://www.leparisien.fr/seine-et-marne-77/je-ne-fais-aucun-benefice-a-meaux-cinq-hommes-juges-pour-trafic-de-drogue-multiplient-les-justifications-25-12-2026-U24AIBLR75HHXOW7L54NFB3KFI.php",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.leparisien.fr/seine-et-marne-77/lagny-sur-marne-quatre-amis-interpelles-apres-avoir-vole-deux-bus-transdev-par-passion-des-autocars-26-12-2026-ZTQ4PQPMDBBPFHTSMRGCOFF5BQ.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -22116,14 +22311,6 @@
   "url": "https://www.leparisien.fr/seine-et-marne-77/refuges-satures-adoptions-en-chute-libre-alors-pourquoi-font-ils-venir-des-chiens-errants-de-roumanie-27-12-2026-GCEUXT3DYNBC3OAJMAVK2TOZDQ.php",
   "vu": "2026-12-28T07:20:39+00:00"
  },
- "https://www.leparisien.fr/seine-et-marne-77/seine-et-marne-pour-seulement-10-grammes-de-drogue-il-ecope-de-8-mois-de-prison-ferme-25-12-2026-2PG7ZBVTHRGF7BTQHE5AK4CMVE.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "Seine-et-Marne : pour dix grammes de drogue, il écope de huit mois de prison ferme",
-  "url": "https://www.leparisien.fr/seine-et-marne-77/seine-et-marne-pour-seulement-10-grammes-de-drogue-il-ecope-de-8-mois-de-prison-ferme-25-12-2026-2PG7ZBVTHRGF7BTQHE5AK4CMVE.php",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.leparisien.fr/seine-et-marne-77/un-appartement-ravage-par-les-flammes-a-claye-souilly-trois-blesses-dont-un-en-urgence-absolue-29-12-2026-GJOXQDGWQ5A63BGFXBA4QQUPVA.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -22139,6 +22326,14 @@
   "titre": "Une femme de 57 ans meurt percutée par une voiture alors qu’elle marchait le long d’une départementale en Seine-et-Marne",
   "url": "https://www.leparisien.fr/seine-et-marne-77/une-femme-de-57-ans-meurt-percutee-par-une-voiture-alors-quelle-marchait-le-long-dune-departementale-en-seine-et-marne-28-12-2026-U4WVZUPQM5CKXGSSZ3MWQUME2Y.php",
   "vu": "2026-12-28T09:54:55+00:00"
+ },
+ "https://www.leparisien.fr/seine-maritime-76/trafic-de-cannabis-et-de-cocaine-dans-la-region-de-rouen-premieres-condamnations-lenquete-continue-29-12-2026-FBO527AVRNDXZIKFLZ4TOZ6TLE.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Trafic de cannabis et de cocaïne dans la région de Rouen : premières condamnations, l’enquête continue",
+  "url": "https://www.leparisien.fr/seine-maritime-76/trafic-de-cannabis-et-de-cocaine-dans-la-region-de-rouen-premieres-condamnations-lenquete-continue-29-12-2026-FBO527AVRNDXZIKFLZ4TOZ6TLE.php",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.leparisien.fr/seine-saint-denis-93/aly-diouara-sinsurge-contre-la-photo-volee-de-son-tas-de-courrier-a-lassemblee-stephane-troussel-parle-dune-blague-pour-cibler-son-absenteisme-27-12-2026-XZ52A7RAQZFQXBKGSC4CU52W6Y.php": {
   "anciens_titres": [],
@@ -22265,6 +22460,14 @@
   "titre": "La chance en partage : l’édito de Laurence Allezy",
   "url": "https://www.leparisien.fr/societe/la-chance-en-partage-ledito-de-laurence-allezy-26-12-2026-OHRVLNQOD5GNJO6KE7FVSFZUCY.php",
   "vu": "2026-12-26T04:42:53+00:00"
+ },
+ "https://www.leparisien.fr/societe/la-sncf-annonce-levolution-des-prix-de-ses-services-pour-2027-15-daugmentation-pour-les-tgv-inoui-29-12-2026-XN4C4BAZU5AY7HOWUHO33PUPMA.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "La SNCF annonce l’évolution des prix de ses services pour 2027, 1,5 % d’augmentation pour les TGV Inoui",
+  "url": "https://www.leparisien.fr/societe/la-sncf-annonce-levolution-des-prix-de-ses-services-pour-2027-15-daugmentation-pour-les-tgv-inoui-29-12-2026-XN4C4BAZU5AY7HOWUHO33PUPMA.php",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.leparisien.fr/societe/le-lanceur-dalerte-cedric-gouagout-qui-denoncait-les-poussieres-cancerogenes-dans-une-carriere-bretonne-est-mort-a-44-ans-le-jour-de-noel-26-12-2026-QJT43DVEEZEJDMT6W6UYOREMJM.php": {
   "anciens_titres": [],
@@ -22439,14 +22642,6 @@
   "titre": "« Ne pas les priver des JO » : pourquoi les athlètes françaises sont obligées d’aller à l’étranger pour faire des tests de féminité",
   "url": "https://www.leparisien.fr/sports/JO/ne-pas-les-priver-des-jo-pourquoi-les-athletes-francaises-sont-obligees-daller-a-letranger-pour-faire-des-tests-de-feminite-29-12-2026-YFUTGL5RHRD67ABJ45Q55YE4DM.php",
   "vu": "2026-12-29T05:51:13+00:00"
- },
- "https://www.leparisien.fr/sports/athletisme/athletisme-profondement-devastes-les-proches-du-sprinteur-clarence-munyai-annoncent-sa-mort-a-28-ans-25-12-2026-BJ6RJMBJM5HRZHGPDZAWRUMF4I.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "« Profondément dévastés », les proches du sprinteur Clarence Munyai annoncent sa mort à 28 ans",
-  "url": "https://www.leparisien.fr/sports/athletisme/athletisme-profondement-devastes-les-proches-du-sprinteur-clarence-munyai-annoncent-sa-mort-a-28-ans-25-12-2026-BJ6RJMBJM5HRZHGPDZAWRUMF4I.php",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.leparisien.fr/sports/athletisme/guerre-en-ukraine-lathlete-ukrainien-viktor-solianov-tue-au-front-a-lage-de-29-ans-27-12-2026-7LO566HMKRGX5AYVVW7UOSSJBY.php": {
   "anciens_titres": [],
@@ -22874,6 +23069,14 @@
   "url": "https://www.leparisien.fr/sports/football/oh-retourne-en-afrique-paul-pogba-sous-le-choc-dune-insulte-raciste-sur-une-aire-dautoroute-en-italie-29-12-2026-PHEJX2XNKJAGJFSDGMYEIYTMLY.php",
   "vu": "2026-12-29T14:45:42+00:00"
  },
+ "https://www.leparisien.fr/sports/football/pardon-aux-supporters-pardon-au-club-critique-a-chelsea-wesley-fofana-reconnait-une-erreur-apres-son-interview-chez-zack-nani-29-12-2026-WZ7HU7PAF5ECZPJY2KXDUO5X4E.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "« Pardon aux supporters, pardon au club » : critiqué à Chelsea, Wesley Fofana reconnaît « une erreur » après son interview chez Zack Nani",
+  "url": "https://www.leparisien.fr/sports/football/pardon-aux-supporters-pardon-au-club-critique-a-chelsea-wesley-fofana-reconnait-une-erreur-apres-son-interview-chez-zack-nani-29-12-2026-WZ7HU7PAF5ECZPJY2KXDUO5X4E.php",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.leparisien.fr/sports/football/psg/globe-soccer-awards-kvaratskhelia-vitinha-hakimi-le-psg-va-t-il-terminer-2026-en-beaute-27-12-2026-6KKJWRJS5JCYFLE5HTVYVJT3UU.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -22898,6 +23101,14 @@
   "url": "https://www.leparisien.fr/sports/football/psg/il-ny-a-que-des-pointures-pourquoi-kvaratskhelia-et-doue-ont-choisi-de-se-soigner-au-centre-aspetar-au-qatar-28-12-2026-JVAZHIEDXZD5HDVS2OKOWOQF3E.php",
   "vu": "2026-12-28T14:54:38+00:00"
  },
+ "https://www.leparisien.fr/sports/football/psg/mercato-le-psg-cible-kenan-yildiz-la-juventus-reclame-120-millions-deuros-pour-son-prodige-29-12-2026-JKX3BU6GEFHMJEANQLVNMNC4NY.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Mercato : le PSG cible Kenan Yildiz, la Juventus réclame 120 millions d’euros pour son prodige",
+  "url": "https://www.leparisien.fr/sports/football/psg/mercato-le-psg-cible-kenan-yildiz-la-juventus-reclame-120-millions-deuros-pour-son-prodige-29-12-2026-JKX3BU6GEFHMJEANQLVNMNC4NY.php",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.leparisien.fr/sports/football/psg/on-a-retrouve-pascal-nouma-ancien-du-psg-devenu-star-absolue-en-turquie-des-que-je-mets-un-pied-dehors-cest-lemeute-27-12-2026-TY3XYIWTKVGU3HODYAAHVCHFGU.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -22921,14 +23132,6 @@
   "titre": "« Qu’elle repose en paix » : Ana Gabriela, mannequin suivie par 600 000 abonnés et femme de l’international mexicain Julián Quiñones, est décédée",
   "url": "https://www.leparisien.fr/sports/football/quelle-repose-en-paix-ana-gabriela-mannequin-suivie-par-600-000-abonnes-et-femme-de-linternational-mexicain-julian-quinones-est-decedee-29-12-2026-3OPQVAWN3ZHWLGEEDL57IETJYY.php",
   "vu": "2026-12-29T09:27:28+00:00"
- },
- "https://www.leparisien.fr/sports/football/retrouver-sa-famille-condamne-a-neuf-ans-de-prison-pour-un-viol-collectif-robinho-passe-les-fetes-en-liberte-25-12-2026-XBPFDSQ5XBCFBCG2B7MK2HHJEQ.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "« Retrouver sa famille » : condamné à neuf ans de prison pour un viol collectif, Robinho passe les fêtes en liberté",
-  "url": "https://www.leparisien.fr/sports/football/retrouver-sa-famille-condamne-a-neuf-ans-de-prison-pour-un-viol-collectif-robinho-passe-les-fetes-en-liberte-25-12-2026-XBPFDSQ5XBCFBCG2B7MK2HHJEQ.php",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.leparisien.fr/sports/football/sil-vous-plait-les-grands-de-ce-monde-lappel-a-la-paix-de-cristiano-ronaldo-aux-dirigeants-pour-2027-28-12-2026-WROO2SJA5VE53HHMUUQDEQ6FQU.php": {
   "anciens_titres": [],
@@ -23332,14 +23535,6 @@
   "url": "https://www.leparisien.fr/val-de-marne-94/saint-nom-la-breteche-en-tete-des-villes-qui-concentrent-le-plus-de-hauts-revenus-26-12-2026-GNZ6PIN7RZFD5LFGE2ELXVYKTE.php",
   "vu": "2026-12-26T04:42:53+00:00"
  },
- "https://www.leparisien.fr/val-de-marne-94/sucy-en-brie-le-lac-du-grand-val-pollue-a-cause-dun-acte-de-malveillance-25-12-2026-K6TVDFXQJVB2JC3BZOBARSMWI4.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "Sucy-en-Brie : le lac du Grand-Val pollué à cause d’un acte de malveillance",
-  "url": "https://www.leparisien.fr/val-de-marne-94/sucy-en-brie-le-lac-du-grand-val-pollue-a-cause-dun-acte-de-malveillance-25-12-2026-K6TVDFXQJVB2JC3BZOBARSMWI4.php",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.leparisien.fr/var-83/jusqua-100-euros-damende-par-jour-contre-les-incendies-cette-commune-du-var-traque-par-drone-les-maisons-qui-ne-sont-pas-debroussaillees-29-12-2026-SK5QC6YKI5GYPBZH2XQLJC2LL4.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -23411,6 +23606,14 @@
   "titre": "À Versailles, le vélo va encore gagner du terrain : voici les aménagements à venir des six prochaines années",
   "url": "https://www.leparisien.fr/yvelines-78/a-versailles-le-velo-va-encore-gagner-du-terrain-voici-les-amenagements-a-venir-des-six-prochaines-annees-29-12-2026-VVL34HFVD5EGJDPJJKVZIITKXU.php",
   "vu": "2026-12-29T07:11:24+00:00"
+ },
+ "https://www.leparisien.fr/yvelines-78/fillette-invitee-a-sasseoir-sur-un-petit-garcon-chaussures-et-lunettes-confisquees-deux-animateurs-du-periscolaire-suspendus-dans-les-yvelines-29-12-2026-XZ2YSLABUBF7JIJDKEAZB5DUUI.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Cheveux tirés, « taquets » sur la tête, « balayettes »… Deux animateurs du périscolaire suspendus dans les Yvelines",
+  "url": "https://www.leparisien.fr/yvelines-78/fillette-invitee-a-sasseoir-sur-un-petit-garcon-chaussures-et-lunettes-confisquees-deux-animateurs-du-periscolaire-suspendus-dans-les-yvelines-29-12-2026-XZ2YSLABUBF7JIJDKEAZB5DUUI.php",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.leparisien.fr/yvelines-78/il-reste-beaucoup-despoir-deux-mois-apres-lattentat-de-trappes-ils-ont-traverse-la-france-a-pied-pour-dire-non-au-racisme-26-12-2026-CSB4TZUZQRE3FKLSCMJTGJWKLM.php": {
   "anciens_titres": [],
@@ -23756,6 +23959,14 @@
   "url": "https://www.lexpress.fr/monde/afrique/tarik-oualalou-architecte-du-futur-stade-hassan-ii-au-maroc-il-y-a-un-enthousiasme-de-lavenir-EEHPND2MJBC3LMYQ672XHGEARU/",
   "vu": "2026-12-29T12:13:42+00:00"
  },
+ "https://www.lexpress.fr/monde/amerique/cuba-de-lasphyxie-economique-aux-frappes-sur-la-havane-12-mois-descalade-menee-par-donald-trump-LEHCT6MCZNDANENMHQNRVQBZHA/": {
+  "anciens_titres": [],
+  "media": "lexpress",
+  "publie": "2026-12-29T14:48:10+00:00",
+  "titre": "Cuba : de l'asphyxie économique aux frappes sur La Havane, 12 mois d'escalade menée par Donald Trump",
+  "url": "https://www.lexpress.fr/monde/amerique/cuba-de-lasphyxie-economique-aux-frappes-sur-la-havane-12-mois-descalade-menee-par-donald-trump-LEHCT6MCZNDANENMHQNRVQBZHA/",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.lexpress.fr/monde/amerique/cuba-derriere-miguel-diaz-canel-les-veritables-detenteurs-du-pouvoir-AKWZ3IUXEBGEHGH4KCPW2KST7E/": {
   "anciens_titres": [],
   "media": "lexpress",
@@ -23930,14 +24141,6 @@
   "titre": "Immigration : l'intrigant questionnaire de l'administration Trump aux Européens",
   "url": "https://www.lexpress.fr/monde/europe/immigration-lintrigant-questionnaire-de-ladministration-trump-aux-europeens-FLO6LIADF5FEFNG6JAGKL2HHFM/",
   "vu": "2026-12-26T19:13:47+00:00"
- },
- "https://www.lexpress.fr/monde/europe/la-finlande-convoque-lambassadeur-de-la-russie-apres-la-violation-de-son-espace-aerien-JR5JVKAPVZF73HSLFRWTTRVWKM/": {
-  "anciens_titres": [],
-  "media": "lexpress",
-  "publie": "2026-12-25T14:34:44+00:00",
-  "titre": "La Finlande convoque l'ambassadeur de la Russie après la violation de son espace aérien",
-  "url": "https://www.lexpress.fr/monde/europe/la-finlande-convoque-lambassadeur-de-la-russie-apres-la-violation-de-son-espace-aerien-JR5JVKAPVZF73HSLFRWTTRVWKM/",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.lexpress.fr/monde/europe/nous-navons-plus-les-moyens-ce-que-laide-a-lukraine-coute-reellement-aux-francais-et-aux-europeens-ETBKGCXWP5ABLAGNE6APBKNYUA/": {
   "anciens_titres": [],
@@ -24179,14 +24382,6 @@
   "url": "https://www.lexpress.fr/sciences-sante/sante/des-cas-mysterieux-de-mers-en-chine-il-est-important-de-trouver-la-source-de-ce-coronavirus-F7PLZCYQ3ZABZMAUMMUAAMQNZY/",
   "vu": "2026-12-27T17:03:57+00:00"
  },
- "https://www.lexpress.fr/sciences-sante/sciences/2026-lannee-ou-lia-a-bouleverse-les-mathematiques-trois-medailles-fields-partagent-leur-vertige-ZZKJINJINJD7DM4EPFAVNXOEXQ/": {
-  "anciens_titres": [],
-  "media": "lexpress",
-  "publie": "2026-12-25T15:00:00+00:00",
-  "titre": "2026, l’année où l'IA a bouleversé les mathématiques : trois médaillés Fields partagent leur vertige",
-  "url": "https://www.lexpress.fr/sciences-sante/sciences/2026-lannee-ou-lia-a-bouleverse-les-mathematiques-trois-medailles-fields-partagent-leur-vertige-ZZKJINJINJD7DM4EPFAVNXOEXQ/",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.lexpress.fr/sciences-sante/sciences/et-si-lhistoire-de-lunivers-etait-a-reecrire-ces-nouvelles-decouvertes-qui-changent-tout-WDCQW3EQQJEZXLKETC6JT4P26E/": {
   "anciens_titres": [],
   "media": "lexpress",
@@ -24339,13 +24534,13 @@
   "url": "https://www.liberation.fr/culture/cinema/avec-les-coeurs-affames-nanni-moretti-fait-resplendir-la-comedie-romantique-20261229_BSJHXRMSWNH3DIOZWCQ45MB6FU/",
   "vu": "2026-12-29T13:35:36+00:00"
  },
- "https://www.liberation.fr/culture/cinema/mort-de-la-cineaste-hongroise-marta-meszaros-conteuse-de-destins-feminins-sous-lere-sovietique-20261225_W3ONFKUL3NCIDB5V4R6UFHJ5HU/": {
+ "https://www.liberation.fr/culture/cinema/qui-est-lovni-nathan-fielder-le-corealisateur-de-you-can-see-everything-pressenti-dans-la-course-aux-oscars-20261229_IVA5TPFCKVF2PJS6XZ3SQMHVYU/": {
   "anciens_titres": [],
   "media": "liberation",
-  "publie": "2026-12-25T15:02:07+00:00",
-  "titre": "Mort de la cinéaste hongroise Márta Mészáros, conteuse de destins féminins sous l’ère soviétique",
-  "url": "https://www.liberation.fr/culture/cinema/mort-de-la-cineaste-hongroise-marta-meszaros-conteuse-de-destins-feminins-sous-lere-sovietique-20261225_W3ONFKUL3NCIDB5V4R6UFHJ5HU/",
-  "vu": "2026-12-25T15:13:56+00:00"
+  "publie": "2026-12-29T14:54:47+00:00",
+  "titre": "Qui est l’ovni Nathan Fielder, le coréalisateur de «You Can See Everything» pressenti dans la course aux oscars ?",
+  "url": "https://www.liberation.fr/culture/cinema/qui-est-lovni-nathan-fielder-le-corealisateur-de-you-can-see-everything-pressenti-dans-la-course-aux-oscars-20261229_IVA5TPFCKVF2PJS6XZ3SQMHVYU/",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.liberation.fr/culture/cinema/you-can-see-everything-apres-son-carton-aux-etats-unis-le-docu-sur-larnaqueuse-elizabeth-holmes-nous-donne-le-vertige-20261228_Q2GBRMFPA5HKFAV64GAUTKRA4A/": {
   "anciens_titres": [
@@ -24430,6 +24625,22 @@
   "titre": "«You Can See Everything» : l’ultime coup de poker d’Elizabeth Holmes, star déchue de la Silicon Valley ?",
   "url": "https://www.liberation.fr/economie/economie-numerique/you-can-see-everything-lultime-coup-de-poker-delizabeth-holmes-star-dechue-de-la-silicon-valley-20261229_BRAPSYH22JETVOMQVFPNNKBDWE/",
   "vu": "2026-12-29T08:29:07+00:00"
+ },
+ "https://www.liberation.fr/economie/france-travail-va-desormais-suspendre-les-allocations-chomage-en-cas-dindices-serieux-de-fraude-20261229_5MZV3ZH74RDTPMUWXSKXM3USMM/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2026-12-29T15:06:55+00:00",
+  "titre": "France Travail va désormais suspendre les allocations chômage en cas d’«indices sérieux» de fraude",
+  "url": "https://www.liberation.fr/economie/france-travail-va-desormais-suspendre-les-allocations-chomage-en-cas-dindices-serieux-de-fraude-20261229_5MZV3ZH74RDTPMUWXSKXM3USMM/",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
+ "https://www.liberation.fr/economie/gaz-leurope-peut-elle-se-passer-du-gnl-russe-interdit-dimportation-au-1er-janvier-20261229_J6V5SP3KDBG2TJVLXH53D72GVA/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2026-12-29T14:51:23+00:00",
+  "titre": "Gaz : l’Europe peut-elle se passer du GNL russe interdit d’importation au 1er janvier ?",
+  "url": "https://www.liberation.fr/economie/gaz-leurope-peut-elle-se-passer-du-gnl-russe-interdit-dimportation-au-1er-janvier-20261229_J6V5SP3KDBG2TJVLXH53D72GVA/",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.liberation.fr/economie/ils-nous-ont-abandonnes-clap-de-fin-pour-le-bhv-apres-170-ans-dhistoire-20261227_6JV57YM37BGJ3JC6BSUOICQUXM/": {
   "anciens_titres": [],
@@ -24593,6 +24804,14 @@
   "url": "https://www.liberation.fr/idees-et-debats/opinions/presidentielle-2027-la-democratie-ca-se-vit-et-cest-maintenant-quil-faut-la-faire-vivre-par-marshall-ganz-20261228_NJRAJKMV2NBLJNQVHVFHQYGRGM/",
   "vu": "2026-12-28T08:43:30+00:00"
  },
+ "https://www.liberation.fr/idees-et-debats/opinions/vladimir-poutine-et-le-general-hiver-par-serge-july-20261229_4MQCGZWLRJCY3H3W7TQMJHGXN4/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2026-12-29T15:08:10+00:00",
+  "titre": "Vladimir Poutine et «le général Hiver», par Serge July",
+  "url": "https://www.liberation.fr/idees-et-debats/opinions/vladimir-poutine-et-le-general-hiver-par-serge-july-20261229_4MQCGZWLRJCY3H3W7TQMJHGXN4/",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.liberation.fr/idees-et-debats/tribunes/cuba-ce-vieux-desir-inassouvi-de-washington-par-lhistorien-olivier-compagnon-20261229_7UYM3JGLE5CDHO3QU3Q3HEOMGY/": {
   "anciens_titres": [],
   "media": "liberation",
@@ -24671,14 +24890,6 @@
   "url": "https://www.liberation.fr/international/afrique/plus-dune-vingtaine-de-morts-lors-dun-concert-de-tiakola-au-cameroun-lorganisation-et-des-militaires-mis-en-cause-20261228_UPVXCRUPFRHSDOUCXOCL2KFP3M/",
   "vu": "2026-12-28T17:42:54+00:00"
  },
- "https://www.liberation.fr/international/afrique/rdc-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa-20261225_VZCHWXDA3FDJZCFC26HGEX2J7I/": {
-  "anciens_titres": [],
-  "media": "liberation",
-  "publie": "2026-12-25T14:53:05+00:00",
-  "titre": "RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
-  "url": "https://www.liberation.fr/international/afrique/rdc-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa-20261225_VZCHWXDA3FDJZCFC26HGEX2J7I/",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.liberation.fr/international/amerique/a-la-havane-apres-les-frappes-des-etats-unis-si-trump-veut-cuba-quil-vienne-en-paix-20261228_4YWAAJZL2JCKXOCY3IS3GKPW3Q/": {
   "anciens_titres": [],
   "media": "liberation",
@@ -24723,11 +24934,12 @@
   "anciens_titres": [
    "EN DIRECT – Frappes américaines sur Cuba : le conseil de sécurité de l’ONU doit se réunir ce mardi 29 décembre",
    "EN DIRECT – Frappes américaines sur La Havane : «Cuba ne représente aucune menace pour aucun pays du monde», affirme son ambassadrice en France",
-   "EN DIRECT – Frappes américaines sur Cuba : le Royaume-Uni «ne peut pas soutenir» l’opération, affirme le chef de la diplomatie britannique"
+   "EN DIRECT – Frappes américaines sur Cuba : le Royaume-Uni «ne peut pas soutenir» l’opération, affirme le chef de la diplomatie britannique",
+   "EN DIRECT – Frappes américaines sur Cuba : après la réaction de Macron, des députés de gauche demandent au gouvernement de s’expliquer"
   ],
   "media": "liberation",
   "publie": "2026-12-29T06:49:43+00:00",
-  "titre": "EN DIRECT – Frappes américaines sur Cuba : après la réaction de Macron, des députés de gauche demandent au gouvernement de s’expliquer",
+  "titre": "EN DIRECT – Frappes américaines sur Cuba : une réunion en urgence du Conseil de sécurité de l’ONU",
   "url": "https://www.liberation.fr/international/amerique/en-direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-lonu-doit-se-reunir-ce-mardi-29-decembre-20261229_C2SYVSYJMZFVPAR2DD5EBFF7SM/",
   "vu": "2026-12-29T07:11:24+00:00"
  },
@@ -24940,12 +25152,22 @@
   "vu": "2026-12-26T16:38:27+00:00"
  },
  "https://www.liberation.fr/international/europe/kyiv-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229_SRDTY2JLIFB4XPKO443QKCGHZQ/": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Kyiv et Moscou annoncent un échange de 700 prisonniers cette semaine"
+  ],
   "media": "liberation",
   "publie": "2026-12-29T07:31:46+00:00",
-  "titre": "Kyiv et Moscou annoncent un échange de 700 prisonniers cette semaine",
+  "titre": "Kyiv et Moscou annoncent un échange de 1 400 prisonniers cette semaine",
   "url": "https://www.liberation.fr/international/europe/kyiv-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229_SRDTY2JLIFB4XPKO443QKCGHZQ/",
   "vu": "2026-12-29T08:29:07+00:00"
+ },
+ "https://www.liberation.fr/international/europe/le-nombre-de-migrants-morts-en-tentant-de-rejoindre-lespagne-depuis-lafrique-a-presque-double-en-un-an-20261229_6LUKVOTMJVF3HBMVXPQULGLLT4/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2026-12-29T14:44:43+00:00",
+  "titre": "Le nombre de migrants morts en tentant de rejoindre l’Espagne depuis l’Afrique a presque doublé en un an",
+  "url": "https://www.liberation.fr/international/europe/le-nombre-de-migrants-morts-en-tentant-de-rejoindre-lespagne-depuis-lafrique-a-presque-double-en-un-an-20261229_6LUKVOTMJVF3HBMVXPQULGLLT4/",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.liberation.fr/international/europe/marche-antiraciste-accident-de-manege-presidentielle-en-serbie-lactu-de-ce-lundi-28-decembre-au-matin-20261228_CJZHZKGNUNF3RFTBYEI47YTDZE/": {
   "anciens_titres": [],
@@ -25189,13 +25411,13 @@
   "url": "https://www.liberation.fr/politique/plus-autoritaire-que-liberal-david-lisnard-se-montre-reactionnaire-et-contradictoire-20261229_GI4VLZEIZ5BNNAZMAPAW7KMNKY/",
   "vu": "2026-12-29T07:11:24+00:00"
  },
- "https://www.liberation.fr/portraits/francois-henri-deserable-auteur-fin-palet-20261225_N4G2ZAOXS5EETD24ZVOXOOOYVQ/": {
+ "https://www.liberation.fr/portraits/agathe-sorlet-illustratrice-lamour-a-dessein-20261229_AMFZFUXUJNBUPCTL5MNOXWMKMU/": {
   "anciens_titres": [],
   "media": "liberation",
-  "publie": "2026-12-25T14:45:00+00:00",
-  "titre": "François-Henri Désérable, auteur : fin palet",
-  "url": "https://www.liberation.fr/portraits/francois-henri-deserable-auteur-fin-palet-20261225_N4G2ZAOXS5EETD24ZVOXOOOYVQ/",
-  "vu": "2026-12-25T15:13:56+00:00"
+  "publie": "2026-12-29T14:49:07+00:00",
+  "titre": "Agathe Sorlet, illustratrice : l’amour à dessein",
+  "url": "https://www.liberation.fr/portraits/agathe-sorlet-illustratrice-lamour-a-dessein-20261229_AMFZFUXUJNBUPCTL5MNOXWMKMU/",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.liberation.fr/portraits/guillaume-guisset-humoriste-culture-dentreprise-20261227_Q563NZOXIZGT3GOWMDCRNLB6LU/": {
   "anciens_titres": [],
@@ -25222,6 +25444,14 @@
   "titre": "Jérémie Naudé, neuroscientifique : «Notre cerveau peut apprendre à désirer autrement»",
   "url": "https://www.liberation.fr/sciences/biologie/il-est-scientifiquement-faux-de-dire-que-nos-desirs-sont-fixes-par-levolution-20261227_3OPNGYXZWBE5DEOL3RQVHSFSDE/",
   "vu": "2026-12-27T06:47:50+00:00"
+ },
+ "https://www.liberation.fr/societe/droits-des-femmes/cest-laccueil-le-plus-doux-qui-soit-pour-une-femme-trentenaires-ou-octogenaires-elles-racontent-leur-planning-familial-20261229_NCKBHZEHHNAMLMXFRGZQWTVVCA/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2026-12-29T15:05:47+00:00",
+  "titre": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial",
+  "url": "https://www.liberation.fr/societe/droits-des-femmes/cest-laccueil-le-plus-doux-qui-soit-pour-une-femme-trentenaires-ou-octogenaires-elles-racontent-leur-planning-familial-20261229_NCKBHZEHHNAMLMXFRGZQWTVVCA/",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.liberation.fr/societe/droits-des-femmes/la-reunion-suspecte-de-lassassinat-de-son-ex-compagne-un-homme-ecroue-20261226_3PAW6L3QOZDYNNH33YHEMLBPEE/": {
   "anciens_titres": [],
@@ -25423,14 +25653,6 @@
   "url": "https://www.liberation.fr/societe/police-justice/un-narcotrafiquant-francais-remis-en-liberte-apres-une-erreur-des-magistrats-desormais-introuvable-20261229_35QVD2BURFCTBDIB4PHPDWTCIA/",
   "vu": "2026-12-29T07:11:24+00:00"
  },
- "https://www.liberation.fr/societe/police-justice/val-de-marne-une-fusillade-a-villejuif-fait-un-mort-et-un-blesse-en-pleine-rue-20261225_KNCKYSC72FBOVC7DOQQDTGSZZA/": {
-  "anciens_titres": [],
-  "media": "liberation",
-  "publie": "2026-12-25T14:56:00+00:00",
-  "titre": "Val-de-Marne : une fusillade à Villejuif fait un mort et un blessé en pleine rue",
-  "url": "https://www.liberation.fr/societe/police-justice/val-de-marne-une-fusillade-a-villejuif-fait-un-mort-et-un-blesse-en-pleine-rue-20261225_KNCKYSC72FBOVC7DOQQDTGSZZA/",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
  "https://www.liberation.fr/societe/police-justice/vols-doeuvres-dart-nous-sommes-face-a-une-forme-duberisation-du-trafic-20261228_XCDZAKJPVVDOFCTKJXVWCIVRII/": {
   "anciens_titres": [],
   "media": "liberation",
@@ -25489,6 +25711,14 @@
   "url": "https://www.liberation.fr/sports/athletisme-mort-a-28-ans-du-sprinteur-sud-africain-clarence-munyai-20261225_AN3J6ASRMBCVJBPIJKMGTJPKUM/",
   "vu": "2026-12-25T19:17:21+00:00"
  },
+ "https://www.liberation.fr/sports/championnat-du-monde-de-flechettes-beau-greaves-la-femme-qui-tombe-a-pointe-20261229_ZG7JDLHT5NHX7FPZTA5EWWOFOY/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2026-12-29T14:43:29+00:00",
+  "titre": "Championnat du monde de fléchettes : Beau Greaves, la femme qui tombe à pointe",
+  "url": "https://www.liberation.fr/sports/championnat-du-monde-de-flechettes-beau-greaves-la-femme-qui-tombe-a-pointe-20261229_ZG7JDLHT5NHX7FPZTA5EWWOFOY/",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.liberation.fr/sports/cyclisme/jai-ete-deliberement-mis-en-danger-le-cycliste-professionnel-kevin-geniets-agresse-par-un-automobiliste-20261227_IVGXXZM5XRCINBUYPV37376RXI/": {
   "anciens_titres": [],
   "media": "liberation",
@@ -25512,14 +25742,6 @@
   "titre": "Barbe Bleue est parmi nous, par Jennifer Tamas",
   "url": "https://www.mediapart.fr/journal/culture-et-idees/251226/barbe-bleue-est-parmi-nous-par-jennifer-tamas",
   "vu": "2026-12-25T17:11:01+00:00"
- },
- "https://www.mediapart.fr/journal/culture-et-idees/251226/l-intelligence-artificielle-fausse-menace-vrais-dangers": {
-  "anciens_titres": [],
-  "media": "mediapart",
-  "publie": "2026-12-25T14:32:52+00:00",
-  "titre": "L’intelligence artificielle: fausse menace, vrais dangers",
-  "url": "https://www.mediapart.fr/journal/culture-et-idees/251226/l-intelligence-artificielle-fausse-menace-vrais-dangers",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.mediapart.fr/journal/culture-et-idees/261226/la-recherche-de-l-astre-fantome-aux-confins-du-systeme-solaire": {
   "anciens_titres": [],
@@ -25577,6 +25799,14 @@
   "url": "https://www.mediapart.fr/journal/ecologie/271226/la-lenteur-de-l-etat-face-aux-pollutions-d-une-mega-usine-d-oeufs",
   "vu": "2026-12-27T14:29:37+00:00"
  },
+ "https://www.mediapart.fr/journal/ecologie/291226/keziah-nuissier-militant-anti-chlordecone-nos-territoires-dits-d-outre-mer-sont-des-laboratoires": {
+  "anciens_titres": [],
+  "media": "mediapart",
+  "publie": "2026-12-29T15:26:13+00:00",
+  "titre": "Keziah Nuissier, militant anti-chlordécone: «Nos territoires dits d’outre-mer sont des laboratoires»",
+  "url": "https://www.mediapart.fr/journal/ecologie/291226/keziah-nuissier-militant-anti-chlordecone-nos-territoires-dits-d-outre-mer-sont-des-laboratoires",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.mediapart.fr/journal/economie-et-social/251226/plonge-service-manutention-les-jobs-etudiants-l-heure-de-l-uberisation": {
   "anciens_titres": [],
   "media": "mediapart",
@@ -25625,6 +25855,14 @@
   "url": "https://www.mediapart.fr/journal/economie-et-social/281226/les-creations-d-emploi-une-fable-macroniste-qui-fait-pschitt",
   "vu": "2026-12-28T17:42:54+00:00"
  },
+ "https://www.mediapart.fr/journal/economie-et-social/291226/les-fonds-de-pension-obstacle-majeur-la-transition-ecologique": {
+  "anciens_titres": [],
+  "media": "mediapart",
+  "publie": "2026-12-29T15:06:35+00:00",
+  "titre": "Les fonds de pension, obstacle majeur à la transition écologique",
+  "url": "https://www.mediapart.fr/journal/economie-et-social/291226/les-fonds-de-pension-obstacle-majeur-la-transition-ecologique",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.mediapart.fr/journal/france/251226/que-vont-devenir-les-2-000-infirmieres-d-asalee-dispositif-avant-gardiste-de-cooperation-entre-soignants": {
   "anciens_titres": [],
   "media": "mediapart",
@@ -25665,6 +25903,14 @@
   "url": "https://www.mediapart.fr/journal/france/291226/affiches-de-campagne-et-professions-de-foi-derriere-l-enquete-sur-le-rn-un-etat-defaillant",
   "vu": "2026-12-29T07:11:24+00:00"
  },
+ "https://www.mediapart.fr/journal/france/291226/la-chaine-wellness-complique-l-acces-de-ses-salles-de-sport-aux-femmes-portant-le-voile": {
+  "anciens_titres": [],
+  "media": "mediapart",
+  "publie": "2026-12-29T15:18:47+00:00",
+  "titre": "La chaîne WellNess complique l’accès de ses salles de sport aux femmes portant le voile",
+  "url": "https://www.mediapart.fr/journal/france/291226/la-chaine-wellness-complique-l-acces-de-ses-salles-de-sport-aux-femmes-portant-le-voile",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.mediapart.fr/journal/international/251226/cinquante-ans-apres-le-coup-d-etat-en-argentine-des-scientifiques-parviennent-identifier-des-dispar": {
   "anciens_titres": [],
   "media": "mediapart",
@@ -25672,22 +25918,6 @@
   "titre": "Cinquante ans après le coup d’État en Argentine, des scientifiques parviennent à identifier des disparus",
   "url": "https://www.mediapart.fr/journal/international/251226/cinquante-ans-apres-le-coup-d-etat-en-argentine-des-scientifiques-parviennent-identifier-des-dispar",
   "vu": "2026-12-25T16:11:03+00:00"
- },
- "https://www.mediapart.fr/journal/international/251226/en-espagne-les-gauches-territoriales-en-ordre-disperse-face-la-droite-et-l-extreme-droite": {
-  "anciens_titres": [],
-  "media": "mediapart",
-  "publie": "2026-12-25T14:31:53+00:00",
-  "titre": "En Espagne, les gauches territoriales en ordre dispersé face à la droite et à l’extrême droite",
-  "url": "https://www.mediapart.fr/journal/international/251226/en-espagne-les-gauches-territoriales-en-ordre-disperse-face-la-droite-et-l-extreme-droite",
-  "vu": "2026-12-25T15:13:56+00:00"
- },
- "https://www.mediapart.fr/journal/international/251226/ukraine-et-russie-denoncent-des-violations-l-approche-de-la-fin-de-la-treve-de-noel": {
-  "anciens_titres": [],
-  "media": "mediapart",
-  "publie": "2026-12-25T14:48:32+00:00",
-  "titre": "Ukraine et Russie dénoncent des violations à l’approche de la fin de la trêve de Noël",
-  "url": "https://www.mediapart.fr/journal/international/251226/ukraine-et-russie-denoncent-des-violations-l-approche-de-la-fin-de-la-treve-de-noel",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.mediapart.fr/journal/international/261226/armala-les-veuves-de-gaza-et-le-feminisme-des-receptions": {
   "anciens_titres": [],
@@ -26387,6 +26617,14 @@
   "url": "https://www.ouest-france.fr/europe/allemagne/deux-morts-et-une-dizaine-de-disparus-apres-leffondrement-dun-immeuble-en-allemagne-les-recherches-se-poursuivent-b4b89e9a-02ea-11f2-8655-5e6c9321deed",
   "vu": "2026-12-28T19:44:42+00:00"
  },
+ "https://www.ouest-france.fr/europe/espagne/le-roi-despagne-felipe-vi-charge-le-chef-de-la-droite-alberto-nunez-feijoo-de-former-le-nouveau-gouvernement-2c606116-0396-11f2-a857-f1736a6d7287": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-29T15:17:48+00:00",
+  "titre": "Le roi d’Espagne Felipe VI charge le chef de la droite, Alberto Núñez Feijóo, de former le nouveau gouvernement",
+  "url": "https://www.ouest-france.fr/europe/espagne/le-roi-despagne-felipe-vi-charge-le-chef-de-la-droite-alberto-nunez-feijoo-de-former-le-nouveau-gouvernement-2c606116-0396-11f2-a857-f1736a6d7287",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.ouest-france.fr/europe/finlande/lengin-volant-abattu-en-finlande-etait-bien-un-missile-russe-selon-lenquete-technique-menee-par-helsinki-3aa81e18-022d-11f2-8655-5e6c9321deed": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -26450,14 +26688,6 @@
   "titre": "Présidentielle en Serbie : les électeurs appelés aux urnes ce dimanche, quelques jours après le choc des explosions, les étudiants favoris",
   "url": "https://www.ouest-france.fr/europe/serbie/presidentielle-en-serbie-les-electeurs-appeles-aux-urnes-ce-dimanche-quelques-jours-apres-le-choc-des-explosions-les-etudiants-favoris-8923791a-01d4-11f2-a58a-82dd8596aa49",
   "vu": "2026-12-27T09:34:24+00:00"
- },
- "https://www.ouest-france.fr/europe/serbie/serbie-une-presidentielle-sous-le-choc-dune-explosion-meurtriere-29f97270-0065-11f2-a58a-82dd8596aa49": {
-  "anciens_titres": [],
-  "media": "ouestfrance",
-  "publie": "2026-12-25T13:32:23+00:00",
-  "titre": "En Serbie, une présidentielle sous le choc d’une explosion meurtrière",
-  "url": "https://www.ouest-france.fr/europe/serbie/serbie-une-presidentielle-sous-le-choc-dune-explosion-meurtriere-29f97270-0065-11f2-a58a-82dd8596aa49",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-fin-des-48-heures-de-treve-de-noel-les-tirs-de-missiles-russes-reprennent-de-plus-belle-le-point-sur-la-nuit-8720a906-00c3-11f2-a58a-82dd8596aa49": {
   "anciens_titres": [],
@@ -27029,6 +27259,14 @@
   "url": "https://www.ouest-france.fr/monde/cuba/a-la-havane-des-milliers-de-cubains-descendent-dans-la-rue-pour-manifester-contre-les-frappes-americaines-sur-lile-d0deafb8-0305-11f2-a58a-82dd8596aa49",
   "vu": "2026-12-29T01:35:58+00:00"
  },
+ "https://www.ouest-france.fr/monde/cuba/avant-apres-frappes-americaines-sur-cuba-voici-les-images-satellites-qui-montrent-les-degats-au-port-de-la-havane-14c0cf7a-038f-11f2-a857-f1736a6d7287": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-29T15:29:50+00:00",
+  "titre": "AVANT/APRÈS. Frappes américaines sur Cuba : voici les images satellites qui montrent les dégâts au Port de La Havane",
+  "url": "https://www.ouest-france.fr/monde/cuba/avant-apres-frappes-americaines-sur-cuba-voici-les-images-satellites-qui-montrent-les-degats-au-port-de-la-havane-14c0cf7a-038f-11f2-a857-f1736a6d7287",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.ouest-france.fr/monde/cuba/commentaire-attaque-americaine-sur-cuba-limperialisme-chaotique-de-donald-trump-832c7c8e-02c2-11f2-a58a-82dd8596aa49": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -27384,6 +27622,14 @@
   "titre": "Emmanuel Macron présentera ses derniers vœux aux Français en tant que président, jeudi 31 décembre : mais que pourrait-il annoncer ?",
   "url": "https://www.ouest-france.fr/politique/emmanuel-macron/emmanuel-macron-presentera-ses-derniers-vux-aux-francais-en-tant-que-president-jeudi-31-decembre-mais-que-pourrait-il-annoncer-a7898c52-0286-11f2-a58a-82dd8596aa49",
   "vu": "2026-12-28T07:20:39+00:00"
+ },
+ "https://www.ouest-france.fr/politique/sebastien-lecornu/le-logement-aurait-du-etre-au-cur-du-compromis-budgetaire-et-politique-affirme-sebastien-lecornu-dans-une-tribune-a-ouest-france-0c2301a4-038e-11f2-a857-f1736a6d7287": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-29T15:05:38+00:00",
+  "titre": "« Le logement aurait dû être au cœur du compromis budgétaire et politique », regrette Sébastien Lecornu dans une tribune à Ouest-France",
+  "url": "https://www.ouest-france.fr/politique/sebastien-lecornu/le-logement-aurait-du-etre-au-cur-du-compromis-budgetaire-et-politique-affirme-sebastien-lecornu-dans-une-tribune-a-ouest-france-0c2301a4-038e-11f2-a857-f1736a6d7287",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.ouest-france.fr/politique/sebastien-lecornu/sebastien-lecornu-passera-le-reveillon-du-nouvel-an-en-guyane-aupres-des-militaires-qui-luttent-contre-lorpaillage-illegal-df099940-01e3-11f2-a58a-82dd8596aa49": {
   "anciens_titres": [],
@@ -27799,6 +28045,14 @@
   "url": "https://www.ouest-france.fr/societe/faits-divers/un-homme-meurt-apres-avoir-ete-victime-dun-malaise-sur-les-montagnes-russes-dans-un-celebre-parc-dattractions-americain-606dde8c-02b2-11f2-b7d9-eb0434d0b818",
   "vu": "2026-12-28T12:51:56+00:00"
  },
+ "https://www.ouest-france.fr/societe/faits-divers/un-homme-meurt-dans-un-accident-dalpinisme-son-fils-reste-suspendu-pendant-plusieurs-heures-a-la-corde-qui-les-reliait-559e514c-0395-11f2-afe2-cc6bee96f170": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-29T15:10:49+00:00",
+  "titre": "Un homme meurt dans un accident d’alpinisme, son fils reste suspendu pendant plusieurs heures à la corde qui les reliait",
+  "url": "https://www.ouest-france.fr/societe/faits-divers/un-homme-meurt-dans-un-accident-dalpinisme-son-fils-reste-suspendu-pendant-plusieurs-heures-a-la-corde-qui-les-reliait-559e514c-0395-11f2-afe2-cc6bee96f170",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.ouest-france.fr/societe/faits-divers/un-jeune-homme-heliporte-au-chu-dangers-dans-un-etat-critique-apres-une-sortie-de-route-dans-le-maine-et-loire-8c01497a-01d7-11f2-a58a-82dd8596aa49": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -27887,6 +28141,14 @@
   "url": "https://www.ouest-france.fr/societe/fetes/noel/la-question-du-jour-cadeaux-de-noel-approuvez-vous-le-fait-de-revendre-sur-internet-les-presents-offerts-par-ses-proches-c9a228ec-0067-11f2-8655-5e6c9321deed",
   "vu": "2026-12-25T17:11:01+00:00"
  },
+ "https://www.ouest-france.fr/societe/fetes/noel/les-gens-se-baladent-les-mains-dans-les-poches-entre-inflation-et-pluie-un-bilan-en-demi-teinte-pour-le-marche-de-noel-dangers-04486e48-0388-11f2-9efb-48a3d252f214": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-29T15:05:04+00:00",
+  "titre": "« Les gens se baladent les mains dans les poches » : entre inflation et pluie, un bilan en demi-teinte pour le marché de Noël d’Angers",
+  "url": "https://www.ouest-france.fr/societe/fetes/noel/les-gens-se-baladent-les-mains-dans-les-poches-entre-inflation-et-pluie-un-bilan-en-demi-teinte-pour-le-marche-de-noel-dangers-04486e48-0388-11f2-9efb-48a3d252f214",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.ouest-france.fr/societe/fetes/noel/on-les-a-deja-mais-ce-sont-des-choses-qui-arrivent-les-cadeaux-de-noel-retournent-en-magasin-des-le-lendemain-des-fetes-e99b0bc6-014a-11f2-8655-5e6c9321deed": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -27902,6 +28164,14 @@
   "titre": "Produits de beauté, jeux vidéo... Quels sont les cadeaux de Noël les plus revendus sur les plateformes de seconde main ?",
   "url": "https://www.ouest-france.fr/societe/fetes/noel/produits-de-beaute-jeux-video-quels-sont-les-cadeaux-de-noel-les-plus-revendus-sur-les-plateformes-de-seconde-main-5ed6d928-02be-11f2-a58a-82dd8596aa49",
   "vu": "2026-12-28T14:54:38+00:00"
+ },
+ "https://www.ouest-france.fr/societe/fetes/parfois-je-fais-200-km-pour-aller-danser-violaine-celebre-lintime-et-lemotion-sur-les-parquets-a-travers-le-tango-e81b5f32-fae5-11f1-a606-fb5dc38b9a4b": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-29T15:06:47+00:00",
+  "titre": "« Parfois je fais 200 km pour aller danser » : Violaine célèbre l’intime et l’émotion sur les parquets à travers le tango",
+  "url": "https://www.ouest-france.fr/societe/fetes/parfois-je-fais-200-km-pour-aller-danser-violaine-celebre-lintime-et-lemotion-sur-les-parquets-a-travers-le-tango-e81b5f32-fae5-11f1-a606-fb5dc38b9a4b",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.ouest-france.fr/societe/jeux-loteries/juste-avant-noel-elle-remporte-cinq-millions-deuros-grace-a-un-ticket-a-gratter-quelle-croyait-perdant-7ebb8ec4-02cc-11f2-b7d9-eb0434d0b818": {
   "anciens_titres": [],
@@ -27975,6 +28245,14 @@
   "url": "https://www.ouest-france.fr/societe/justice/soupconne-davoir-commandite-trois-attaques-mortelles-en-seine-saint-denis-le-rappeur-maes-de-nouveau-arrete-au-maroc-4dc48896-0125-11f2-8655-5e6c9321deed",
   "vu": "2026-12-26T13:22:00+00:00"
  },
+ "https://www.ouest-france.fr/societe/justice/un-homme-de-35-ans-condamne-a-un-an-et-demi-de-prison-ferme-pour-une-serie-de-vols-pendant-les-fetes-de-fin-dannee-en-loire-atlantique-f29f3e14-02ed-11f2-a58a-82dd8596aa49": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-29T15:35:14+00:00",
+  "titre": "Un homme de 35 ans condamné à un an et demi de prison ferme pour une série de vols pendant les fêtes de fin d’année en Loire-Atlantique",
+  "url": "https://www.ouest-france.fr/societe/justice/un-homme-de-35-ans-condamne-a-un-an-et-demi-de-prison-ferme-pour-une-serie-de-vols-pendant-les-fetes-de-fin-dannee-en-loire-atlantique-f29f3e14-02ed-11f2-a58a-82dd8596aa49",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.ouest-france.fr/societe/les-piscines-de-la-metropole-lilloise-boivent-la-tasse-le-prochain-leon-marchand-ne-viendra-pas-de-lille-10bbd604-f46c-11f1-8c5a-7c76c7fc2509": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -27991,13 +28269,13 @@
   "url": "https://www.ouest-france.fr/societe/listeria-du-saucisson-sec-contamine-rappele-dans-toute-la-france-il-ne-faut-surtout-pas-le-consommer-e66684f0-036e-11f2-afe2-cc6bee96f170",
   "vu": "2026-12-29T10:23:49+00:00"
  },
- "https://www.ouest-france.fr/societe/manifestation/manifestation-apres-dix-semaines-de-mobilisation-ininterrompue-a-angers-une-treve-des-confiseurs-qui-ne-dit-pas-son-nom-f7868526-0069-11f2-8655-5e6c9321deed": {
+ "https://www.ouest-france.fr/societe/logement/logement-social-voici-les-plafonds-de-revenus-quil-ne-faudra-pas-depasser-en-2027-pour-etre-eligible-9a2bd2c6-0395-11f2-afe2-cc6bee96f170": {
   "anciens_titres": [],
   "media": "ouestfrance",
-  "publie": "2026-12-25T14:53:30+00:00",
-  "titre": "Manifestation. Après dix semaines de mobilisation ininterrompue à Angers, une trêve des confiseurs qui ne dit pas son nom",
-  "url": "https://www.ouest-france.fr/societe/manifestation/manifestation-apres-dix-semaines-de-mobilisation-ininterrompue-a-angers-une-treve-des-confiseurs-qui-ne-dit-pas-son-nom-f7868526-0069-11f2-8655-5e6c9321deed",
-  "vu": "2026-12-25T15:13:56+00:00"
+  "publie": "2026-12-29T15:14:04+00:00",
+  "titre": "Logement social : voici les plafonds de revenus qu’il ne faudra pas dépasser en 2027 pour être éligible",
+  "url": "https://www.ouest-france.fr/societe/logement/logement-social-voici-les-plafonds-de-revenus-quil-ne-faudra-pas-depasser-en-2027-pour-etre-eligible-9a2bd2c6-0395-11f2-afe2-cc6bee96f170",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.ouest-france.fr/societe/mes-vetements-ont-une-ame-bretonne-au-faou-nolwenn-faligot-imagine-une-mode-inspiree-de-ses-racines-et-tournee-vers-le-monde-a3f06d98-fb85-11f1-ac39-07ca3283b1bc": {
   "anciens_titres": [],
@@ -28380,6 +28658,14 @@
   "titre": "Cyclo-cross. À quelle heure et sur quelle chaîne suivre l’étape de Coupe du monde à Gavere avec Mathieu van der Poel et Wout van Aert ?",
   "url": "https://www.ouest-france.fr/sport/cyclisme/cyclo-cross/cyclo-cross-a-quelle-heure-et-sur-quelle-chaine-suivre-letape-de-coupe-du-monde-a-gavere-avec-mathieu-van-der-poel-et-wout-van-aert-b7b8eef6-0092-11f2-8655-5e6c9321deed",
   "vu": "2026-12-26T06:47:40+00:00"
+ },
+ "https://www.ouest-france.fr/sport/cyclisme/cyclo-cross/cyclo-cross-tibor-del-grosso-remporte-la-manche-de-coupe-du-monde-a-besancon-et-signe-son-premier-succes-de-la-saison-78a4dede-0392-11f2-a857-f1736a6d7287": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-29T15:33:31+00:00",
+  "titre": "Cyclo-cross. Tibor Del Grosso remporte la manche de Coupe du monde à Besançon et signe son premier succès de la saison",
+  "url": "https://www.ouest-france.fr/sport/cyclisme/cyclo-cross/cyclo-cross-tibor-del-grosso-remporte-la-manche-de-coupe-du-monde-a-besancon-et-signe-son-premier-succes-de-la-saison-78a4dede-0392-11f2-a857-f1736a6d7287",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.ouest-france.fr/sport/cyclisme/entretien-jai-limpression-davoir-traverse-un-desert-et-darriver-dans-une-oasis-yoann-offredo-se-confie-sur-sa-depression-50ab071a-f8c9-11f1-bc35-f5b0b2963f67": {
   "anciens_titres": [],
@@ -29101,6 +29387,14 @@
   "url": "https://www.ouest-france.fr/sport/volley/volley-ball-a-37-ans-ce-double-champion-olympique-signe-son-retour-dans-le-championnat-de-france-6569ea50-0386-11f2-9efb-48a3d252f214",
   "vu": "2026-12-29T13:35:36+00:00"
  },
+ "https://www.ouest-france.fr/tourisme/au-large-de-saint-vaast-la-hougue-decouvrez-des-jardins-etonnants-une-tour-vauban-et-un-ancien-lazaret-179d7508-fb7f-11f1-9174-017bc1fb2c8f": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2026-12-29T15:00:10+00:00",
+  "titre": "Au large de Saint-Vaast-la-Hougue, découvrez des jardins étonnants, une tour Vauban et un ancien lazaret",
+  "url": "https://www.ouest-france.fr/tourisme/au-large-de-saint-vaast-la-hougue-decouvrez-des-jardins-etonnants-une-tour-vauban-et-un-ancien-lazaret-179d7508-fb7f-11f1-9174-017bc1fb2c8f",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.ouest-france.fr/tourisme/cest-ici-que-fut-cartographie-le-sol-lunaire-en-preparation-des-missions-apollo-le-pic-du-midi-citadelle-celeste-en-toutes-saisons-fa1507f2-e6bc-11f1-b9ed-164c427aef07": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -29124,14 +29418,6 @@
   "titre": "En Loire-Atlantique, un ancien axe ferroviaire reconverti en voie verte fait le bonheur des sportifs et des promeneurs",
   "url": "https://www.ouest-france.fr/tourisme/en-loire-atlantique-un-ancien-axe-ferroviaire-reconverti-en-voie-verte-fait-le-bonheur-des-sportifs-et-des-promeneurs-91f1f048-ffbe-11f1-941a-fad2d65d6924",
   "vu": "2026-12-28T15:45:28+00:00"
- },
- "https://www.ouest-france.fr/tourisme/en-mayenne-poussez-la-porte-de-ces-anciens-bains-douches-pour-decouvrir-un-etonnant-decor-art-deco-aux-mosaiques-bleues-a33dd6a8-f868-11f1-8d3c-6c4c1e8f88a2": {
-  "anciens_titres": [],
-  "media": "ouestfrance",
-  "publie": "2026-12-25T15:00:11+00:00",
-  "titre": "En Mayenne, poussez la porte de ces anciens bains douches pour découvrir un étonnant décor Art déco aux mosaïques bleues",
-  "url": "https://www.ouest-france.fr/tourisme/en-mayenne-poussez-la-porte-de-ces-anciens-bains-douches-pour-decouvrir-un-etonnant-decor-art-deco-aux-mosaiques-bleues-a33dd6a8-f868-11f1-8d3c-6c4c1e8f88a2",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.ouest-france.fr/tourisme/la-meilleure-destination-pour-les-lunes-de-miel-se-trouve-dans-les-caraibes-selon-ce-classement-mondial-826dc6d0-fe22-11f1-9e12-7bdc94642f4a": {
   "anciens_titres": [],
@@ -30554,13 +30840,13 @@
   "url": "https://www.radiofrance.fr/franceinter/podcasts/zoom-zoom-zen/zoom-zoom-zen-du-lundi-28-decembre-2026-5376353",
   "vu": "2026-12-28T15:45:28+00:00"
  },
- "https://www.radiofrance.fr/franceinter/podcasts/zoom-zoom-zen/zoom-zoom-zen-du-vendredi-25-decembre-2026-6626996": {
+ "https://www.radiofrance.fr/franceinter/podcasts/zoom-zoom-zen/zoom-zoom-zen-du-mardi-29-decembre-2026-7862717": {
   "anciens_titres": [],
   "media": "franceinter",
-  "publie": "2026-12-25T15:04:50+00:00",
-  "titre": "Best-of : Amnésie botanique et Zones humides",
-  "url": "https://www.radiofrance.fr/franceinter/podcasts/zoom-zoom-zen/zoom-zoom-zen-du-vendredi-25-decembre-2026-6626996",
-  "vu": "2026-12-25T15:13:56+00:00"
+  "publie": "2026-12-29T15:04:50+00:00",
+  "titre": "Best-of : 6e extinction et Barbe Bleue",
+  "url": "https://www.radiofrance.fr/franceinter/podcasts/zoom-zoom-zen/zoom-zoom-zen-du-mardi-29-decembre-2026-7862717",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.rfi.fr/fr/%C3%A9conomie/20261226-%C3%A9tats-unis-la-cryptomonnaie-s-effondre-mais-le-clan-trump-en-profite-quand-m%C3%AAme": {
   "anciens_titres": [],
@@ -30955,16 +31241,25 @@
   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-derri%C3%A8re-les-frappes-am%C3%A9ricaines-sur-cuba-les-motivations-divergentes-de-donald-trump-et-de-marco-rubio",
   "vu": "2026-12-29T07:11:24+00:00"
  },
+ "https://www.rfi.fr/fr/am%C3%A9riques/20261229-en-am%C3%A9rique-latine-le-ph%C3%A9nom%C3%A8ne-climatique-el-ni%C3%B1o-risque-d-affecter-la-production-d-%C3%A9lectricit%C3%A9": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-29T14:50:57+00:00",
+  "titre": "En Amérique latine, le phénomène climatique El Niño risque d'affecter la production d'électricité",
+  "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-en-am%C3%A9rique-latine-le-ph%C3%A9nom%C3%A8ne-climatique-el-ni%C3%B1o-risque-d-affecter-la-production-d-%C3%A9lectricit%C3%A9",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence": {
   "anciens_titres": [
    "DIRECT - Frappes américaines sur Cuba: le Conseil de sécurité de l'ONU tiendra une réunion d'urgence",
    "DIRECT - Les frappes contre Cuba risquent de «saper» la paix en Amérique latine et dans les Caraïbes, selon Pékin",
    "DIRECT - La Russie affirme que Donald Trump n'a pas informé Vladimir Poutine avant de frapper Cuba",
-   "DIRECT - Une figure de la dissidence cubaine emprisonné après l'attaque américaine"
+   "DIRECT - Une figure de la dissidence cubaine emprisonné après l'attaque américaine",
+   "DIRECT - Une figure de la dissidence cubaine emprisonnée après l'attaque américaine"
   ],
   "media": "rfi",
   "publie": "2026-12-29T04:53:15+00:00",
-  "titre": "DIRECT - Une figure de la dissidence cubaine emprisonnée après l'attaque américaine",
+  "titre": "DIRECT - Bombardements américains à Cuba: le chef de l'ONU appelle à s'abstenir de toute nouvelle action militaire",
   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence",
   "vu": "2026-12-29T05:51:13+00:00"
  },
@@ -31068,6 +31363,14 @@
   "titre": "Bangladesh: «On ne peut pas interdire un parti qui a mené l’indépendance», estime le fils de Sheikh Hasina",
   "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-bangladesh-on-ne-peut-pas-interdire-un-parti-qui-a-men%C3%A9-l-ind%C3%A9pendance-estime-le-fils-de-sheikh-hasina",
   "vu": "2026-12-29T12:13:42+00:00"
+ },
+ "https://www.rfi.fr/fr/asie-pacifique/20261229-l-ann%C3%A9e-2026-marqu%C3%A9e-par-un-record-de-vols-de-cryptomonnaies-par-des-hackers-nord-cor%C3%A9ens": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-29T15:38:42+00:00",
+  "titre": "L'année 2026 marquée par un record de vols de cryptomonnaies par des hackers nord-coréens",
+  "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-l-ann%C3%A9e-2026-marqu%C3%A9e-par-un-record-de-vols-de-cryptomonnaies-par-des-hackers-nord-cor%C3%A9ens",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.rfi.fr/fr/asie-pacifique/20261229-tha%C3%AFlande-un-vaste-scandale-de-corruption-et-fraude-%C3%A9lectorale-vise-de-nombreux-s%C3%A9nateurs-et-le-gouvernement": {
   "anciens_titres": [
@@ -31337,6 +31640,14 @@
   "url": "https://www.rfi.fr/fr/france/20261229-cyberattaques-en-2026-l-intelligence-artificielle-a-mis-le-piratage-%C3%A0-la-port%C3%A9e-de-tous",
   "vu": "2026-12-29T03:59:21+00:00"
  },
+ "https://www.rfi.fr/fr/france/20261229-france-en-premi%C3%A8re-ligne-pour-soutenir-cuba-jean-luc-m%C3%A9lenchon-rappelle-son-admiration-pour-fidel-castro": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-29T15:34:04+00:00",
+  "titre": "France: en première ligne pour soutenir Cuba, Jean-Luc Mélenchon rappelle son admiration pour Fidel Castro",
+  "url": "https://www.rfi.fr/fr/france/20261229-france-en-premi%C3%A8re-ligne-pour-soutenir-cuba-jean-luc-m%C3%A9lenchon-rappelle-son-admiration-pour-fidel-castro",
+  "vu": "2026-12-29T15:45:01+00:00"
+ },
  "https://www.rfi.fr/fr/france/20261229-le-parac%C3%A9tamol-au-principe-actif-made-in-france-en-pharmacie-d%C3%A8s-juillet-2027": {
   "anciens_titres": [],
   "media": "rfi",
@@ -31360,14 +31671,6 @@
   "titre": "ONU: les attaques contre les personnes LGBTQ+ menacent aussi la démocratie, alerte Volker Türk",
   "url": "https://www.rfi.fr/fr/monde/20261228-onu-les-attaques-contre-les-personnes-lgbtq-menacent-aussi-la-d%C3%A9mocratie-alerte-volker-t%C3%BCrk",
   "vu": "2026-12-28T20:36:52+00:00"
- },
- "https://www.rfi.fr/fr/moyen-orient/20261225-isra%C3%ABl-la-strat%C3%A9gie-de-la-tension-de-netanyahu-face-au-nouveau-gouvernement-d-eisenkot": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-25T15:02:21+00:00",
-  "titre": "Israël: la stratégie de la tension de Netanyahu face au nouveau gouvernement d'Eisenkot",
-  "url": "https://www.rfi.fr/fr/moyen-orient/20261225-isra%C3%ABl-la-strat%C3%A9gie-de-la-tension-de-netanyahu-face-au-nouveau-gouvernement-d-eisenkot",
-  "vu": "2026-12-25T15:13:56+00:00"
  },
  "https://www.rfi.fr/fr/moyen-orient/20261226-arabie-saoudite-riyad-cible-d-une-nouvelle-attaque-houthie-deux-morts-et-24-bless%C3%A9s": {
   "anciens_titres": [],
@@ -31603,6 +31906,14 @@
   "titre": "Présidentielle en Serbie: «L'enjeu est d'achever la transition institutionnelle», pour la chercheuse Marina Glamotchak",
   "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261227-pr%C3%A9sidentielle-en-serbie-l-enjeu-est-d-achever-la-transition-institutionnelle-pour-la-chercheuse-marina-glamotchak",
   "vu": "2026-12-27T14:29:37+00:00"
+ },
+ "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261229-gaza-le-blocus-emp%C3%AAche-les-humanitaires-de-faire-entrer-du-mat%C3%A9riel-pour-aider-%C3%A0-la-population": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-29T14:59:31+00:00",
+  "titre": "Gaza: «Le blocus empêche les humanitaires de faire entrer du matériel pour aider à la population»",
+  "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261229-gaza-le-blocus-emp%C3%AAche-les-humanitaires-de-faire-entrer-du-mat%C3%A9riel-pour-aider-%C3%A0-la-population",
+  "vu": "2026-12-29T15:45:01+00:00"
  },
  "https://www.rfi.fr/fr/podcasts/l-asie-en-mouvement/20261225-inde-comment-le-mouvement-des-cafards-a-r%C3%A9ussi-%C3%A0-affaiblir-narendra-modi": {
   "anciens_titres": [],

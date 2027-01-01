@@ -1508,6 +1508,14 @@
   "url": "https://www.20minutes.fr/monde/etats-unis/4272974-20261231-attaque-contre-cuba-dialogue-respectueux-possible-etats-unis-dit-president-diaz-canel",
   "vu": "2026-12-31T21:32:46+00:00"
  },
+ "https://www.20minutes.fr/monde/etats-unis/4272982-20270101-etats-unis-trump-nomme-lee-zeldin-comme-ambassadeur-onu-interim": {
+  "anciens_titres": [],
+  "media": "20minutes",
+  "publie": "2026-12-31T23:42:24+00:00",
+  "titre": "Etats-Unis : Trump nomme Lee Zeldin comme ambassadeur à l’ONU par intérim",
+  "url": "https://www.20minutes.fr/monde/etats-unis/4272982-20270101-etats-unis-trump-nomme-lee-zeldin-comme-ambassadeur-onu-interim",
+  "vu": "2027-01-01T00:52:01+00:00"
+ },
  "https://www.20minutes.fr/monde/russie/4272372-20261228-direct-guerre-ukraine-trois-morts-frappe-russe-zaporijjia": {
   "anciens_titres": [
    "EN DIRECT Guerre en Ukraine : Trois morts dans une frappe russe à Zaporijjia...",
@@ -7967,14 +7975,6 @@
   "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-edition-speciale-trump-frappe-cuba-nouvelle-guerre-28-12_VN-202612290019.html",
   "vu": "2026-12-29T01:35:58+00:00"
  },
- "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-lisnard-knafo-le-scenario-qui-agite-la-droite-27-12_VN-202612270323.html": {
-  "anciens_titres": [],
-  "media": "bfmtv",
-  "publie": "2026-12-27T23:27:01+00:00",
-  "titre": "Lisnard-Knafo : le scénario qui agite la droite - 27/12",
-  "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-lisnard-knafo-le-scenario-qui-agite-la-droite-27-12_VN-202612270323.html",
-  "vu": "2026-12-27T23:59:33+00:00"
- },
  "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-new-york-texas-nouvelles-manifestations-anti-trump-30-12_VN-202612300549.html": {
   "anciens_titres": [],
   "media": "bfmtv",
@@ -11390,16 +11390,6 @@
   "titre": "Un «même acteur malveillant» serait derrière les cyberattaques de Parcoursup, de l'Assemblée, de l'ANTS et du cadastre",
   "url": "https://www.cnews.fr/vie-numerique/2026-12-31/un-meme-acteur-malveillant-serait-derriere-les-cyberattaques-de-parcoursup",
   "vu": "2026-12-31T19:40:13+00:00"
- },
- "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine": {
-  "anciens_titres": [
-   "Restriction à l'exportation de puces : Trump ne signera pas la loi mais la laissera entrer en vigueur"
-  ],
-  "media": "france24",
-  "publie": "2026-12-27T23:16:02+00:00",
-  "titre": "Restreindre l'exportation de puces : Trump ne signera pas la loi mais la laissera entrer en vigueur",
-  "url": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
-  "vu": "2026-12-27T23:59:33+00:00"
  },
  "https://www.france24.com/fr/%C3%A9co-tech/20261229-en-images-2026-ann%C3%A9e-o%C3%B9-ia-est-vraiment-entr%C3%A9e-dans-nos-vies-intelligence-artificielle-tech": {
   "anciens_titres": [],
@@ -20365,14 +20355,6 @@
   "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230",
   "vu": "2026-12-30T03:49:33+00:00"
  },
- "https://www.lefigaro.fr/international/donald-trump-refuse-de-signer-la-loi-restreignant-les-exportations-de-puces-d-ia-mais-la-laissera-entrer-en-vigueur-20261227": {
-  "anciens_titres": [],
-  "media": "lefigaro",
-  "publie": "2026-12-27T22:50:52+00:00",
-  "titre": "Donald Trump refuse de signer la loi restreignant les exportations de puces d’IA mais la laissera entrer en vigueur",
-  "url": "https://www.lefigaro.fr/international/donald-trump-refuse-de-signer-la-loi-restreignant-les-exportations-de-puces-d-ia-mais-la-laissera-entrer-en-vigueur-20261227",
-  "vu": "2026-12-27T23:59:33+00:00"
- },
  "https://www.lefigaro.fr/international/donald-trump-signe-un-decret-interdisant-les-transferts-d-argent-des-etats-unis-vers-la-somalie-20261231": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -20887,10 +20869,12 @@
   "vu": "2026-12-29T18:45:27+00:00"
  },
  "https://www.lefigaro.fr/international/sydney-tokyo-dubai-les-images-des-festivites-du-nouvel-an-dans-le-monde-20261231": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Sydney, Tokyo, Dubaï : les images des festivités du Nouvel An dans le monde"
+  ],
   "media": "lefigaro",
   "publie": "2026-12-31T21:14:57+00:00",
-  "titre": "Sydney, Tokyo, Dubaï : les images des festivités du Nouvel An dans le monde",
+  "titre": "Sydney, Vienne, Dubaï : les images des festivités du Nouvel An dans le monde",
   "url": "https://www.lefigaro.fr/international/sydney-tokyo-dubai-les-images-des-festivites-du-nouvel-an-dans-le-monde-20261231",
   "vu": "2026-12-31T21:32:46+00:00"
  },
@@ -22800,17 +22784,6 @@
   "url": "https://www.lemonde.fr/international/article/2026/12/28/en-israel-les-citoyens-arabes-confrontes-a-un-deferlement-de-racisme-nous-nous-attendons-a-voir-des-gens-mourir-dans-les-rues_6826030_3210.html",
   "vu": "2026-12-28T05:56:54+00:00"
  },
- "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html": {
-  "anciens_titres": [
-   "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba, tandis que Donald Trump entretient le doute sur une possible opération",
-   "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba ; Donald Trump entretient le doute sur une possible opération"
-  ],
-  "media": "lemonde",
-  "publie": "2026-12-27T23:15:02+00:00",
-  "titre": "Cuba : des élus américains s’opposent à une offensive militaire ; Donald Trump entretient le doute quant à une possible opération",
-  "url": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html",
-  "vu": "2026-12-27T23:59:33+00:00"
- },
  "https://www.lemonde.fr/international/article/2026/12/28/megaspeed-la-societe-soupconnee-d-avoir-detourne-des-puces-nvidia-vers-la-chine-inculpee-d-infractions-financieres-a-singapour_6826036_3210.html": {
   "anciens_titres": [],
   "media": "lemonde",
@@ -23888,6 +23861,14 @@
   "titre": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
   "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
   "vu": "2026-12-31T18:40:57+00:00"
+ },
+ "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html": {
+  "anciens_titres": [],
+  "media": "lemonde",
+  "publie": "2026-12-31T23:41:17+00:00",
+  "titre": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
+  "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
+  "vu": "2027-01-01T00:52:01+00:00"
  },
  "https://www.lemonde.fr/realites-biomedicales/article/2026/12/30/boire-de-l-eau-entre-deux-verres-d-alcool-permet-il-d-eviter-la-gueule-de-bois_6826576_6579630.html": {
   "anciens_titres": [],
@@ -26837,6 +26818,14 @@
   "url": "https://www.leparisien.fr/high-tech/on-est-tellement-stupides-apres-avoir-qualifie-les-humains-dattardes-le-directeur-de-lia-chez-meta-contraint-de-sexcuser-30-12-2026-TODMESENTFAHHNUY5VVFP4CB3Q.php",
   "vu": "2026-12-30T03:49:33+00:00"
  },
+ "https://www.leparisien.fr/high-tech/serie-de-cyberattaques-en-france-sebastien-lecornu-annonce-quil-presidera-lundi-matin-une-cellule-interministerielle-de-crise-01-01-2027-QZO7XHNYG5EZBBEXBRODLEV3XI.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Série de cyberattaques en France : Sébastien Lecornu annonce qu’il présidera lundi matin une cellule interministérielle de crise",
+  "url": "https://www.leparisien.fr/high-tech/serie-de-cyberattaques-en-france-sebastien-lecornu-annonce-quil-presidera-lundi-matin-une-cellule-interministerielle-de-crise-01-01-2027-QZO7XHNYG5EZBBEXBRODLEV3XI.php",
+  "vu": "2027-01-01T00:52:01+00:00"
+ },
  "https://www.leparisien.fr/high-tech/un-site-dinformation-de-parcoursup-victime-dune-cyberattaque-des-donnees-de-personnels-volees-31-12-2026-6JROCONLJNAGPKL3CHWLUKAIMQ.php": {
   "anciens_titres": [],
   "media": "leparisien",
@@ -27491,14 +27480,6 @@
   "titre": "Un New-Yorkais, disculpé d’un viol, se tue en voiture après sa libération, son frère, tué avec lui, était le vrai suspect",
   "url": "https://www.leparisien.fr/international/etats-unis/son-frere-setait-fait-passer-pour-lui-un-new-yorkais-disculpe-dun-viol-se-tue-en-voiture-avec-son-frere-et-ses-parents-apres-sa-liberation-29-12-2026-XWVHC4SQ4ZEYJBJGJUCUNDBKOA.php",
   "vu": "2026-12-29T03:59:21+00:00"
- },
- "https://www.leparisien.fr/international/etats-unis/un-affrontement-avec-la-chine-qui-pourrait-deboucher-sur-une-3e-guerre-mondiale-trump-furieux-au-sujet-de-la-loi-sur-les-exportations-de-puces-28-12-2026-27BHNMGUZ5ABDOBV4TY6CL2DWY.php": {
-  "anciens_titres": [],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "« Un affrontement avec la Chine qui pourrait déboucher sur une 3e guerre mondiale » : Trump furieux au sujet de la loi sur les exportations de puces",
-  "url": "https://www.leparisien.fr/international/etats-unis/un-affrontement-avec-la-chine-qui-pourrait-deboucher-sur-une-3e-guerre-mondiale-trump-furieux-au-sujet-de-la-loi-sur-les-exportations-de-puces-28-12-2026-27BHNMGUZ5ABDOBV4TY6CL2DWY.php",
-  "vu": "2026-12-27T23:59:33+00:00"
  },
  "https://www.leparisien.fr/international/etats-unis/vers-une-incursion-americaine-a-cuba-la-havane-souligne-son-droit-legitime-a-se-defendre-et-dement-menacer-washington-28-12-2026-23JHIGOYHZHPBDXA63WDGLLNCQ.php": {
   "anciens_titres": [],
@@ -34177,6 +34158,14 @@
   "url": "https://www.ouest-france.fr/high-tech/facebook/le-patron-de-lia-de-meta-sexcuse-apres-avoir-qualifie-les-humains-d-attardes-0380e0da-0400-11f2-a857-f1736a6d7287",
   "vu": "2026-12-30T04:51:44+00:00"
  },
+ "https://www.ouest-france.fr/high-tech/facebook/scandale-cambridge-analytica-meta-va-payer-150-millions-de-dollars-au-texas-a2a6f728-0575-11f2-9efb-48a3d252f214": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2027-01-01T00:27:47+00:00",
+  "titre": "Scandale Cambridge Analytica : Meta va payer 150 millions de dollars au Texas",
+  "url": "https://www.ouest-france.fr/high-tech/facebook/scandale-cambridge-analytica-meta-va-payer-150-millions-de-dollars-au-texas-a2a6f728-0575-11f2-9efb-48a3d252f214",
+  "vu": "2027-01-01T00:52:01+00:00"
+ },
  "https://www.ouest-france.fr/high-tech/google/google-annonce-quun-pirate-a-copie-des-secrets-de-fabrication-de-son-intelligence-artificielle-7e28d414-03dd-11f2-9efb-48a3d252f214": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -34889,14 +34878,6 @@
   "titre": "Aux États-Unis, un automobiliste de 80 ans perd le contrôle de sa voiture avec un enfant à bord, et traverse un magasin",
   "url": "https://www.ouest-france.fr/monde/etats-unis/aux-etats-unis-un-automobiliste-de-80-ans-perd-le-controle-de-sa-voiture-et-traverse-un-magasin-avec-un-enfant-a-bord-55120808-0445-11f2-afe2-cc6bee96f170",
   "vu": "2026-12-30T12:10:03+00:00"
- },
- "https://www.ouest-france.fr/monde/etats-unis/donald-trump-annonce-que-la-loi-limitant-les-ventes-de-puces-dia-entrera-en-vigueur-sans-sa-signature-d3bbeb2c-0249-11f2-a58a-82dd8596aa49": {
-  "anciens_titres": [],
-  "media": "ouestfrance",
-  "publie": "2026-12-27T23:22:37+00:00",
-  "titre": "Donald Trump annonce que la loi limitant les ventes de puces d’IA entrera en vigueur sans sa signature",
-  "url": "https://www.ouest-france.fr/monde/etats-unis/donald-trump-annonce-que-la-loi-limitant-les-ventes-de-puces-dia-entrera-en-vigueur-sans-sa-signature-d3bbeb2c-0249-11f2-a58a-82dd8596aa49",
-  "vu": "2026-12-27T23:59:33+00:00"
  },
  "https://www.ouest-france.fr/monde/etats-unis/donald-trump-choisit-lee-zeldin-chef-de-lagence-de-protection-de-lenvironnement-comme-ambassadeur-a-lonu-par-interim-ca1411ac-0565-11f2-9efb-48a3d252f214": {
   "anciens_titres": [],
@@ -36288,14 +36269,6 @@
   "url": "https://www.ouest-france.fr/sport/basket/nba/nba-wembanyama-et-doncic-out-un-francais-brille-face-au-heat-de-miami-ce-quil-faut-retenir-de-la-nuit-99b8c6e0-028d-11f2-8655-5e6c9321deed",
   "vu": "2026-12-28T08:43:30+00:00"
  },
- "https://www.ouest-france.fr/sport/basket/nba/records-rival-designe-de-wembanyama-nouveau-visage-du-basket-americain-cooper-flagg-peut-il-etre-le-successeur-de-lebron-james-c76c0cbe-0067-11f2-8655-5e6c9321deed": {
-  "anciens_titres": [],
-  "media": "ouestfrance",
-  "publie": "2026-12-27T23:12:18+00:00",
-  "titre": "Records, rival désigné de Wembanyama… Nouveau visage du basket américain, Cooper Flagg peut-il être le successeur de LeBron James ?",
-  "url": "https://www.ouest-france.fr/sport/basket/nba/records-rival-designe-de-wembanyama-nouveau-visage-du-basket-americain-cooper-flagg-peut-il-etre-le-successeur-de-lebron-james-c76c0cbe-0067-11f2-8655-5e6c9321deed",
-  "vu": "2026-12-27T23:59:33+00:00"
- },
  "https://www.ouest-france.fr/sport/basket/paris-basketball/euroligue-quatrieme-revers-de-suite-pour-le-paris-basket-battu-a-laccor-arena-par-letoile-rouge-de-belgrade-fe0df2b6-049d-11f2-a857-f1736a6d7287": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -36327,14 +36300,6 @@
   "titre": "NBA. « Il est exceptionnel » : une légende des Spurs de San Antonio encense Victor Wembanyama, proche de battre un record vieux de 46 ans",
   "url": "https://www.ouest-france.fr/sport/basket/victor-wembanyama/nba-il-est-exceptionnel-une-legende-des-spurs-de-san-antonio-encense-victor-wembanyama-proche-de-battre-un-record-vieux-de-46-ans-677cbd18-04e4-11f2-a857-f1736a6d7287",
   "vu": "2026-12-31T08:11:39+00:00"
- },
- "https://www.ouest-france.fr/sport/basket/video-le-parquet-prend-feu-la-finale-feminine-de-la-coupe-de-turquie-de-basket-arretee-en-plein-match-apres-des-jets-de-fumigenes-eaa73ffc-0245-11f2-8655-5e6c9321deed": {
-  "anciens_titres": [],
-  "media": "ouestfrance",
-  "publie": "2026-12-27T23:09:19+00:00",
-  "titre": "VIDÉO. Le parquet prend feu : la finale féminine de la Coupe de Turquie de basket arrêtée en plein match après des jets de fumigènes",
-  "url": "https://www.ouest-france.fr/sport/basket/video-le-parquet-prend-feu-la-finale-feminine-de-la-coupe-de-turquie-de-basket-arretee-en-plein-match-apres-des-jets-de-fumigenes-eaa73ffc-0245-11f2-8655-5e6c9321deed",
-  "vu": "2026-12-27T23:59:33+00:00"
  },
  "https://www.ouest-france.fr/sport/biathlon/biathlon-a-quelle-heure-et-sur-quelle-chaine-tv-suivre-le-world-team-challenge-2026-a-gelsenkirchen-08f13338-0399-11f2-9efb-48a3d252f214": {
   "anciens_titres": [],
@@ -39023,14 +38988,6 @@
   "url": "https://www.rfi.fr/fr/afrique-foot/20261231-r%C3%A9trospectives-les-lions-de-l-atlas-du-maroc-une-ann%C3%A9e-au-go%C3%BBt-d-inachev%C3%A9",
   "vu": "2026-12-31T06:59:23+00:00"
  },
- "https://www.rfi.fr/fr/afrique/20261227-rdc-apr%C3%A8s-les-inondations-meurtri%C3%A8res-les-familles-des-disparus-kinois-d%C3%A9noncent-l-inaction-des-autorit%C3%A9s": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-27T23:04:00+00:00",
-  "titre": "RDC: après les inondations meurtrières, les familles des disparus kinois dénoncent l'inaction des autorités",
-  "url": "https://www.rfi.fr/fr/afrique/20261227-rdc-apr%C3%A8s-les-inondations-meurtri%C3%A8res-les-familles-des-disparus-kinois-d%C3%A9noncent-l-inaction-des-autorit%C3%A9s",
-  "vu": "2026-12-27T23:59:33+00:00"
- },
  "https://www.rfi.fr/fr/afrique/20261228-%C3%A9tats-unis-donald-trump-menace-d-interdire-les-transferts-d-argent-vers-la-somalie": {
   "anciens_titres": [],
   "media": "rfi",
@@ -39217,14 +39174,6 @@
   "url": "https://www.rfi.fr/fr/afrique/20261231-secr%C3%A9tariat-g%C3%A9n%C3%A9ral-de-l-onu-antonio-guterres-un-d%C3%A9fenseur-affich%C3%A9-de-l-afrique-mais-qui-a-peu-pes%C3%A9-sur-son-sort",
   "vu": "2026-12-31T10:18:08+00:00"
  },
- "https://www.rfi.fr/fr/am%C3%A9riques/20261227-trump-refuse-de-signer-la-loi-de-restriction-des-exportations-de-puces-mais-la-laissera-entrer-en-vigueur": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-27T23:17:07+00:00",
-  "titre": "Trump refuse de signer la loi de restriction des exportations de puces, mais la laissera entrer en vigueur",
-  "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-trump-refuse-de-signer-la-loi-de-restriction-des-exportations-de-puces-mais-la-laissera-entrer-en-vigueur",
-  "vu": "2026-12-27T23:59:33+00:00"
- },
  "https://www.rfi.fr/fr/am%C3%A9riques/20261228-frappes-am%C3%A9ricaines-sur-cuba-les-images-mensong%C3%A8res-inondent-les-r%C3%A9seaux-sociaux": {
   "anciens_titres": [],
   "media": "rfi",
@@ -39400,6 +39349,22 @@
   "titre": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-le-pr%C3%A9sident-miguel-d%C3%ACaz-canel-convaincu-qu-un-dialogue-respectueux-est-possible-avec-washington",
   "vu": "2026-12-31T22:35:01+00:00"
+ },
+ "https://www.rfi.fr/fr/am%C3%A9riques/20261231-ha%C3%AFti-les-300-premiers-militaires-ivoiriens-d%C3%A9ploy%C3%A9s-contre-les-gangs-sont-arriv%C3%A9s": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-31T23:27:47+00:00",
+  "titre": "Haïti: les 300 premiers militaires ivoiriens déployés contre les gangs sont arrivés",
+  "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-ha%C3%AFti-les-300-premiers-militaires-ivoiriens-d%C3%A9ploy%C3%A9s-contre-les-gangs-sont-arriv%C3%A9s",
+  "vu": "2027-01-01T00:52:01+00:00"
+ },
+ "https://www.rfi.fr/fr/am%C3%A9riques/20270101-%C3%A9tats-unis-donald-trump-impose-des-droits-de-douane-de-15-sur-le-cuivre-raffin%C3%A9-et-affole-les-march%C3%A9s": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2027-01-01T00:29:37+00:00",
+  "titre": "États-Unis: Donald Trump impose des droits de douane de 15% sur le cuivre raffiné et affole les marchés",
+  "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-%C3%A9tats-unis-donald-trump-impose-des-droits-de-douane-de-15-sur-le-cuivre-raffin%C3%A9-et-affole-les-march%C3%A9s",
+  "vu": "2027-01-01T00:52:01+00:00"
  },
  "https://www.rfi.fr/fr/asie-pacifique/20261228-bangladesh-sheikh-hasina-n-est-pas-rentr%C3%A9e-mais-tout-le-monde-en-parle": {
   "anciens_titres": [],
@@ -39805,6 +39770,14 @@
   "url": "https://www.rfi.fr/fr/france/20261231-france-le-conseil-constitutionnel-valide-l-%C3%A9largissement-de-l-indemnisation-des-victimes-des-essais-nucl%C3%A9aires",
   "vu": "2026-12-31T22:35:01+00:00"
  },
+ "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-31T23:53:06+00:00",
+  "titre": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics",
+  "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
+  "vu": "2027-01-01T00:52:01+00:00"
+ },
  "https://www.rfi.fr/fr/monde/20261228-onu-les-attaques-contre-les-personnes-lgbtq-menacent-aussi-la-d%C3%A9mocratie-alerte-volker-t%C3%BCrk": {
   "anciens_titres": [],
   "media": "rfi",
@@ -39812,6 +39785,14 @@
   "titre": "ONU: les attaques contre les personnes LGBTQ+ menacent aussi la démocratie, alerte Volker Türk",
   "url": "https://www.rfi.fr/fr/monde/20261228-onu-les-attaques-contre-les-personnes-lgbtq-menacent-aussi-la-d%C3%A9mocratie-alerte-volker-t%C3%BCrk",
   "vu": "2026-12-28T20:36:52+00:00"
+ },
+ "https://www.rfi.fr/fr/monde/20261231-australie-ukraine-france-les-images-des-c%C3%A9l%C3%A9brations-du-nouvel-an-dans-le-monde": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-31T23:35:20+00:00",
+  "titre": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde",
+  "url": "https://www.rfi.fr/fr/monde/20261231-australie-ukraine-france-les-images-des-c%C3%A9l%C3%A9brations-du-nouvel-an-dans-le-monde",
+  "vu": "2027-01-01T00:52:01+00:00"
  },
  "https://www.rfi.fr/fr/moyen-orient/20261228-iran-il-y-a-un-an-d%C3%A9but-de-la-gr%C3%A8ve-du-bazar-de-t%C3%A9h%C3%A9ran-pr%C3%A9lude-des-manifestations-lourdement-r%C3%A9prim%C3%A9es": {
   "anciens_titres": [],
@@ -40018,14 +39999,6 @@
   "url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261228-produits-africains-et-f%C3%AAtes-de-fin-d-ann%C3%A9e-sweet-choco-le-chocolat-de-yaound%C3%A9-qui-s%C3%A9duit-jusqu-%C3%A0-la-papaut%C3%A9-2-5",
   "vu": "2026-12-28T23:36:50+00:00"
  },
- "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261227-la-course-contre-la-montre-de-la-mangue-ivorienne-pour-regagner-le-march%C3%A9-europ%C3%A9en": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-27T23:00:02+00:00",
-  "titre": "La course contre la montre de la mangue ivoirienne pour regagner le marché européen",
-  "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261227-la-course-contre-la-montre-de-la-mangue-ivorienne-pour-regagner-le-march%C3%A9-europ%C3%A9en",
-  "vu": "2026-12-27T23:59:33+00:00"
- },
  "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261230-en-russie-le-caviar-rouge-un-classique-de-moins-en-moins-accessible": {
   "anciens_titres": [],
   "media": "rfi",
@@ -40142,14 +40115,6 @@
   "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261231-l-homme-doit-se-chercher-une-nouvelle-place-dans-le-monde-de-l-ia-estime-le-chercheur-hubert-%C3%A9tienne",
   "vu": "2026-12-31T08:11:39+00:00"
  },
- "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261227-des-lieux-des-vies-les-drunken-lectures-%C3%A0-nairobi-au-kenya-un-espace-de-d%C3%A9bats-politiques": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-27T23:00:04+00:00",
-  "titre": "Des lieux, des vies: les «Drunken lectures» à Nairobi au Kenya, un espace de débats politiques",
-  "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261227-des-lieux-des-vies-les-drunken-lectures-%C3%A0-nairobi-au-kenya-un-espace-de-d%C3%A9bats-politiques",
-  "vu": "2026-12-27T23:59:33+00:00"
- },
  "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261228-des-lieux-des-vies-en-italie-des-cours-de-langue-pour-les-enfants-suisses-d-origine-italienne": {
   "anciens_titres": [],
   "media": "rfi",
@@ -40198,14 +40163,6 @@
   "url": "https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261230-pourquoi-le-changement-climatique-bouleverse-l-humanit%C3%A9",
   "vu": "2026-12-30T12:10:03+00:00"
  },
- "https://www.rfi.fr/fr/podcasts/reportage-international/20261227-ukraine-des-habitants-de-kherson-pris-au-pi%C3%A8ge-de-l-hiver-et-des-drones": {
-  "anciens_titres": [],
-  "media": "rfi",
-  "publie": "2026-12-27T23:00:05+00:00",
-  "titre": "Ukraine: des habitants de Kherson pris au piège de l'hiver et des drones",
-  "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261227-ukraine-des-habitants-de-kherson-pris-au-pi%C3%A8ge-de-l-hiver-et-des-drones",
-  "vu": "2026-12-27T23:59:33+00:00"
- },
  "https://www.rfi.fr/fr/podcasts/reportage-international/20261228-indon%C3%A9sie-%C3%A0-born%C3%A9o-les-habitants-inquiets-par-les-feux-de-for%C3%AAt": {
   "anciens_titres": [],
   "media": "rfi",
@@ -40229,6 +40186,14 @@
   "titre": "En Suisse, un an après le drame de Crans-Montana, des contrôles sécurité incendie renforcés",
   "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261230-en-suisse-un-an-apr%C3%A8s-le-drame-de-crans-montana-des-contr%C3%B4les-s%C3%A9curit%C3%A9-incendie-renforc%C3%A9s",
   "vu": "2026-12-31T00:47:37+00:00"
+ },
+ "https://www.rfi.fr/fr/podcasts/reportage-international/20261231-liban-avec-les-soldats-fran%C3%A7ais-de-la-finul-aux-portes-de-la-zone-occup%C3%A9e": {
+  "anciens_titres": [],
+  "media": "rfi",
+  "publie": "2026-12-31T23:14:21+00:00",
+  "titre": "Liban: avec les soldats français de la FINUL, aux portes de la zone occupée",
+  "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261231-liban-avec-les-soldats-fran%C3%A7ais-de-la-finul-aux-portes-de-la-zone-occup%C3%A9e",
+  "vu": "2027-01-01T00:52:01+00:00"
  },
  "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261230-%C3%A0-la-une-le-r%C3%A9gime-cubain-va-t-il-tomber": {
   "anciens_titres": [],

@@ -17698,14 +17698,6 @@
   "url": "https://www.la-croix.com/a-vif/lisons-regardons-elisons-20261230",
   "vu": "2026-12-31T03:48:33+00:00"
  },
- "https://www.la-croix.com/a-vif/mon-vou-numero-un-pour-l-annee-2027-20261227": {
-  "anciens_titres": [],
-  "media": "lacroix",
-  "publie": "2026-12-28T03:00:16+00:00",
-  "titre": "Mon vœu numéro un pour l’année 2027",
-  "url": "https://www.la-croix.com/a-vif/mon-vou-numero-un-pour-l-annee-2027-20261227",
-  "vu": "2026-12-28T03:20:16+00:00"
- },
  "https://www.la-croix.com/a-vif/nous-ne-pouvons-rester-silencieux-face-au-traitement-scandaleux-reserve-a-andreas-malm-20261228": {
   "anciens_titres": [],
   "media": "lacroix",
@@ -17745,6 +17737,14 @@
   "titre": "Présidentielle 2027 : l’entourage de l’entourage envisage une prise de contact",
   "url": "https://www.la-croix.com/a-vif/presidentielle-2027-l-entourage-de-lentourage-envisage-une-prise-de-contact-20261228",
   "vu": "2026-12-29T03:59:21+00:00"
+ },
+ "https://www.la-croix.com/a-vif/priere-pour-la-nouvelle-annee-20261231": {
+  "anciens_titres": [],
+  "media": "lacroix",
+  "publie": "2027-01-01T03:00:02+00:00",
+  "titre": "Prière pour la nouvelle année",
+  "url": "https://www.la-croix.com/a-vif/priere-pour-la-nouvelle-annee-20261231",
+  "vu": "2027-01-01T03:51:35+00:00"
  },
  "https://www.la-croix.com/a-vif/profitez-de-la-treve-des-confiseurs-pour-reflechir-a-la-dimension-politique-de-la-naissance-de-jesus-20261228": {
   "anciens_titres": [],
@@ -20101,10 +20101,12 @@
   "vu": "2026-12-28T21:35:24+00:00"
  },
  "https://www.lefigaro.fr/flash-actu/nouvel-an-une-vingtaine-de-blesses-dans-l-explosion-d-un-feu-de-joie-dans-l-oise-20270101": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Nouvel An : une vingtaine de blessés dans l’explosion d’un feu de joie dans l’Oise"
+  ],
   "media": "lefigaro",
   "publie": "2027-01-01T01:30:38+00:00",
-  "titre": "Nouvel An : une vingtaine de blessés dans l’explosion d’un feu de joie dans l’Oise",
+  "titre": "Nouvel An : 20 blessés dont six graves dans l’explosion d’un feu de joie dans l’Oise",
   "url": "https://www.lefigaro.fr/flash-actu/nouvel-an-une-vingtaine-de-blesses-dans-l-explosion-d-un-feu-de-joie-dans-l-oise-20270101",
   "vu": "2027-01-01T01:59:22+00:00"
  },
@@ -20372,6 +20374,14 @@
   "url": "https://www.lefigaro.fr/international/detroit-d-ormuz-l-iran-affirme-que-13-navires-ont-heurte-des-mines-ces-deux-dernieres-nuits-20261231",
   "vu": "2026-12-31T10:18:08+00:00"
  },
+ "https://www.lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2027-01-01T03:02:21+00:00",
+  "titre": "Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
+  "url": "https://www.lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101",
+  "vu": "2027-01-01T03:51:35+00:00"
+ },
  "https://www.lefigaro.fr/international/donald-trump-oppose-son-veto-a-une-loi-protegeant-des-sites-amerindiens-20261231": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -20592,6 +20602,14 @@
   "titre": "Grèce : le gouvernement interdit à ses ministres de témoigner au procès du scandale des écoutes",
   "url": "https://www.lefigaro.fr/international/grece-le-gouvernement-interdit-a-ses-ministres-de-temoigner-au-proces-du-scandale-des-ecoutes-20261230",
   "vu": "2026-12-30T13:30:57+00:00"
+ },
+ "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-rien-d-imminent-n-est-prevu-20270101": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2027-01-01T02:24:25+00:00",
+  "titre": "Guerre en Iran : Trump dit qu’il n’y a «rien d’imminent» mais juge que Téhéran «se comporte mal»",
+  "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-rien-d-imminent-n-est-prevu-20270101",
+  "vu": "2027-01-01T03:51:35+00:00"
  },
  "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-reunit-ses-conseillers-a-mar-a-lago-et-envisage-de-nouvelles-frappes-20261231": {
   "anciens_titres": [],
@@ -21719,6 +21737,14 @@
   "titre": "Basket : les cols-bleus new-yorkais, Gabby Williams superstar, scandale à l’Insep… Coups de cœur et coups de griffe de l’année 2026",
   "url": "https://www.lefigaro.fr/sports/basket/basket-les-cols-bleus-new-yorkais-gabby-williams-superstar-scandale-a-l-insep-coups-de-coeur-et-coups-de-griffe-de-l-annee-2026-20261231",
   "vu": "2026-12-31T06:59:23+00:00"
+ },
+ "https://www.lefigaro.fr/sports/basket/nba/nba-les-warriors-tournent-la-page-draymond-green-echange-contre-anthony-davis-20270101": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2027-01-01T02:45:26+00:00",
+  "titre": "NBA : les Warriors tournent la page Draymond Green, échangé contre Anthony Davis",
+  "url": "https://www.lefigaro.fr/sports/basket/nba/nba-les-warriors-tournent-la-page-draymond-green-echange-contre-anthony-davis-20270101",
+  "vu": "2027-01-01T03:51:35+00:00"
  },
  "https://www.lefigaro.fr/sports/football/a-10-contre-10-il-y-a-plus-d-espaces-l-idee-de-del-piero-pour-revolutionner-le-foot-20261230": {
   "anciens_titres": [],
@@ -27317,16 +27343,6 @@
   "titre": "Espagne : le roi Felipe VI a chargé le chef de la droite Alberto Nuñez Feijoo de former un gouvernement",
   "url": "https://www.leparisien.fr/international/espagne/espagne-le-roi-felipe-vi-a-charge-le-chef-de-la-droite-alberto-nunez-feijoo-de-former-un-gouvernement-29-12-2026-CCA73ZIHTJHMXBH3NEAEUOR7HA.php",
   "vu": "2026-12-29T16:44:52+00:00"
- },
- "https://www.leparisien.fr/international/etats-unis/a-new-york-psychose-autour-de-la-presence-dun-serial-killer-autour-des-clubs-techno-de-la-ville-apres-le-deces-de-quatre-hommes-28-12-2026-YIZH67WLRFEEJB4VIEXLYTXIAM.php": {
-  "anciens_titres": [
-   "À New York, psychose autour de la présence d’un serial killer autour des clubs techno de la ville, après le décès de quatre hommes"
-  ],
-  "media": "leparisien",
-  "publie": null,
-  "titre": "À New York, psychose sur la présence d’un serial killer autour des clubs techno de la ville, après le décès de quatre hommes",
-  "url": "https://www.leparisien.fr/international/etats-unis/a-new-york-psychose-autour-de-la-presence-dun-serial-killer-autour-des-clubs-techno-de-la-ville-apres-le-deces-de-quatre-hommes-28-12-2026-YIZH67WLRFEEJB4VIEXLYTXIAM.php",
-  "vu": "2026-12-28T03:20:16+00:00"
  },
  "https://www.leparisien.fr/international/etats-unis/avant-meme-le-nouveau-congres-donald-trump-use-deja-de-son-veto-et-ce-sont-les-sites-sacres-amerindiens-qui-en-font-les-frais-31-12-2026-4PYS53GQPZF6LIJCA7TAQT75O4.php": {
   "anciens_titres": [],
@@ -34149,6 +34165,14 @@
   "url": "https://www.ouest-france.fr/faits-divers/violences/avec-lalcool-ma-personnalite-devient-differente-il-frappe-son-beau-frere-pendant-le-reveillon-de-noel-puis-agresse-des-gendarmes-b2a336c0-02d5-11f2-b7d9-eb0434d0b818",
   "vu": "2026-12-28T17:42:54+00:00"
  },
+ "https://www.ouest-france.fr/hauts-de-france/montataire-60160/au-moins-20-blesses-dont-six-graves-dans-loise-apres-lallumage-dun-feu-de-joie-a-montataire-516d1ed6-0585-11f2-9efb-48a3d252f214": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2027-01-01T03:40:36+00:00",
+  "titre": "Au moins 20 blessés, dont six graves, dans l’Oise après l’allumage d’un feu de joie à Montataire",
+  "url": "https://www.ouest-france.fr/hauts-de-france/montataire-60160/au-moins-20-blesses-dont-six-graves-dans-loise-apres-lallumage-dun-feu-de-joie-a-montataire-516d1ed6-0585-11f2-9efb-48a3d252f214",
+  "vu": "2027-01-01T03:51:35+00:00"
+ },
  "https://www.ouest-france.fr/high-tech/facebook/le-patron-de-lia-de-meta-sexcuse-apres-avoir-qualifie-les-humains-d-attardes-0380e0da-0400-11f2-a857-f1736a6d7287": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -34902,6 +34926,14 @@
   "url": "https://www.ouest-france.fr/monde/etats-unis/la-californie-retient-son-souffle-et-sattend-a-essuyer-de-violentes-tempetes-b22c60a6-03f0-11f2-9efb-48a3d252f214",
   "vu": "2026-12-30T03:49:33+00:00"
  },
+ "https://www.ouest-france.fr/monde/etats-unis/le-projet-de-golf-haut-de-gamme-de-donald-trump-a-washington-approuve-par-une-commission-durbanisme-5abf4802-057f-11f2-9efb-48a3d252f214": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2027-01-01T03:21:03+00:00",
+  "titre": "Le projet de golf haut de gamme de Donald Trump à Washington approuvé par une commission d’urbanisme",
+  "url": "https://www.ouest-france.fr/monde/etats-unis/le-projet-de-golf-haut-de-gamme-de-donald-trump-a-washington-approuve-par-une-commission-durbanisme-5abf4802-057f-11f2-9efb-48a3d252f214",
+  "vu": "2027-01-01T03:51:35+00:00"
+ },
  "https://www.ouest-france.fr/monde/gaza/le-bilan-des-morts-a-gaza-atteint-75-000-personnes-selon-le-ministere-de-la-sante-de-lenclave-953fa50c-035a-11f2-9efb-48a3d252f214": {
   "anciens_titres": [],
   "media": "ouestfrance",
@@ -35005,14 +35037,6 @@
   "titre": "Des Japonais prendront des avions sans destination le 1er janvier : quelle est cette tradition liée à la divinité du Nouvel an ?",
   "url": "https://www.ouest-france.fr/monde/japon/des-japonais-prendront-des-avions-sans-destination-le-1er-janvier-quelle-est-cette-tradition-liee-a-la-divinite-du-nouvel-an-d0391182-045b-11f2-afe2-cc6bee96f170",
   "vu": "2026-12-30T15:44:29+00:00"
- },
- "https://www.ouest-france.fr/monde/liban/liban-trois-explosions-ebranlent-la-banlieue-sud-de-beyrouth-le-hezbollah-evoque-un-accident-industriel-06af859a-026b-11f2-8655-5e6c9321deed": {
-  "anciens_titres": [],
-  "media": "ouestfrance",
-  "publie": "2026-12-28T03:16:43+00:00",
-  "titre": "Liban : trois explosions ébranlent la banlieue sud de Beyrouth, le Hezbollah évoque un accident industriel",
-  "url": "https://www.ouest-france.fr/monde/liban/liban-trois-explosions-ebranlent-la-banlieue-sud-de-beyrouth-le-hezbollah-evoque-un-accident-industriel-06af859a-026b-11f2-8655-5e6c9321deed",
-  "vu": "2026-12-28T03:20:16+00:00"
  },
  "https://www.ouest-france.fr/monde/migrants/au-moins-4-400-personnes-sont-mortes-ou-sont-disparues-sur-les-routes-maritimes-migratoires-en-2026-alerte-lonu-2cbc98e2-047b-11f2-9efb-48a3d252f214": {
   "anciens_titres": [],

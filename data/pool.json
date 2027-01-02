@@ -1404,10 +1404,12 @@
   "vu": "2027-01-01T23:30:09+00:00"
  },
  "https://www.20minutes.fr/monde/etats-unis/4273045-20270102-direct-guerre-moyen-orient-etats-unis-israel-frappent-iran-teheran-replique": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "EN DIRECT Guerre au Moyen-Orient : Les Etats-Unis et Israël frappent l’Iran, Téhéran réplique…"
+  ],
   "media": "20minutes",
   "publie": "2027-01-01T23:55:22+00:00",
-  "titre": "EN DIRECT Guerre au Moyen-Orient : Les Etats-Unis et Israël frappent l’Iran, Téhéran réplique…",
+  "titre": "EN DIRECT Guerre au Moyen-Orient : Les Etats-Unis et Israël frappent l’Iran, Téhéran promet une riposte « ferme et décisive »...",
   "url": "https://www.20minutes.fr/monde/etats-unis/4273045-20270102-direct-guerre-moyen-orient-etats-unis-israel-frappent-iran-teheran-replique",
   "vu": "2027-01-02T00:06:58+00:00"
  },
@@ -1918,11 +1920,12 @@
    "EN DIRECT Tempête Eric : 52.000 foyers privés d’électricité…",
    "EN DIRECT Tempête Eric : 400.000 foyers privés d'électricité en France...",
    "EN DIRECT Tempête Eric : la Gironde et les Landes sont passés en vigilance rouge pluie-inondation...",
-   "EN DIRECT Tempête Eric : Deux blessés dont un grave dans la Manche et un en Gironde"
+   "EN DIRECT Tempête Eric : Deux blessés dont un grave dans la Manche et un en Gironde",
+   "EN DIRECT Tempête Eric : Cinq blessés dont deux graves dans la Manche, en Gironde et dans la Marne..."
   ],
   "media": "20minutes",
   "publie": "2027-01-01T08:32:09+00:00",
-  "titre": "EN DIRECT Tempête Eric : Cinq blessés dont deux graves dans la Manche, en Gironde et dans la Marne...",
+  "titre": "Tempête Eric : Cinq blessés dont deux graves dans la Manche, en Gironde et dans la Marne",
   "url": "https://www.20minutes.fr/societe/4273009-20270101-direct-tempete-eric-deja-venst-plus-120-km-h-ouessant-pire-venir",
   "vu": "2027-01-01T09:21:46+00:00"
  },
@@ -10388,6 +10391,14 @@
   "url": "https://www.cnews.fr/monde/2027-01-01/un-groupe-scolaire-americain-qui-mise-sur-lintelligence-artificielle-pour",
   "vu": "2027-01-01T20:33:02+00:00"
  },
+ "https://www.cnews.fr/monde/2027-01-02/guerre-en-iran-les-etats-unis-et-israel-ont-frappe-plusieurs-villes-du-pays": {
+  "anciens_titres": [],
+  "media": "cnews",
+  "publie": "2027-01-02T00:10:00+00:00",
+  "titre": "Guerre en Iran : les États-Unis et Israël ont frappé plusieurs villes du pays",
+  "url": "https://www.cnews.fr/monde/2027-01-02/guerre-en-iran-les-etats-unis-et-israel-ont-frappe-plusieurs-villes-du-pays",
+  "vu": "2027-01-02T01:34:09+00:00"
+ },
  "https://www.cnews.fr/people/2026-12-29/bresil-un-influenceur-de-24-ans-meurt-dans-un-accident-de-moto-apres-avoir": {
   "anciens_titres": [],
   "media": "cnews",
@@ -11623,6 +11634,16 @@
   "titre": "Gaza : au moins 18 morts dont quatre enfants dans des frappes israéliennes",
   "url": "https://www.france24.com/fr/moyen-orient/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-isra%C3%A9liennes",
   "vu": "2027-01-01T13:30:38+00:00"
+ },
+ "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah": {
+  "anciens_titres": [
+   "🔴 En direct : les États-Unis et Israël frappent l'Iran, Téhéran avertit de \"lourdes conséquences\""
+  ],
+  "media": "france24",
+  "publie": "2027-01-02T00:30:07+00:00",
+  "titre": "🔴 En direct : les États-Unis et Israël frappent à nouveau l'Iran, Téhéran réplique",
+  "url": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
+  "vu": "2027-01-02T01:34:09+00:00"
  },
  "https://www.france24.com/fr/sports/20261229-can-2027-motsepe-confiance-competition-ouganda-kenya-tanzanie": {
   "anciens_titres": [],
@@ -18983,6 +19004,14 @@
   "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230",
   "vu": "2026-12-30T03:49:33+00:00"
  },
+ "https://www.lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2027-01-02T01:17:33+00:00",
+  "titre": "Donald Trump relance la guerre contre l’Iran et défie le Congrès démocrate",
+  "url": "https://www.lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102",
+  "vu": "2027-01-02T01:34:09+00:00"
+ },
  "https://www.lefigaro.fr/international/donald-trump-signe-un-decret-interdisant-les-transferts-d-argent-des-etats-unis-vers-la-somalie-20261231": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -19056,11 +19085,12 @@
  },
  "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101": {
   "anciens_titres": [
-   "EN DIRECT - Iran : Trump confirme des frappes américano-israéliennes dans une attaque «rarement vue dans l’ère militaire moderne»"
+   "EN DIRECT - Iran : Trump confirme des frappes américano-israéliennes dans une attaque «rarement vue dans l’ère militaire moderne»",
+   "EN DIRECT - Frappes en Iran : l’opération américano-israélienne pourrait durer «plusieurs jours», Téhéran promet une riposte «écrasante et décisive»"
   ],
   "media": "lefigaro",
   "publie": "2027-01-01T23:25:38+00:00",
-  "titre": "EN DIRECT - Frappes en Iran : l’opération américano-israélienne pourrait durer «plusieurs jours», Téhéran promet une riposte «écrasante et décisive»",
+  "titre": "EN DIRECT - Iran : les frappes américano-israéliennes ont visé des hauts responsables et des bases militaires, l’opération pourrait durer «plusieurs jours»",
   "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
   "vu": "2027-01-01T23:30:09+00:00"
  },
@@ -19097,10 +19127,12 @@
   "vu": "2026-12-29T22:31:48+00:00"
  },
  "https://www.lefigaro.fr/international/etats-unis-les-democrates-presenteront-un-texte-pour-mettre-fin-a-la-guerre-en-iran-des-la-semaine-prochaine-20270102": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "États-Unis : les démocrates présenteront un texte pour mettre fin à la guerre en Iran dès la semaine prochaine"
+  ],
   "media": "lefigaro",
   "publie": "2027-01-01T23:51:08+00:00",
-  "titre": "États-Unis : les démocrates présenteront un texte pour mettre fin à la guerre en Iran dès la semaine prochaine",
+  "titre": "États-Unis : les démocrates présenteront une loi pour mettre fin à la guerre en Iran la semaine prochaine",
   "url": "https://www.lefigaro.fr/international/etats-unis-les-democrates-presenteront-un-texte-pour-mettre-fin-a-la-guerre-en-iran-des-la-semaine-prochaine-20270102",
   "vu": "2027-01-02T00:06:58+00:00"
  },
@@ -25974,10 +26006,12 @@
   "vu": "2027-01-02T00:06:58+00:00"
  },
  "https://www.leparisien.fr/international/iran/iran-des-explosions-entendues-a-teheran-et-machhad-01-01-2027-7RE53WNLRRFKXK7MQY3FMGDMS4.php": {
-  "anciens_titres": [],
+  "anciens_titres": [
+   "Les États-Unis et Israël frappent l’Iran, de nombreuses explosions à Téhéran et dans plusieurs villes du pays"
+  ],
   "media": "leparisien",
   "publie": null,
-  "titre": "Les États-Unis et Israël frappent l’Iran, de nombreuses explosions à Téhéran et dans plusieurs villes du pays",
+  "titre": "Explosions à Téhéran, riposte sur Tel-Aviv… Ce que l’on sait des nouvelles frappes des États-Unis et d’Israël en Iran",
   "url": "https://www.leparisien.fr/international/iran/iran-des-explosions-entendues-a-teheran-et-machhad-01-01-2027-7RE53WNLRRFKXK7MQY3FMGDMS4.php",
   "vu": "2027-01-01T23:30:09+00:00"
  },
@@ -25996,6 +26030,14 @@
   "titre": "Gaza : au moins 18 morts, dont deux enfants dans des frappes israéliennes, le plus lourd bilan depuis l’arrivée au pouvoir de Gadi Eisenkot",
   "url": "https://www.leparisien.fr/international/israel/gaza-au-moins-18-morts-dont-deux-enfants-dans-des-frappes-israeliennes-le-plus-lourd-bilan-depuis-larrivee-au-pouvoir-de-gadi-eisenkot-01-01-2027-WJUQJAEJ3ZCMDPHXQQCPWENNHI.php",
   "vu": "2027-01-01T21:30:37+00:00"
+ },
+ "https://www.leparisien.fr/international/israel/guerre-en-iran-apres-les-frappes-des-etats-unis-et-disrael-plusieurs-detonations-entendues-a-tel-aviv-et-a-jerusalem-02-01-2027-JRBVJ5IK4ZD7BAHSFDDARWFDM4.php": {
+  "anciens_titres": [],
+  "media": "leparisien",
+  "publie": null,
+  "titre": "Guerre en Iran : après les frappes des États-Unis et d’Israël, plusieurs détonations entendues à Tel-Aviv et à Jérusalem",
+  "url": "https://www.leparisien.fr/international/israel/guerre-en-iran-apres-les-frappes-des-etats-unis-et-disrael-plusieurs-detonations-entendues-a-tel-aviv-et-a-jerusalem-02-01-2027-JRBVJ5IK4ZD7BAHSFDDARWFDM4.php",
+  "vu": "2027-01-02T01:34:09+00:00"
  },
  "https://www.leparisien.fr/international/israel/imbroglio-en-israel-ou-benyamin-netanyahou-refuse-de-quitter-le-logement-devolu-au-premier-ministre-invoquant-des-raisons-de-securite-30-12-2026-ROTEHA2GVZHERGTOGWYB7EGLKU.php": {
   "anciens_titres": [],
@@ -30573,6 +30615,14 @@
   "url": "https://www.liberation.fr/international/moyen-orient/le-bilan-des-morts-a-gaza-atteint-75-000-selon-le-ministere-de-la-sante-20261229_7O4F6DXKSBCJBIB7KC4D3GQCIU/",
   "vu": "2026-12-29T08:29:07+00:00"
  },
+ "https://www.liberation.fr/international/moyen-orient/les-etats-unis-et-israel-ont-a-nouveau-frappe-liran-dans-la-nuit-de-vendredi-a-samedi-20270102_JDKQYVSJYFAG3PU4LX7BPZWMSE/": {
+  "anciens_titres": [],
+  "media": "liberation",
+  "publie": "2027-01-02T01:13:53+00:00",
+  "titre": "Les États-Unis et Israël ont à nouveau frappé l’Iran dans la nuit de vendredi à samedi",
+  "url": "https://www.liberation.fr/international/moyen-orient/les-etats-unis-et-israel-ont-a-nouveau-frappe-liran-dans-la-nuit-de-vendredi-a-samedi-20270102_JDKQYVSJYFAG3PU4LX7BPZWMSE/",
+  "vu": "2027-01-02T01:34:09+00:00"
+ },
  "https://www.liberation.fr/international/moyen-orient/mort-aux-arabes-en-israel-les-partis-arabes-demandent-une-enquete-a-la-fifa-apres-des-chants-racistes-lors-dun-match-de-foot-20261230_QRTZF57JUFD4RPFBWV5XKSQ6CY/": {
   "anciens_titres": [],
   "media": "liberation",
@@ -33428,6 +33478,14 @@
   "titre": "Iran : la télévision d’État accuse Israël d’avoir assassiné un scientifique, dans une explosion de voiture près de Téhéran",
   "url": "https://www.ouest-france.fr/monde/iran/iran-la-television-detat-accuse-israel-davoir-assassine-un-scientifique-dans-une-explosion-de-voiture-pres-de-teheran-ba30f8c2-0457-11f2-a857-f1736a6d7287",
   "vu": "2026-12-30T16:42:33+00:00"
+ },
+ "https://www.ouest-france.fr/monde/iran/les-etats-unis-et-israel-frappent-liran-de-nombreuses-explosions-entendues-dans-plusieurs-villes-dont-teheran-36865e1c-0638-11f2-8d15-f9bf5d599aa3": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2027-01-02T00:59:53+00:00",
+  "titre": "Les États-Unis et Israël frappent l’Iran, de nombreuses explosions entendues dans plusieurs villes dont Téhéran",
+  "url": "https://www.ouest-france.fr/monde/iran/les-etats-unis-et-israel-frappent-liran-de-nombreuses-explosions-entendues-dans-plusieurs-villes-dont-teheran-36865e1c-0638-11f2-8d15-f9bf5d599aa3",
+  "vu": "2027-01-02T01:34:09+00:00"
  },
  "https://www.ouest-france.fr/monde/israel/benyamin-netanyahou/en-israel-lancien-chef-de-gouvernement-benyamin-netanyahou-refuse-de-quitter-la-residence-officielle-du-premier-ministre-a-jerusalem-6f52afe2-042c-11f2-9efb-48a3d252f214": {
   "anciens_titres": [],
@@ -36694,6 +36752,14 @@
   "titre": "La playlist soundsystem de Juliette Lorphelin",
   "url": "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-mercredi-30-decembre-2026-5290622",
   "vu": "2026-12-30T01:55:59+00:00"
+ },
+ "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-samedi-02-janvier-2027-7249942": {
+  "anciens_titres": [],
+  "media": "franceinter",
+  "publie": "2027-01-02T01:03:00+00:00",
+  "titre": "La playlist soundsystem de Djubaka",
+  "url": "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-samedi-02-janvier-2027-7249942",
+  "vu": "2027-01-02T01:34:09+00:00"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-vendredi-01-janvier-2027-4826357": {
   "anciens_titres": [],

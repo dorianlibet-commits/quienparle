@@ -1398,13 +1398,22 @@
  "https://www.20minutes.fr/monde/etats-unis/4273045-20270102-direct-guerre-moyen-orient-etats-unis-israel-frappent-iran-teheran-replique": {
   "anciens_titres": [
    "EN DIRECT Guerre au Moyen-Orient : Les Etats-Unis et Israël frappent l’Iran, Téhéran réplique…",
-   "EN DIRECT Guerre au Moyen-Orient : Les Etats-Unis et Israël frappent l’Iran, Téhéran promet une riposte « ferme et décisive »..."
+   "EN DIRECT Guerre au Moyen-Orient : Les Etats-Unis et Israël frappent l’Iran, Téhéran promet une riposte « ferme et décisive »...",
+   "EN DIRECT Guerre au Moyen-Orient : Les Etats-Unis et Israël frappent de nouveau l’Iran, Téhéran promet de les « mettre à genoux »..."
   ],
   "media": "20minutes",
   "publie": "2027-01-01T23:55:22+00:00",
-  "titre": "EN DIRECT Guerre au Moyen-Orient : Les Etats-Unis et Israël frappent de nouveau l’Iran, Téhéran promet de les « mettre à genoux »...",
+  "titre": "EN DIRECT Guerre au Moyen-Orient : « Tout ça est loin d’être terminé », Trump annonce une offensive de longue durée contre l’Iran...",
   "url": "https://www.20minutes.fr/monde/etats-unis/4273045-20270102-direct-guerre-moyen-orient-etats-unis-israel-frappent-iran-teheran-replique",
   "vu": "2027-01-02T00:06:58+00:00"
+ },
+ "https://www.20minutes.fr/monde/grece/4272962-20270102-grece-desormais-officiel-reseaux-sociaux-interdits-moins-15-ans": {
+  "anciens_titres": [],
+  "media": "20minutes",
+  "publie": "2027-01-02T03:02:37+00:00",
+  "titre": "Grèce : C’est désormais officiel, les réseaux sociaux sont interdits aux moins de 15 ans",
+  "url": "https://www.20minutes.fr/monde/grece/4272962-20270102-grece-desormais-officiel-reseaux-sociaux-interdits-moins-15-ans",
+  "vu": "2027-01-02T03:42:02+00:00"
  },
  "https://www.20minutes.fr/monde/russie/4272692-20261230-plaire-etats-unis-turquie-separe-systemes-russes-defense-aerienne-400": {
   "anciens_titres": [
@@ -18930,6 +18939,14 @@
   "url": "https://www.lefigaro.fr/international/dans-quelques-mois-kramatorsk-sera-entierement-rasee-dans-le-donbass-les-ukrainiens-s-accrochent-aux-villes-forteresses-pilonnees-par-les-russes-20261229",
   "vu": "2026-12-30T08:06:29+00:00"
  },
+ "https://www.lefigaro.fr/international/david-khalfa-apres-les-nouvelles-frappes-en-iran-il-y-a-un-risque-reel-d-escalade-horizontale-et-d-extension-geographique-du-conflit-20270102": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2027-01-02T02:42:56+00:00",
+  "titre": "David Khalfa : «Après les nouvelles frappes en Iran, il y a un risque réel d’escalade horizontale et d’extension géographique du conflit»",
+  "url": "https://www.lefigaro.fr/international/david-khalfa-apres-les-nouvelles-frappes-en-iran-il-y-a-un-risque-reel-d-escalade-horizontale-et-d-extension-geographique-du-conflit-20270102",
+  "vu": "2027-01-02T03:42:02+00:00"
+ },
  "https://www.lefigaro.fr/international/detroit-d-ormuz-l-iran-affirme-que-13-navires-ont-heurte-des-mines-ces-deux-dernieres-nuits-20261231": {
   "anciens_titres": [],
   "media": "lefigaro",
@@ -19045,11 +19062,12 @@
   "anciens_titres": [
    "EN DIRECT - Iran : Trump confirme des frappes américano-israéliennes dans une attaque «rarement vue dans l’ère militaire moderne»",
    "EN DIRECT - Frappes en Iran : l’opération américano-israélienne pourrait durer «plusieurs jours», Téhéran promet une riposte «écrasante et décisive»",
-   "EN DIRECT - Iran : les frappes américano-israéliennes ont visé des hauts responsables et des bases militaires, l’opération pourrait durer «plusieurs jours»"
+   "EN DIRECT - Iran : les frappes américano-israéliennes ont visé des hauts responsables et des bases militaires, l’opération pourrait durer «plusieurs jours»",
+   "EN DIRECT - Iran : les frappes américano-israéliennes ont visé des hauts responsables, Trump affirme que l’attaque est «loin d’être terminée»"
   ],
   "media": "lefigaro",
   "publie": "2027-01-01T23:25:38+00:00",
-  "titre": "EN DIRECT - Iran : les frappes américano-israéliennes ont visé des hauts responsables, Trump affirme que l’attaque est «loin d’être terminée»",
+  "titre": "EN DIRECT - Frappes en Iran : Trump confirme que le guide suprême iranien, Mojtaba Khamenei, a été ciblé, nouvelles explosions à Téhéran",
   "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
   "vu": "2027-01-01T23:30:09+00:00"
  },
@@ -19158,6 +19176,14 @@
   "titre": "Frappes américaines à Cuba : Vladimir Poutine affiche sa «ferme solidarité» avec La Havane",
   "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-vladimir-poutine-affiche-sa-ferme-solidarite-avec-la-havane-20261229",
   "vu": "2026-12-29T15:45:01+00:00"
+ },
+ "https://www.lefigaro.fr/international/frappes-en-iran-washington-a-utilise-la-mere-de-toutes-les-bombes-contre-teheran-20270102": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2027-01-02T02:43:12+00:00",
+  "titre": "Frappes en Iran : Washington a utilisé la «mère de toutes les bombes» contre Téhéran",
+  "url": "https://www.lefigaro.fr/international/frappes-en-iran-washington-a-utilise-la-mere-de-toutes-les-bombes-contre-teheran-20270102",
+  "vu": "2027-01-02T03:42:02+00:00"
  },
  "https://www.lefigaro.fr/international/grece-le-gouvernement-interdit-a-ses-ministres-de-temoigner-au-proces-du-scandale-des-ecoutes-20261230": {
   "anciens_titres": [],
@@ -19427,6 +19453,14 @@
   "titre": "Qui est Miguel Diaz-Canel, le président cubain propulsé au premier plan après les frappes américaines ?",
   "url": "https://www.lefigaro.fr/international/qui-est-miguel-diaz-canel-le-president-cubain-propulse-au-premier-plan-apres-les-frappes-americaines-20261229",
   "vu": "2026-12-29T15:45:01+00:00"
+ },
+ "https://www.lefigaro.fr/international/qui-etait-said-jalili-ancien-negociateur-du-nucleaire-iranien-tue-dans-les-frappes-americano-israeliennes-20270102": {
+  "anciens_titres": [],
+  "media": "lefigaro",
+  "publie": "2027-01-02T02:52:17+00:00",
+  "titre": "Qui était Saïd Jalili, ancien négociateur du nucléaire iranien, tué dans les frappes américano-israéliennes ?",
+  "url": "https://www.lefigaro.fr/international/qui-etait-said-jalili-ancien-negociateur-du-nucleaire-iranien-tue-dans-les-frappes-americano-israeliennes-20270102",
+  "vu": "2027-01-02T03:42:02+00:00"
  },
  "https://www.lefigaro.fr/international/russie-une-frappe-ukrainienne-fait-10-morts-et-27-blesses-dans-la-region-de-koursk-20261230": {
   "anciens_titres": [],
@@ -34627,6 +34661,14 @@
   "titre": "Cyclisme. Mascotte du Tour de France 2026, le Morbihannais Baptiste Veistroffer a avalé plus de 35 000 kilomètres au cours de l’année",
   "url": "https://www.ouest-france.fr/sport/cyclisme/cyclisme-mascotte-du-tour-de-france-2026-le-morbihannais-baptiste-veistroffer-a-avale-plus-de-35-000-kilometres-au-cours-de-lannee-303e011c-05f3-11f2-8d15-f9bf5d599aa3",
   "vu": "2027-01-01T15:44:41+00:00"
+ },
+ "https://www.ouest-france.fr/sport/cyclisme/cyclo-cross/cyclo-cross-la-vannetaise-alana-chedaleux-a-camors-et-grand-champ-pour-une-derniere-repetition-avant-les-championnats-de-france-dd02b020-05e2-11f2-9870-aa1a4cfc1c4f": {
+  "anciens_titres": [],
+  "media": "ouestfrance",
+  "publie": "2027-01-02T03:27:01+00:00",
+  "titre": "Cyclo-cross. La Vannetaise Alana Chedaleux à Camors et Grand-Champ pour une dernière répétition avant les championnats de France",
+  "url": "https://www.ouest-france.fr/sport/cyclisme/cyclo-cross/cyclo-cross-la-vannetaise-alana-chedaleux-a-camors-et-grand-champ-pour-une-derniere-repetition-avant-les-championnats-de-france-dd02b020-05e2-11f2-9870-aa1a4cfc1c4f",
+  "vu": "2027-01-02T03:42:02+00:00"
  },
  "https://www.ouest-france.fr/sport/cyclisme/cyclo-cross/cyclo-cross-tibor-del-grosso-remporte-la-manche-de-coupe-du-monde-a-besancon-et-signe-son-premier-succes-de-la-saison-78a4dede-0392-11f2-a857-f1736a6d7287": {
   "anciens_titres": [],
